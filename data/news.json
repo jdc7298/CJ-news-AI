@@ -1,39 +1,724 @@
 {
- "generatedAt": "2026-12-04T15:40:08.786Z",
+ "generatedAt": "2026-12-04T22:44:05.689Z",
  "items": [
   {
-   "id": "pbs|https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "Ex-Trump adviser John Bolton will be sentenced for sending classified material to relatives",
-   "url": "https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
-   "published": "2026-12-04T15:36:45.000Z",
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Trump Administration Vows to Save John Wayne’s Name in Airport Standoff",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+   "published": "2026-12-04T22:40:33.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20/",
+   "id": "hill|https://thehill.com/homenews/state-watch/6260614-ice-involved-shooting-san-antonio-texas/",
    "source": "The Hill",
    "sourceId": "hill",
    "group": "Center / mixed",
-   "title": "Trump says Putin won't attend G20 summit at his resort",
-   "url": "https://thehill.com/policy/international/6259389-trump-expects-putin-absence-g20/",
-   "published": "2026-12-04T15:34:44.000Z",
+   "title": "ICE-involved shooting reported in San Antonio",
+   "url": "https://thehill.com/homenews/state-watch/6260614-ice-involved-shooting-san-antonio-texas/",
+   "published": "2026-12-04T22:35:53.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
   },
   {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/minnesota-house-seat-jake-johnson-democrat-teacher",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/governor-requests-223-million-budget-proposal-minot-area-flood-project/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Governor requests $223 million in budget proposal for Minot-area flood project",
+   "url": "https://www.kfyrtv.com/2026/12/04/governor-requests-223-million-budget-proposal-minot-area-flood-project/",
+   "published": "2026-12-04T22:30:58.000Z",
+   "topics": [
+    "Governors",
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
    "source": "The Guardian US Politics",
    "sourceId": "guardian",
    "group": "Left-leaning",
-   "title": "Democratic teacher Jake Johnson’s improbable House win in Minnesota was powered by his students",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/minnesota-house-seat-jake-johnson-democrat-teacher",
-   "published": "2026-12-04T15:33:40.000Z",
+   "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
+   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "published": "2026-12-04T22:27:49.000Z",
    "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T22:26:29.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/forensic-science-student-obsessed-with-dexter-pleads-guilty-murdering-woman-meticulous-detail/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Forensic science student obsessed with ‘Dexter’ pleads guilty to murdering woman ‘in meticulous detail’",
+   "url": "https://www.kfyrtv.com/2026/12/04/forensic-science-student-obsessed-with-dexter-pleads-guilty-murdering-woman-meticulous-detail/",
+   "published": "2026-12-04T22:26:27.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/forensic-science-student-obsessed-with-dexter-pleads-guilty-murdering-woman-meticulous-detail/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Forensic science student obsessed with ‘Dexter’ pleads guilty to murdering woman ‘in meticulous detail’",
+   "url": "https://www.valleynewslive.com/2026/12/04/forensic-science-student-obsessed-with-dexter-pleads-guilty-murdering-woman-meticulous-detail/",
+   "published": "2026-12-04T22:26:27.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/investigations/4820224/man-accused-encouraging-school-shooting-likely-headed-trial/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Florida man accused of encouraging Christian school shooting likely headed to trial",
+   "url": "https://www.washingtonexaminer.com/news/investigations/4820224/man-accused-encouraging-school-shooting-likely-headed-trial/",
+   "published": "2026-12-04T22:26:21.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/state-watch/6260599-person-shot-by-ice-agent-in-san-antonio-police-say/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Person shot by ICE agent in San Antonio, police say",
+   "url": "https://thehill.com/homenews/state-watch/6260599-person-shot-by-ice-agent-in-san-antonio-police-say/",
+   "published": "2026-12-04T22:25:43.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/authorities-are-trying-find-who-is-putting-spikes-roadways-after-dozens-vehicles-were-damaged/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Authorities are trying to find who is putting spikes in roadways after dozens of vehicles were damaged",
+   "url": "https://www.kfyrtv.com/2026/12/04/authorities-are-trying-find-who-is-putting-spikes-roadways-after-dozens-vehicles-were-damaged/",
+   "published": "2026-12-04T22:21:39.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/authorities-are-trying-find-who-is-putting-spikes-roadways-after-dozens-vehicles-were-damaged/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Authorities are trying to find who is putting spikes in roadways after dozens of vehicles were damaged",
+   "url": "https://www.valleynewslive.com/2026/12/04/authorities-are-trying-find-who-is-putting-spikes-roadways-after-dozens-vehicles-were-damaged/",
+   "published": "2026-12-04T22:21:39.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+   "published": "2026-12-04T22:16:55.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4823714/democrat-trump-urged-to-rescind-order-cut-contractor-talk-congress-jamie-raskin/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Democrats want Trump to rescind order threatening to cut contractors who talk to Congress",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4823714/democrat-trump-urged-to-rescind-order-cut-contractor-talk-congress-jamie-raskin/",
+   "published": "2026-12-04T22:13:57.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "motherjones|https://www.motherjones.com/politics/2026/12/trump-east-potomac-golf-course-washington-dc-park-pga-renovation/",
+   "source": "Mother Jones",
+   "sourceId": "motherjones",
+   "group": "Left-leaning",
+   "title": "Trump’s Golf Course Backers Tell DC Residents to Find Another Park",
+   "url": "https://www.motherjones.com/politics/2026/12/trump-east-potomac-golf-course-washington-dc-park-pga-renovation/",
+   "published": "2026-12-04T22:04:39.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/news/local-news/minot-restaurant-opens-new-womens-sports-gathering-space/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Minot restaurant opens new women's sports gathering space",
+   "url": "https://www.kxnet.com/news/local-news/minot-restaurant-opens-new-womens-sports-gathering-space/",
+   "published": "2026-12-04T22:04:03.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "Fact-checking Jensen Huang's Senate testimony against his past comments",
+   "url": "https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
+   "published": "2026-12-04T22:01:41.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6260191-watch-live-donald-trump-reagan-national-defense-forum-california-remarks/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Watch live: Trump gives remarks at Reagan National Defense Forum",
+   "url": "https://thehill.com/homenews/administration/6260191-watch-live-donald-trump-reagan-national-defense-forum-california-remarks/",
+   "published": "2026-12-04T22:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Brennan: Bipartisan Huang criticism a signal to White House 'there's something really wrong here'",
+   "url": "https://thehill.com/policy/technology/6260520-brennan-nvidia-senate-grilling/",
+   "published": "2026-12-04T21:57:54.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/policy/immigration/4823909/ice-release-chinese-graduate-student-judge-order-princeton/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "ICE releases Chinese Princeton graduate student after judge’s order",
+   "url": "https://www.washingtonexaminer.com/policy/immigration/4823909/ice-release-chinese-graduate-student-judge-order-princeton/",
+   "published": "2026-12-04T21:57:49.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "Trump posthumously pardons jazz legend Billie Holiday",
+   "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T21:55:57.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/new-jersey-town-wants-to-seize-couples-home-to-make-parking-for-vacant-buildings/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "New Jersey Town Wants To Seize Couple's Home To Make Parking for Vacant Buildings",
+   "url": "https://reason.com/2026/12/04/new-jersey-town-wants-to-seize-couples-home-to-make-parking-for-vacant-buildings/",
+   "published": "2026-12-04T21:55:32.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/trump-voices-support-nvidias-jensen-huang/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Trump voices support for Nvidia’s Jensen Huang",
+   "url": "https://www.kfyrtv.com/2026/12/04/trump-voices-support-nvidias-jensen-huang/",
+   "published": "2026-12-04T21:54:34.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/trump-voices-support-nvidias-jensen-huang/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Trump voices support for Nvidia’s Jensen Huang",
+   "url": "https://www.valleynewslive.com/2026/12/04/trump-voices-support-nvidias-jensen-huang/",
+   "published": "2026-12-04T21:54:34.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Trump’s Chip Industry Love Fest Has One Notable Absence: Jensen Huang",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-phoenix-tsmc-nvidia-chips.html",
+   "published": "2026-12-04T21:53:50.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Jazz Singer Billie Holiday Receives Posthumous Pardon",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+   "published": "2026-12-04T21:53:17.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/sen-tina-smith-delivers-final-minnesota-speech-senator-focusing-civic-faith/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Sen. Tina Smith delivers final Minnesota speech as senator, focusing on ‘civic faith’",
+   "url": "https://www.valleynewslive.com/2026/12/04/sen-tina-smith-delivers-final-minnesota-speech-senator-focusing-civic-faith/",
+   "published": "2026-12-04T21:43:40.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/gold-ring-could-help-identify-mummified-body-found-trapped-glacier/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Gold ring could help identify mummified body found trapped in a glacier",
+   "url": "https://www.kfyrtv.com/2026/12/04/gold-ring-could-help-identify-mummified-body-found-trapped-glacier/",
+   "published": "2026-12-04T21:41:22.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/gold-ring-could-help-identify-mummified-body-found-trapped-glacier/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Gold ring could help identify mummified body found trapped in a glacier",
+   "url": "https://www.valleynewslive.com/2026/12/04/gold-ring-could-help-identify-mummified-body-found-trapped-glacier/",
+   "published": "2026-12-04T21:41:22.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/popular-radio-host-delilah-announces-death-her-daughter-she-loved-fiercely/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Popular radio host Delilah announces death of her daughter: ‘She loved fiercely’",
+   "url": "https://www.kfyrtv.com/2026/12/04/popular-radio-host-delilah-announces-death-her-daughter-she-loved-fiercely/",
+   "published": "2026-12-04T21:41:13.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/popular-radio-host-delilah-announces-death-her-daughter-she-loved-fiercely/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Popular radio host Delilah announces death of her daughter: ‘She loved fiercely’",
+   "url": "https://www.valleynewslive.com/2026/12/04/popular-radio-host-delilah-announces-death-her-daughter-she-loved-fiercely/",
+   "published": "2026-12-04T21:41:13.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/america-lost-6000-jobs-in-november-why-is-unemployment-falling/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "America Lost 6,000 Jobs in November. Why Is Unemployment Falling?",
+   "url": "https://reason.com/2026/12/04/america-lost-6000-jobs-in-november-why-is-unemployment-falling/",
+   "published": "2026-12-04T21:39:44.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/exclusive-doj-second-amendment-chief-barry-arrington-step-dec-15-return-texas",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "EXCLUSIVE: DOJ Second Amendment chief Barry Arrington to step down Dec 15, return to Texas",
+   "url": "https://www.foxnews.com/politics/exclusive-doj-second-amendment-chief-barry-arrington-step-dec-15-return-texas",
+   "published": "2026-12-04T21:36:45.000Z",
+   "topics": [
+    "Ballot measures"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+   "url": "https://www.foxnews.com/politics/elizabeth-warren-snubs-nvidia-ceo-jensen-huang-awkward-encounter-heated-senate-hearing",
+   "published": "2026-12-04T21:36:32.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
+   "published": "2026-12-04T21:31:20.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/former-und-government-contracting-advisor-charged-with-taking-equipment-grand-forks-air-force-base/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Former UND government contracting advisor charged with taking equipment from Grand Forks Air Force Base",
+   "url": "https://www.kfyrtv.com/2026/12/04/former-und-government-contracting-advisor-charged-with-taking-equipment-grand-forks-air-force-base/",
+   "published": "2026-12-04T21:29:43.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/former-und-government-contracting-advisor-charged-with-taking-equipment-grand-forks-air-force-base/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Former UND government contracting advisor charged with taking equipment from Grand Forks Air Force Base",
+   "url": "https://www.valleynewslive.com/2026/12/04/former-und-government-contracting-advisor-charged-with-taking-equipment-grand-forks-air-force-base/",
+   "published": "2026-12-04T21:29:43.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+   "published": "2026-12-04T21:25:31.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump praises Lutnick amid Nvidia scrutiny",
+   "url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/",
+   "published": "2026-12-04T21:23:20.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6260339-kristi-noem-divorce-settlement-maiden-name/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Kristi Noem seeks name change in divorce settlement: Reports",
+   "url": "https://thehill.com/homenews/administration/6260339-kristi-noem-divorce-settlement-maiden-name/",
+   "published": "2026-12-04T21:23:18.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/oregon-mom-sues-for-right-to-use-homeschool-funds-for-christian-curriculum/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Oregon Mom Sues for Right To Use Homeschool Funds for Christian Curriculum",
+   "url": "https://reason.com/2026/12/04/oregon-mom-sues-for-right-to-use-homeschool-funds-for-christian-curriculum/",
+   "published": "2026-12-04T21:22:21.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
+   "url": "https://www.foxnews.com/politics/wrestling-matches-lion-king-moments-take-center-stage-trump-nominees-confirmation-fight",
+   "published": "2026-12-04T21:21:23.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T21:14:42.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T21:13:36.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "House GOP looks to extend stock trading restrictions to the president and Supreme Court",
+   "url": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+   "published": "2026-12-04T21:11:49.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/update-sheriffs-office-identifies-man-woman-found-dead-rural-cass-county-home/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "UPDATE: Sheriff’s office identifies man and woman found dead at rural Cass County home",
+   "url": "https://www.kfyrtv.com/2026/12/04/update-sheriffs-office-identifies-man-woman-found-dead-rural-cass-county-home/",
+   "published": "2026-12-04T21:06:48.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/update-sheriffs-office-identifies-man-woman-found-dead-rural-cass-county-home/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "UPDATE: Sheriff’s office identifies man and woman found dead at rural Cass County home",
+   "url": "https://www.valleynewslive.com/2026/12/04/update-sheriffs-office-identifies-man-woman-found-dead-rural-cass-county-home/",
+   "published": "2026-12-04T21:06:48.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/north-dakota-news/gov-kelly-armstrong-proposes-new-fees-on-e-tab-machines-to-benefit-tourism/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Gov. Kelly Armstrong proposes new fees on e-tab machines to benefit tourism",
+   "url": "https://www.kxnet.com/north-dakota-news/gov-kelly-armstrong-proposes-new-fees-on-e-tab-machines-to-benefit-tourism/",
+   "published": "2026-12-04T21:04:54.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/minnesota-woman-seeks-pieces-bismarck-bar-history/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Minnesota woman seeks pieces of Bismarck bar history",
+   "url": "https://www.kfyrtv.com/2026/12/04/minnesota-woman-seeks-pieces-bismarck-bar-history/",
+   "published": "2026-12-04T21:01:44.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+   "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T21:00:52.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4823814/howard-lutnick-attends-trump-tsmc-groundbreaking-ceremony-arizona/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Lutnick stands by Trump’s side at TSMC groundbreaking event in Arizona",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4823814/howard-lutnick-attends-trump-tsmc-groundbreaking-ceremony-arizona/",
+   "published": "2026-12-04T21:00:45.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Commission of Fine Arts OKs return of Confederate memorial to Arlington National Cemetery",
+   "url": "https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return/",
+   "published": "2026-12-04T20:57:33.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+   "published": "2026-12-04T20:48:48.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/actress-jaime-pressly-accused-drunk-driving-while-3-times-over-legal-limit-reports-say/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Actress Jaime Pressly accused of drunk driving while 3 times over the legal limit, reports say",
+   "url": "https://www.kfyrtv.com/2026/12/04/actress-jaime-pressly-accused-drunk-driving-while-3-times-over-legal-limit-reports-say/",
+   "published": "2026-12-04T20:47:50.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/actress-jaime-pressly-accused-drunk-driving-while-3-times-over-legal-limit-reports-say/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Actress Jaime Pressly accused of drunk driving while 3 times over the legal limit, reports say",
+   "url": "https://www.valleynewslive.com/2026/12/04/actress-jaime-pressly-accused-drunk-driving-while-3-times-over-legal-limit-reports-say/",
+   "published": "2026-12-04T20:47:50.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/",
+   "source": "North Dakota Monitor",
+   "sourceId": "ndmonitor",
+   "group": "Local ND",
+   "title": "Jobs shed nationwide last month, government report shows",
+   "url": "https://northdakotamonitor.com/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/",
+   "published": "2026-12-04T20:45:38.000Z",
+   "topics": [
+    "North Dakota"
+   ],
    "election": true,
    "section": "politics"
   },
@@ -44,7 +729,7 @@
    "group": "Left-leaning",
    "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
    "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
-   "published": "2026-12-04T15:30:39.000Z",
+   "published": "2026-12-04T20:45:37.000Z",
    "topics": [
     "Recounts & courts"
    ],
@@ -52,39 +737,1279 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/opinion/international/6255650-an-agenda-for-eisenkots-first-months-in-office/",
-   "source": "The Hill",
-   "sourceId": "hill",
+   "id": "reason|https://reason.com/volokh/2026/12/04/josh-braver-on-how-to-reform-the-insurrection-act/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
    "group": "Center / mixed",
-   "title": "An agenda for Eisenkot's first months in office",
-   "url": "https://thehill.com/opinion/international/6255650-an-agenda-for-eisenkots-first-months-in-office/",
-   "published": "2026-12-04T15:30:00.000Z",
+   "title": "Josh Braver on How to Reform the Insurrection Act",
+   "url": "https://reason.com/volokh/2026/12/04/josh-braver-on-how-to-reform-the-insurrection-act/",
+   "published": "2026-12-04T20:45:22.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
   },
   {
-   "id": "guardian|https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Trump continues to defend Jensen Huang after senators accuse Nvidia CEO of lying to Congress – US politics live",
-   "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
-   "published": "2026-12-04T15:28:10.000Z",
+   "id": "reason|https://reason.com/2026/12/04/court-lets-iowa-shut-out-satanic-temples-krampus-event/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Court Lets Iowa Shut Out Satanic Temple's Krampus Event",
+   "url": "https://reason.com/2026/12/04/court-lets-iowa-shut-out-satanic-temples-krampus-event/",
+   "published": "2026-12-04T20:40:59.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/north-dakota-orders-4-pharmacy-benefit-managers-stop-doing-business-state/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "North Dakota orders 4 pharmacy benefit managers to stop doing business in the state",
+   "url": "https://www.valleynewslive.com/2026/12/04/north-dakota-orders-4-pharmacy-benefit-managers-stop-doing-business-state/",
+   "published": "2026-12-04T20:38:28.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/volokh/2026/12/04/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-87/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Short Circuit: An inexhaustive weekly compendium of rulings from the federal courts of appeal",
+   "url": "https://reason.com/volokh/2026/12/04/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-87/",
+   "published": "2026-12-04T20:31:01.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/charitable-foundation-calls-investigation-into-christian-radio-network-k-love/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Charitable foundation calls for investigation into Christian radio network K-LOVE",
+   "url": "https://www.kfyrtv.com/2026/12/04/charitable-foundation-calls-investigation-into-christian-radio-network-k-love/",
+   "published": "2026-12-04T20:29:26.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/charitable-foundation-calls-investigation-into-christian-radio-network-k-love/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Charitable foundation calls for investigation into Christian radio network K-LOVE",
+   "url": "https://www.valleynewslive.com/2026/12/04/charitable-foundation-calls-investigation-into-christian-radio-network-k-love/",
+   "published": "2026-12-04T20:29:26.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/north-dakota-news/wbi-energy-files-to-move-forward-with-bakken-east-pipeline-project/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "WBI Energy files to move forward with Bakken East Pipeline Project",
+   "url": "https://www.kxnet.com/north-dakota-news/wbi-energy-files-to-move-forward-with-bakken-east-pipeline-project/",
+   "published": "2026-12-04T20:28:48.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/first-alert-weather-day-saturday-wintry-mix-with-some-travel-trouble/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "First Alert Weather Day Saturday: Wintry mix with some travel trouble",
+   "url": "https://www.valleynewslive.com/2026/12/04/first-alert-weather-day-saturday-wintry-mix-with-some-travel-trouble/",
+   "published": "2026-12-04T20:25:35.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/world/4823414/leaflet-drop-havana-cuba-free-election/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Leaflets dropped over Havana calling for free elections",
+   "url": "https://www.washingtonexaminer.com/news/world/4823414/leaflet-drop-havana-cuba-free-election/",
+   "published": "2026-12-04T20:23:23.000Z",
    "topics": [],
    "election": true,
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/education/6259374-trump-investigating-colleges-race-housing/",
+   "id": "examiner|https://www.washingtonexaminer.com/restoring-america/community-family/4823665/woke-dystopia-barrels-full-steam-ahead-in-washington-state-judge-mandate/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Woke dystopia barrels full steam ahead in Washington state",
+   "url": "https://www.washingtonexaminer.com/restoring-america/community-family/4823665/woke-dystopia-barrels-full-steam-ahead-in-washington-state-judge-mandate/",
+   "published": "2026-12-04T20:23:08.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+   "published": "2026-12-04T20:22:24.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/state-watch/6259937-lindsay-clancy-trial-massachusetts-supreme-court/",
    "source": "The Hill",
    "sourceId": "hill",
    "group": "Center / mixed",
-   "title": "Trump administration investigating dozens of colleges over 'affinity' housing",
-   "url": "https://thehill.com/homenews/education/6259374-trump-investigating-colleges-race-housing/",
-   "published": "2026-12-04T15:27:27.000Z",
+   "title": "Clancy lawyers urge Massachusetts Supreme Court to drop case citing juror ‘hijacking’",
+   "url": "https://thehill.com/homenews/state-watch/6259937-lindsay-clancy-trial-massachusetts-supreme-court/",
+   "published": "2026-12-04T20:22:18.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/ice-cut-training-for-thousands-of-recruits-did-markwayne-mullin-lie-to-congress-about-fixing-that/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "ICE Cut Training for Thousands of Recruits. Did Markwayne Mullin Lie To Congress About Fixing That?",
+   "url": "https://reason.com/2026/12/04/ice-cut-training-for-thousands-of-recruits-did-markwayne-mullin-lie-to-congress-about-fixing-that/",
+   "published": "2026-12-04T20:20:17.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
+   "url": "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report",
+   "published": "2026-12-04T20:16:53.000Z",
    "topics": [],
    "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/policy/healthcare/4823595/smoking-cannabis-probably-cause-cancer-who/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Smoking cannabis ‘probably’ causes cancer, WHO says",
+   "url": "https://www.washingtonexaminer.com/policy/healthcare/4823595/smoking-cannabis-probably-cause-cancer-who/",
+   "published": "2026-12-04T20:15:51.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/senate/4823729/joe-concha-mr-miyagi-mock-jon-ossoff-tried-to-appease-both-wings-the-view/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Joe Concha uses Mr. Miyagi to mock Ossoff’s ‘middle’ approach: ‘Get the squish’",
+   "url": "https://www.washingtonexaminer.com/news/senate/4823729/joe-concha-mr-miyagi-mock-jon-ossoff-tried-to-appease-both-wings-the-view/",
+   "published": "2026-12-04T20:14:14.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "DoorDash impacted by an AI cyberattack: Here's what to know",
+   "url": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/",
+   "published": "2026-12-04T20:13:39.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/justice/4823354/fourth-circuit-maryland-jewish-center-members-carry-guns-self-defense/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Fourth Circuit allows Maryland Jewish center members to carry guns to prayer for self-defense",
+   "url": "https://www.washingtonexaminer.com/news/justice/4823354/fourth-circuit-maryland-jewish-center-members-carry-guns-self-defense/",
+   "published": "2026-12-04T20:11:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Democrats Keep Schumer and Jeffries, Showing the Clout of the Center",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+   "published": "2026-12-04T20:09:07.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/us-economy-loses-6000-jobs-november/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Economists expected 86,000 new jobs. The U.S. lost 6,000 instead.",
+   "url": "https://www.kfyrtv.com/2026/12/04/us-economy-loses-6000-jobs-november/",
+   "published": "2026-12-04T20:08:14.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/us-economy-loses-6000-jobs-november/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Economists expected 86,000 new jobs. The U.S. lost 6,000 instead.",
+   "url": "https://www.valleynewslive.com/2026/12/04/us-economy-loses-6000-jobs-november/",
+   "published": "2026-12-04T20:08:14.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/world/4823403/uk-france-say-russia-new-low-kaliningrad-annexation-rumors/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "UK and France say Russia has hit a ‘new low’ over Kaliningrad annexation rumors",
+   "url": "https://www.washingtonexaminer.com/news/world/4823403/uk-france-say-russia-new-low-kaliningrad-annexation-rumors/",
+   "published": "2026-12-04T20:05:42.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/childcare-now-costs-nearly-40-more-than-rent-study-finds/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Childcare now costs nearly 40% more than rent, study finds",
+   "url": "https://www.kfyrtv.com/2026/12/04/childcare-now-costs-nearly-40-more-than-rent-study-finds/",
+   "published": "2026-12-04T20:03:41.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/childcare-now-costs-nearly-40-more-than-rent-study-finds/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Childcare now costs nearly 40% more than rent, study finds",
+   "url": "https://www.valleynewslive.com/2026/12/04/childcare-now-costs-nearly-40-more-than-rent-study-finds/",
+   "published": "2026-12-04T20:03:41.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-04T20:03:12.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Duffy to keep John Wayne Airport's name in FAA's system despite removal vote",
+   "url": "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/",
+   "published": "2026-12-04T20:00:56.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "motherjones|https://www.motherjones.com/politics/2026/12/john-bolton-prison-court-book-classified-information-leak/",
+   "source": "Mother Jones",
+   "sourceId": "motherjones",
+   "group": "Left-leaning",
+   "title": "John Bolton Sentenced to Six Months in Prison",
+   "url": "https://www.motherjones.com/politics/2026/12/john-bolton-prison-court-book-classified-information-leak/",
+   "published": "2026-12-04T19:59:18.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/irs-reminds-eligible-savers-that-federal-savers-match-starts-2027/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "IRS reminds eligible savers that federal Saver’s Match starts in 2027",
+   "url": "https://www.valleynewslive.com/2026/12/04/irs-reminds-eligible-savers-that-federal-savers-match-starts-2027/",
+   "published": "2026-12-04T19:57:40.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/this-is-gut-punch-father-accused-killing-his-fiance-their-5-children-house-fire/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "‘This is a gut punch’: Father accused of killing his fiancée and their 5 children in house fire",
+   "url": "https://www.kfyrtv.com/2026/12/04/this-is-gut-punch-father-accused-killing-his-fiance-their-5-children-house-fire/",
+   "published": "2026-12-04T19:51:01.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/this-is-gut-punch-father-accused-killing-his-fiance-their-5-children-house-fire/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "‘This is a gut punch’: Father accused of killing his fiancée and their 5 children in house fire",
+   "url": "https://www.valleynewslive.com/2026/12/04/this-is-gut-punch-father-accused-killing-his-fiance-their-5-children-house-fire/",
+   "published": "2026-12-04T19:51:01.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Jensen Huang’s Testimony Reveals Blind Spot on China",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+   "published": "2026-12-04T19:49:50.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
+   "url": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/",
+   "published": "2026-12-04T19:46:27.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Senate Commerce members push to join Lutnick hearing",
+   "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/",
+   "published": "2026-12-04T19:45:44.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Jeffries creates a kitchen Cabinet of close allies",
+   "url": "https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc",
+   "published": "2026-12-04T19:45:20.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Supreme Court clears way for first U.S. military execution in 65 years",
+   "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan",
+   "published": "2026-12-04T19:44:49.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "How one GOP senator got Trump to stop tilting at windmills",
+   "url": "https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills",
+   "published": "2026-12-04T19:44:39.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+   "published": "2026-12-04T19:43:17.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Merz to tell Holocaust survivors he is \"deeply ashamed\" of rising antisemitism in Germany",
+   "url": "https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany",
+   "published": "2026-12-04T19:42:10.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/sports-gaming/6260056-house-to-vote-pcsa-legislation/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "House to hold college sports bill vote next week",
+   "url": "https://thehill.com/policy/sports-gaming/6260056-house-to-vote-pcsa-legislation/",
+   "published": "2026-12-04T19:37:26.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+   "published": "2026-12-04T19:33:51.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Supreme Court declines to halt firing squad execution of Fort Hood shooter Nidal Hasan",
+   "url": "https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/",
+   "published": "2026-12-04T19:29:12.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
+   "url": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
+   "published": "2026-12-04T19:26:20.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/misleading-studies-fuel-alarming-headlines-about-europes-heat-deaths/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Misleading Studies Fuel Alarming Headlines About Europe's Heat Deaths",
+   "url": "https://reason.com/2026/12/04/misleading-studies-fuel-alarming-headlines-about-europes-heat-deaths/",
+   "published": "2026-12-04T19:25:02.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Chinese Princeton student ordered to be released from ICE detention facility",
+   "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
+   "published": "2026-12-04T19:25:01.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/what-do-you-think-true-cost-immigrant-welfare",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "WHAT DO YOU THINK? The true cost of immigrant welfare",
+   "url": "https://www.foxnews.com/politics/what-do-you-think-true-cost-immigrant-welfare",
+   "published": "2026-12-04T19:24:47.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
+   "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+   "published": "2026-12-04T19:24:37.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/kennedy-center-closure-renovation",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Kennedy Center closure and renovation can proceed after judge lifts part of order",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/kennedy-center-closure-renovation",
+   "published": "2026-12-04T19:21:45.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence",
+   "published": "2026-12-04T19:20:09.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/gop-rep-elect-threatens-warpath-against-sens-hawley-kennedy-targeting-reputations",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "GOP rep-elect threatens to go on warpath against Sens. Hawley and Kennedy by targeting 'their reputations'",
+   "url": "https://www.foxnews.com/politics/gop-rep-elect-threatens-warpath-against-sens-hawley-kennedy-targeting-reputations",
+   "published": "2026-12-04T19:17:10.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Judge Blocks Washington State’s Transgender Sports Ban for Now",
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
+   "published": "2026-12-04T19:16:45.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/gas-station-weed-gummies-trigger-next-government-shutdown",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "How ‘gas station weed gummies’ could trigger the next government shutdown",
+   "url": "https://www.foxnews.com/politics/gas-station-weed-gummies-trigger-next-government-shutdown",
+   "published": "2026-12-04T19:12:20.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Watch: Trump helps break ground on Arizona chip factory",
+   "url": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/",
+   "published": "2026-12-04T19:09:19.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/technology/video/2026/dec/04/trump-defends-jensen-huang-after-brutal-us-senate-hearing-video",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Trump defends Jensen Huang after brutal US Senate hearing – video",
+   "url": "https://www.theguardian.com/technology/video/2026/dec/04/trump-defends-jensen-huang-after-brutal-us-senate-hearing-video",
+   "published": "2026-12-04T19:08:08.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/news/local-news/chabad-jewish-center-invites-public-to-hanukkah-menorah-lighting/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Chabad Jewish Center invites public to Hanukkah menorah lighting",
+   "url": "https://www.kxnet.com/news/local-news/chabad-jewish-center-invites-public-to-hanukkah-menorah-lighting/",
+   "published": "2026-12-04T19:00:09.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Trump critic John Bolton gets six months behind bars",
+   "url": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+   "published": "2026-12-04T18:59:21.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "Supreme Court rejects appeal for religious exemption to Maine school vaccine requirements",
+   "url": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+   "published": "2026-12-04T18:52:56.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/senator-blumenthal-s-court-packing-threat-is-extortion-not-reform",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "Senator Blumenthal’s Court-Packing Threat Is Extortion, Not Reform",
+   "url": "https://www.nationalreview.com/article/senator-blumenthal-s-court-packing-threat-is-extortion-not-reform",
+   "published": "2026-12-04T18:50:57.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/fargo-weighs-ending-free-parking-hours-downtown-garages/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Fargo weighs ending free parking hours in Downtown garages",
+   "url": "https://www.valleynewslive.com/2026/12/04/fargo-weighs-ending-free-parking-hours-downtown-garages/",
+   "published": "2026-12-04T18:47:55.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vergeai|https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge: AI",
+   "sourceId": "vergeai",
+   "group": "Tech press",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "published": "2026-12-04T18:45:03.000Z",
+   "topics": [],
+   "election": false,
+   "section": "ai"
+  },
+  {
+   "id": "politico|https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796",
+   "source": "Politico",
+   "sourceId": "politico",
+   "group": "Center / mixed",
+   "title": "New campaign finance reports show how Dems eyeing 2028 set themselves up in 2026",
+   "url": "https://www.politico.com/news/2026/12/04/new-campaign-finance-reports-show-how-dems-eyeing-2028-set-themselves-up-in-2026-01193796",
+   "published": "2026-12-04T18:41:18.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+   "url": "https://www.foxnews.com/politics/john-bolton-sentenced-six-months-classified-documents-iran-hacking",
+   "published": "2026-12-04T18:33:45.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/orange-county-supervisor-janet-nguyen-defends-john-wayne-after-airport-renaming-vote",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
+   "url": "https://www.foxnews.com/politics/orange-county-supervisor-janet-nguyen-defends-john-wayne-after-airport-renaming-vote",
+   "published": "2026-12-04T18:30:20.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+   "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+   "published": "2026-12-04T18:30:04.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+   "url": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
+   "published": "2026-12-04T18:25:38.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+   "published": "2026-12-04T18:22:18.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties",
+   "url": "https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
+   "published": "2026-12-04T18:16:26.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+   "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting",
+   "published": "2026-12-04T18:14:09.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/04/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/",
+   "source": "North Dakota Monitor",
+   "sourceId": "ndmonitor",
+   "group": "Local ND",
+   "title": "US Supreme Court to weigh last-minute purges of suspected noncitizen voters",
+   "url": "https://northdakotamonitor.com/2026/12/04/repub/us-supreme-court-to-weigh-last-minute-purges-of-suspected-noncitizen-voters/",
+   "published": "2026-12-04T18:09:32.000Z",
+   "topics": [
+    "Recounts & courts",
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/fargo-police-monitoring-pets-kept-parked-car-say-theyre-healthy/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Fargo police monitoring pets kept in parked car, say they’re healthy",
+   "url": "https://www.valleynewslive.com/2026/12/04/fargo-police-monitoring-pets-kept-parked-car-say-theyre-healthy/",
+   "published": "2026-12-04T18:09:11.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/why-politicians-love-anti-deepfake-laws/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Why Politicians Love Anti-Deepfake Laws",
+   "url": "https://reason.com/2026/12/04/why-politicians-love-anti-deepfake-laws/",
+   "published": "2026-12-04T18:00:59.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/gop-rep-calls-dc-leaders-cowards-urges-trump-doj-crack-down-gangs-flaunting-crimes-online",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "GOP rep calls DC leaders 'cowards' as he urges Trump DOJ to crack down on gangs flaunting crimes online",
+   "url": "https://www.foxnews.com/politics/gop-rep-calls-dc-leaders-cowards-urges-trump-doj-crack-down-gangs-flaunting-crimes-online",
+   "published": "2026-12-04T17:56:34.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/north-dakota-news/four-pharmacy-benefit-managers-ordered-to-cease-business-in-nd/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Four pharmacy benefit managers ordered to cease business in ND",
+   "url": "https://www.kxnet.com/north-dakota-news/four-pharmacy-benefit-managers-ordered-to-cease-business-in-nd/",
+   "published": "2026-12-04T17:47:00.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/new-poll-challenges-assumptions-about-teenage-boys-and-the-manosphere/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "New Poll Challenges Assumptions About Teenage Boys and the Manosphere",
+   "url": "https://reason.com/2026/12/04/new-poll-challenges-assumptions-about-teenage-boys-and-the-manosphere/",
+   "published": "2026-12-04T17:45:22.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+   "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+   "published": "2026-12-04T17:42:40.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/woman-seriously-injured-when-suv-strikes-truck-trailer-grand-forks-county-crash/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Woman seriously injured when SUV strikes truck and trailer in Grand Forks County crash",
+   "url": "https://www.valleynewslive.com/2026/12/04/woman-seriously-injured-when-suv-strikes-truck-trailer-grand-forks-county-crash/",
+   "published": "2026-12-04T17:40:04.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/man-unexpectedly-dies-hours-after-eating-cheesesteak-report-says/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Man unexpectedly dies hours after eating cheesesteak, report says",
+   "url": "https://www.kfyrtv.com/2026/12/04/man-unexpectedly-dies-hours-after-eating-cheesesteak-report-says/",
+   "published": "2026-12-04T17:39:32.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/04/man-unexpectedly-dies-hours-after-eating-cheesesteak-report-says/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Man unexpectedly dies hours after eating cheesesteak, report says",
+   "url": "https://www.valleynewslive.com/2026/12/04/man-unexpectedly-dies-hours-after-eating-cheesesteak-report-says/",
+   "published": "2026-12-04T17:39:32.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "The Key Moment of Jensen Huang’s Hearing",
+   "url": "https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html",
+   "published": "2026-12-04T17:35:51.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/north-dakota-orders-four-pharmacy-benefit-managers-stop-doing-business-state/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "North Dakota orders four pharmacy benefit managers to stop doing business in state",
+   "url": "https://www.kfyrtv.com/2026/12/04/north-dakota-orders-four-pharmacy-benefit-managers-stop-doing-business-state/",
+   "published": "2026-12-04T17:32:28.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "Second federal judge blocks Trump's proposed arch, adding another barrier to the contentious project",
+   "url": "https://www.pbs.org/newshour/politics/second-federal-judge-blocks-trumps-proposed-arch-adding-another-barrier-to-the-contentious-project",
+   "published": "2026-12-04T17:31:26.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/12-year-old-born-without-limbs-uses-adaptive-hunting-gear-bag-his-first-8-point-buck/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "12-year-old born without limbs uses adaptive hunting gear to bag his first 8-point buck",
+   "url": "https://www.kfyrtv.com/2026/12/04/12-year-old-born-without-limbs-uses-adaptive-hunting-gear-bag-his-first-8-point-buck/",
+   "published": "2026-12-04T17:30:21.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+   "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+   "published": "2026-12-04T17:29:55.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "Democrat Jake Johnson wins Minnesota U.S. House district following recount, flipping GOP-held seat",
+   "url": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
+   "published": "2026-12-04T16:59:10.000Z",
+   "topics": [
+    "House",
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/uconn-retreats-race-focused-dorms-federal-deal-major-strings-attached",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "UConn retreats on race-focused dorms under federal deal with major strings attached",
+   "url": "https://www.foxnews.com/politics/uconn-retreats-race-focused-dorms-federal-deal-major-strings-attached",
+   "published": "2026-12-04T16:58:25.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/news/local-news/new-giving-station-in-minot-turns-a-vending-machine-into-a-way-to-help-neighbors/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "New Giving Station in Minot turns a vending machine into a way to help neighbors",
+   "url": "https://www.kxnet.com/news/local-news/new-giving-station-in-minot-turns-a-vending-machine-into-a-way-to-help-neighbors/",
+   "published": "2026-12-04T16:54:14.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/former-90-day-fianc-cast-member-arrested-death-her-infant-child/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Former ‘90 Day Fiancé’ cast member arrested in death of her infant child",
+   "url": "https://www.kfyrtv.com/2026/12/04/former-90-day-fianc-cast-member-arrested-death-her-infant-child/",
+   "published": "2026-12-04T16:44:48.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum",
+   "url": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
+   "published": "2026-12-04T16:36:33.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "WATCH: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+   "url": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+   "published": "2026-12-04T16:35:06.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/huang-s-rough-day",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "Huang’s Rough Day",
+   "url": "https://www.nationalreview.com/article/huang-s-rough-day",
+   "published": "2026-12-04T16:32:40.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
+   "published": "2026-12-04T16:19:39.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/california-prisons-ban-jewish-currents-magazine/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "California Prisons Ban Jewish Currents Magazine",
+   "url": "https://reason.com/2026/12/04/california-prisons-ban-jewish-currents-magazine/",
+   "published": "2026-12-04T16:18:35.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "insidehighered|https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
+   "source": "Inside Higher Ed",
+   "sourceId": "insidehighered",
+   "group": "Higher ed trade press",
+   "title": "NIH Plans to Require Grantees to Publish Preprints of Findings",
+   "url": "https://www.insidehighered.com/news/quick-takes/2026/12/04/nih-require-grantees-publish-preprints-findings",
+   "published": "2026-12-04T16:15:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "highered"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/news/local-news/new-exhibit-opens-at-taube-museum-of-art-in-minot/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "New exhibit opens at Taube Museum of Art in Minot",
+   "url": "https://www.kxnet.com/news/local-news/new-exhibit-opens-at-taube-museum-of-art-in-minot/",
+   "published": "2026-12-04T16:10:43.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "openai|https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI News",
+   "sourceId": "openai",
+   "group": "Company announcements",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "published": "2026-12-04T16:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "ai"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/trump-gets-dig-reporter-defending-jensen-huang",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Trump gets in dig at reporter while defending Jensen Huang",
+   "url": "https://www.foxnews.com/politics/trump-gets-dig-reporter-defending-jensen-huang",
+   "published": "2026-12-04T15:54:12.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/04/democratic-governors-are-turning-down-a-school-choice-tax-credit-that-costs-them-nothing/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Democratic Governors Are Turning Down a School Choice Tax Credit That Costs Them Nothing",
+   "url": "https://reason.com/2026/12/04/democratic-governors-are-turning-down-a-school-choice-tax-credit-that-costs-them-nothing/",
+   "published": "2026-12-04T15:45:11.000Z",
+   "topics": [
+    "Governors"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/a-misguided-effort-to-add-government-regulation-of-the-internet",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "A Misguided Effort to Add Government Regulation of the Internet",
+   "url": "https://www.nationalreview.com/article/a-misguided-effort-to-add-government-regulation-of-the-internet",
+   "published": "2026-12-04T15:44:47.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified information",
+   "url": "https://www.pbs.org/newshour/politics/ex-trump-adviser-john-bolton-will-be-sentenced-for-sending-classified-material-to-relatives",
+   "published": "2026-12-04T15:36:45.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Martin Rowson on Trump and AI – cartoon",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
+   "published": "2026-12-04T15:35:37.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
    "section": "politics"
   },
   {
@@ -94,59 +2019,7 @@
    "group": "Left-leaning",
    "title": "Nvidia ignored warning signs of smuggling to China.",
    "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/nvidia-ignored-warning-signs-of-smuggling-to-china",
-   "published": "2026-12-04T15:21:35.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/6259282-maga-inc-midterm-spending/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump super PAC spent $471M on bruising midterms",
-   "url": "https://thehill.com/homenews/6259282-maga-inc-midterm-spending/",
-   "published": "2026-12-04T15:17:38.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Senate Republican: Huang was 'compromised and naive'",
-   "url": "https://thehill.com/homenews/senate/6259279-dave-mccormick-jensen-huang-senate-hearing-reaction/",
-   "published": "2026-12-04T15:15:54.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4822984/trump-jensen-huang-rough-senate-grilling-nvidia/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Trump admits Jensen Huang had a rough time during Senate grilling",
-   "url": "https://www.washingtonexaminer.com/news/white-house/4822984/trump-jensen-huang-rough-senate-grilling-nvidia/",
-   "published": "2026-12-04T15:14:53.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4823015/russia-cheap-power-abroad-rationing-at-home/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Putin’s negotiator offers America cheap power. Russians get the bill",
-   "url": "https://www.washingtonexaminer.com/op-eds/4823015/russia-cheap-power-abroad-rationing-at-home/",
-   "published": "2026-12-04T15:10:55.000Z",
+   "published": "2026-12-04T15:21:36.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -158,59 +2031,9 @@
    "group": "Left-leaning",
    "title": "The Public Interrogation of Jensen Huang",
    "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
-   "published": "2026-12-04T15:08:50.000Z",
+   "published": "2026-12-04T15:08:51.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T15:08:12.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/education/6259306-washington-state-transgender-student-athlete-ban/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Judge halts voter-approved ban on transgender students in girls school sports in Washington state",
-   "url": "https://thehill.com/homenews/education/6259306-washington-state-transgender-student-athlete-ban/",
-   "published": "2026-12-04T15:05:59.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4822971/trump-jeffrey-epstein-bill/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Trump says Jeffrey Epstein bill has not yet reached his desk",
-   "url": "https://www.washingtonexaminer.com/news/white-house/4822971/trump-jeffrey-epstein-bill/",
-   "published": "2026-12-04T15:00:32.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/opinion/international/6257650-congressional-review-act-section-301/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump’s tariffs have a congressional Achilles’ heel",
-   "url": "https://thehill.com/opinion/international/6257650-congressional-review-act-section-301/",
-   "published": "2026-12-04T15:00:00.000Z",
-   "topics": [],
-   "election": true,
    "section": "politics"
   },
   {
@@ -221,18 +2044,6 @@
    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
    "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-04T14:59:42.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Huang should fire his lawyers, Mulvaney says",
-   "url": "https://thehill.com/homenews/senate/6259242-mick-mulvaney-jensen-huang-attorneys-nvidia-scandal/",
-   "published": "2026-12-04T14:57:26.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -262,60 +2073,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/administration/6259254-trump-comments-epstein-transparency-act/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump offers first comments on Epstein files bill since it passed House, Senate",
-   "url": "https://thehill.com/homenews/administration/6259254-trump-comments-epstein-transparency-act/",
-   "published": "2026-12-04T14:54:46.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Live updates: John Bolton faces sentencing; US labor market stalls",
-   "url": "https://thehill.com/homenews/administration/6258707-live-updates-trump-nvidia-jensen-huang-john-bolton/",
-   "published": "2026-12-04T14:54:19.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/chuck-schumer-re-election-senate-majority-leader-democratic-reader-responses",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Democratic voters on Schumer’s re-election as Senate majority leader: ‘We feel so betrayed’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/chuck-schumer-re-election-senate-majority-leader-democratic-reader-responses",
-   "published": "2026-12-04T14:53:59.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/education/6259241-princeton-student-ice-dhs-china/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Judge orders release of Princeton student detained by ICE",
-   "url": "https://thehill.com/homenews/education/6259241-princeton-student-ice-dhs-china/",
-   "published": "2026-12-04T14:53:39.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -323,18 +2080,6 @@
    "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
    "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-04T14:52:51.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
-   "url": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
-   "published": "2026-12-04T14:51:45.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -352,18 +2097,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4822986/ban-foreign-dei-spending-serbia-usaid/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Taxpayers shouldn’t bankroll Serbia’s HR department",
-   "url": "https://www.washingtonexaminer.com/op-eds/4822986/ban-foreign-dei-spending-serbia-usaid/",
-   "published": "2026-12-04T14:47:21.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "reason|https://reason.com/2026/12/04/rfk-jr-finally-defined-ultra-processed-foods-the-feds-admit-theyre-not-necessarily-unhealthy/",
    "source": "Reason (libertarian)",
    "sourceId": "reason",
@@ -373,20 +2106,6 @@
    "published": "2026-12-04T14:45:28.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/questions-ask-before-you-fill-prescription/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Questions to ask before you fill a prescription",
-   "url": "https://www.valleynewslive.com/2026/12/04/questions-ask-before-you-fill-prescription/",
-   "published": "2026-12-04T14:40:52.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -404,48 +2123,24 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4822994/taliban-women-names-balkh-hospitals/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "The Taliban’s latest assault on Afghan women is taking their names",
-   "url": "https://www.washingtonexaminer.com/op-eds/4822994/taliban-women-names-balkh-hospitals/",
-   "published": "2026-12-04T14:39:13.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
    "group": "Left-leaning",
    "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
    "url": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
-   "published": "2026-12-04T14:37:50.000Z",
+   "published": "2026-12-04T14:37:51.000Z",
    "topics": [],
    "election": true,
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump defends Huang: 'Toughest questions that I've seen in a long time'",
-   "url": "https://thehill.com/homenews/administration/6259198-donald-trump-jensen-huang-support-senate-nvidia-hearing/",
-   "published": "2026-12-04T14:35:25.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/walz-authorizes-disaster-assistance-winona-county-after-two-cyberattacks/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/walz-authorizes-disaster-assistance-winona-county-after-two-cyberattacks/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "Walz authorizes disaster assistance for Winona County after two cyberattacks",
-   "url": "https://www.valleynewslive.com/2026/12/04/walz-authorizes-disaster-assistance-winona-county-after-two-cyberattacks/",
+   "url": "https://www.kfyrtv.com/2026/12/04/walz-authorizes-disaster-assistance-winona-county-after-two-cyberattacks/",
    "published": "2026-12-04T14:35:01.000Z",
    "topics": [
     "North Dakota"
@@ -466,30 +2161,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/administration/6259205-trump-lutnick-senate-subpoena-insulting/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump: Lutnick subpoena 'somewhat insulting'",
-   "url": "https://thehill.com/homenews/administration/6259205-trump-lutnick-senate-subpoena-insulting/",
-   "published": "2026-12-04T14:30:14.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/opinion/immigration/6257402-democrats-must-expand-immigration/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "To deliver affordability, Democrats must expand immigration",
-   "url": "https://thehill.com/opinion/immigration/6257402-democrats-must-expand-immigration/",
-   "published": "2026-12-04T14:30:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "npr|https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
    "source": "NPR Politics",
    "sourceId": "npr",
@@ -497,30 +2168,6 @@
    "title": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
    "url": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
    "published": "2026-12-04T14:25:02.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/world/4822965/us-objects-proposal-netflix-amazon-apple-bbc-license-fee/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "US objects to proposal that would see Netflix, Amazon, Apple contribute to BBC’s license fee",
-   "url": "https://www.washingtonexaminer.com/news/world/4822965/us-objects-proposal-netflix-amazon-apple-bbc-license-fee/",
-   "published": "2026-12-04T14:22:28.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6259135-donald-trump-east-potomac-park-golf-course-overhaul-advances-national-capital-planning-commission/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump East Potomac golf course plan advances despite opposition",
-   "url": "https://thehill.com/homenews/administration/6259135-donald-trump-east-potomac-park-golf-course-overhaul-advances-national-capital-planning-commission/",
-   "published": "2026-12-04T14:15:46.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -535,32 +2182,6 @@
    "published": "2026-12-04T14:13:38.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/campaigns/congressional/4822922/maga-inc-blew-479-million-midterm-election-losses/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "MAGA Inc. blew $479.69 million on midterm losses",
-   "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4822922/maga-inc-blew-479-million-midterm-election-losses/",
-   "published": "2026-12-04T14:13:27.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/police-officer-shot-south-minneapolis/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Police officer shot in south Minneapolis",
-   "url": "https://www.valleynewslive.com/2026/12/04/police-officer-shot-south-minneapolis/",
-   "published": "2026-12-04T14:09:44.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -585,18 +2206,6 @@
    "title": "The Law of Pseudonymous Litigation in California, a 9-Page Reference Work",
    "url": "https://reason.com/volokh/2026/12/04/the-law-of-pseudonymous-litigation-in-california-a-9-page-reference-work/",
    "published": "2026-12-04T14:02:40.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/los-angeles-city-council-black-representation",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "It’s the powerful body that runs LA – and black representation is at its lowest since 1963",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/los-angeles-city-council-black-representation",
-   "published": "2026-12-04T14:00:54.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -628,35 +2237,6 @@
    "section": "ai"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/ap-calls-minnesotas-1st-congressional-district-race-jake-johnson/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "AP calls Minnesota’s 1st Congressional District race for Jake Johnson",
-   "url": "https://www.valleynewslive.com/2026/12/04/ap-calls-minnesotas-1st-congressional-district-race-jake-johnson/",
-   "published": "2026-12-04T13:54:58.000Z",
-   "topics": [
-    "House",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/klobuchar-led-bill-allowing-use-cloud-computing-csam-investigations-signed-into-law/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Klobuchar-led bill allowing for use of cloud-computing in CSAM investigations signed into law",
-   "url": "https://www.valleynewslive.com/2026/12/04/klobuchar-led-bill-allowing-use-cloud-computing-csam-investigations-signed-into-law/",
-   "published": "2026-12-04T13:46:31.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "reason|https://reason.com/volokh/2026/12/04/ex-husbands-defamation-claim-against-ex-wives-and-ex-stepdaughter-over-child-sexual-assault-accusations-can-go-forward/",
    "source": "Reason (libertarian)",
    "sourceId": "reason",
@@ -669,94 +2249,15 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Economy lost 6,000 jobs in November in negative report",
-   "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4822557/economy-jobs-report-november-trump/",
-   "published": "2026-12-04T13:33:56.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/opinion/4822859/john-wayne-name-removed-airport-because-he-was-white-republican-man/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "John Wayne’s name was removed from Orange County Airport because he was a white, Republican man",
-   "url": "https://www.washingtonexaminer.com/opinion/4822859/john-wayne-name-removed-airport-because-he-was-white-republican-man/",
-   "published": "2026-12-04T13:32:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/unglued-christmas-market-bring-55-makers-west-acres-saturday/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Unglued Christmas Market to bring 55 makers to West Acres on Saturday",
-   "url": "https://www.valleynewslive.com/2026/12/04/unglued-christmas-market-bring-55-makers-west-acres-saturday/",
-   "published": "2026-12-04T13:30:30.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/democrats-midterms-house-seats-flipping-minnesota",
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
    "source": "The Guardian US Politics",
    "sourceId": "guardian",
    "group": "Left-leaning",
-   "title": "Democrats will reach largest House majority since 1990 after flipping Minnesota seat",
-   "url": "https://www.theguardian.com/us-news/2026/dec/04/democrats-midterms-house-seats-flipping-minnesota",
-   "published": "2026-12-04T13:25:50.000Z",
+   "title": "US states fight for AI safety as Trump’s government refuses: ‘When things go wrong, it’s already too late’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
+   "published": "2026-12-04T13:06:12.000Z",
    "topics": [
-    "House"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/nvidia-ceo-faces-bruising-questions-over-affairs-chip-smuggling-contentious-senate-hearing/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Nvidia CEO faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
-   "url": "https://www.valleynewslive.com/2026/12/04/nvidia-ceo-faces-bruising-questions-over-affairs-chip-smuggling-contentious-senate-hearing/",
-   "published": "2026-12-04T13:24:26.000Z",
-   "topics": [
-    "Senate",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/world/4822930/five-killed-russian-nuclear-weapons-research-center/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Five killed at Russian nuclear weapons research center",
-   "url": "https://www.washingtonexaminer.com/news/world/4822930/five-killed-russian-nuclear-weapons-research-center/",
-   "published": "2026-12-04T13:20:13.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/pitbull-with-lil-jon-play-2027-north-dakota-state-fair/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Pitbull with Lil Jon to play 2027 North Dakota State Fair",
-   "url": "https://www.kfyrtv.com/2026/12/04/pitbull-with-lil-jon-play-2027-north-dakota-state-fair/",
-   "published": "2026-12-04T13:02:51.000Z",
-   "topics": [
-    "North Dakota"
+    "Misinformation & AI"
    ],
    "election": true,
    "section": "politics"
@@ -850,6 +2351,18 @@
    "section": "politics"
   },
   {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/04/trans-women-ice-detention-centers",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Trans women allege abuse and isolation while detained in men’s ICE facilities: ‘I am always afraid of being assaulted’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/04/trans-women-ice-detention-centers",
+   "published": "2026-12-04T12:00:51.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
    "id": "reason|https://reason.com/volokh/2026/12/04/8306669/",
    "source": "Reason (libertarian)",
    "sourceId": "reason",
@@ -902,44 +2415,15 @@
    "section": "ai"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome-2/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "County board apologizes after 2,567 omitted early ballots change Ohio House race outcome",
-   "url": "https://www.valleynewslive.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome-2/",
-   "published": "2026-12-04T11:52:30.000Z",
-   "topics": [
-    "House",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-   "published": "2026-12-04T11:43:06.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "npr|https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
    "source": "NPR Politics",
    "sourceId": "npr",
    "group": "Wire & public media",
-   "title": "Sen. Chris Van Hollen on Jensen Huang's Senate testimony and the lingering questions",
+   "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
    "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
    "published": "2026-12-04T11:42:37.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
+   "topics": [],
+   "election": false,
    "section": "politics"
   },
   {
@@ -947,25 +2431,11 @@
    "source": "NPR Politics",
    "sourceId": "npr",
    "group": "Wire & public media",
-   "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+   "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
    "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
    "published": "2026-12-04T11:40:42.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/first-alert-weather-day-this-weekend-light-mix-slick-roads/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "First Alert Weather Day this weekend for light mix & slick roads",
-   "url": "https://www.valleynewslive.com/2026/12/04/first-alert-weather-day-this-weekend-light-mix-slick-roads/",
-   "published": "2026-12-04T11:37:16.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1205,12 +2675,12 @@
    "section": "politics"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/trump-opens-door-arming-syria-expert-warns-repeating-taliban-mistakes",
+   "id": "fox|https://www.foxnews.com/politics/trump-opens-door-terrorist-turned-president-purchase-american-weapons-syria",
    "source": "Fox News Politics",
    "sourceId": "fox",
    "group": "Right-leaning",
-   "title": "Trump opens door to arming Syria as expert warns of repeating Taliban 'mistakes'",
-   "url": "https://www.foxnews.com/politics/trump-opens-door-arming-syria-expert-warns-repeating-taliban-mistakes",
+   "title": "Trump opens door for terrorist-turned-president to purchase American weapons for Syria",
+   "url": "https://www.foxnews.com/politics/trump-opens-door-terrorist-turned-president-purchase-american-weapons-syria",
    "published": "2026-12-04T10:00:03.000Z",
    "topics": [],
    "election": false,
@@ -1224,6 +2694,18 @@
    "title": "The nation’s cartoonists on the week in politics",
    "url": "https://www.politico.com/gallery/2026/12/04/the-nations-cartoonists-on-the-week-in-politics-01192390",
    "published": "2026-12-04T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "U.S. employers cut more jobs in November than they added",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+   "published": "2026-12-04T09:43:48.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -1262,20 +2744,6 @@
    "published": "2026-12-04T08:41:23.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/california-ag-bonta-death-penalty-violates-state-constitution-refuses-defend-court",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "California AG Bonta says death penalty violates state constitution, refuses to defend it in court",
-   "url": "https://www.foxnews.com/politics/california-ag-bonta-death-penalty-violates-state-constitution-refuses-defend-court",
-   "published": "2026-12-04T08:00:41.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1389,100 +2857,6 @@
    "section": "highered"
   },
   {
-   "id": "insidehighered|https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/04/seen-not-heard-review",
-   "source": "Inside Higher Ed",
-   "sourceId": "insidehighered",
-   "group": "Higher ed trade press",
-   "title": "‘Seen but Not Heard’: A Review",
-   "url": "https://www.insidehighered.com/opinion/columns/confessions-community-college-dean/2026/12/04/seen-not-heard-review",
-   "published": "2026-12-04T08:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "highered"
-  },
-  {
-   "id": "reason|https://reason.com/volokh/2026/12/04/open-thread-408/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Open Thread",
-   "url": "https://reason.com/volokh/2026/12/04/open-thread-408/",
-   "published": "2026-12-04T08:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "County board apologizes after 2,567 omitted early ballots change Ohio House race outcome",
-   "url": "https://www.valleynewslive.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome/",
-   "published": "2026-12-04T07:20:16.000Z",
-   "topics": [
-    "House",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "County board apologizes after 2,567 omitted early ballots change Ohio House race outcome",
-   "url": "https://www.kfyrtv.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome/",
-   "published": "2026-12-04T07:20:16.000Z",
-   "topics": [
-    "House",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/sheriff-woman-dead-after-apparent-attack-by-dogs-she-was-hired-watch-thanksgiving/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Sheriff: Woman dead after apparent attack by dogs she was hired to watch on Thanksgiving",
-   "url": "https://www.valleynewslive.com/2026/12/04/sheriff-woman-dead-after-apparent-attack-by-dogs-she-was-hired-watch-thanksgiving/",
-   "published": "2026-12-04T06:05:23.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/sheriff-woman-dead-after-apparent-attack-by-dogs-she-was-hired-watch-thanksgiving/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Sheriff: Woman dead after apparent attack by dogs she was hired to watch on Thanksgiving",
-   "url": "https://www.kfyrtv.com/2026/12/04/sheriff-woman-dead-after-apparent-attack-by-dogs-she-was-hired-watch-thanksgiving/",
-   "published": "2026-12-04T06:05:23.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/ohio-lawmakers-pass-bill-allowing-ten-commandments-schools-charlie-kirk-day",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Ohio lawmakers pass bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
-   "url": "https://www.foxnews.com/politics/ohio-lawmakers-pass-bill-allowing-ten-commandments-schools-charlie-kirk-day",
-   "published": "2026-12-04T05:52:43.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -1512,60 +2886,6 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/president-trump-first-lady-light-national-christmas-tree/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "President Trump and first lady light National Christmas Tree",
-   "url": "https://www.valleynewslive.com/2026/12/04/president-trump-first-lady-light-national-christmas-tree/",
-   "published": "2026-12-04T04:57:35.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/president-trump-first-lady-light-national-christmas-tree/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "President Trump and first lady light National Christmas Tree",
-   "url": "https://www.kfyrtv.com/2026/12/04/president-trump-first-lady-light-national-christmas-tree/",
-   "published": "2026-12-04T04:57:35.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/03/first-alert-weather-day-this-weekend-light-mix-slick-roads/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "First Alert Weather Day this weekend for light mix & slick roads",
-   "url": "https://www.valleynewslive.com/2026/12/03/first-alert-weather-day-this-weekend-light-mix-slick-roads/",
-   "published": "2026-12-04T04:37:20.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Huang Says He Had Security Clearance but Did Not Report His Affair",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/jensen-huang-security-clearance-testimony.html",
-   "published": "2026-12-04T03:59:10.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/trump-golf-course-sculpture-garden-potomac-parks.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -1587,56 +2907,6 @@
    "published": "2026-12-04T03:16:39.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/jensen-huang-tells-congress-dont-remember-senators-question-alleged-chinese-spy-ties",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties",
-   "url": "https://www.foxnews.com/politics/jensen-huang-tells-congress-dont-remember-senators-question-alleged-chinese-spy-ties",
-   "published": "2026-12-04T03:15:28.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/chinas-space-weapon-test-raises-stakes-taiwan-crisis-former-us-arms-control-official-warns",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
-   "url": "https://www.foxnews.com/politics/chinas-space-weapon-test-raises-stakes-taiwan-crisis-former-us-arms-control-official-warns",
-   "published": "2026-12-04T02:41:25.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/amazon-warns-mamdani-backed-delivery-bill-threatens-5000-nyc-jobs-180000-new-yorkers-voice-opposition",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Amazon warns Mamdani-backed delivery bill threatens 5,000 NYC jobs as 180,000 New Yorkers voice opposition",
-   "url": "https://www.foxnews.com/politics/amazon-warns-mamdani-backed-delivery-bill-threatens-5000-nyc-jobs-180000-new-yorkers-voice-opposition",
-   "published": "2026-12-04T02:37:13.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/volokh/2026/12/03/second-amendment-roundup-the-lone-wolf-argument-gets-repeated-in-khaya/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Second Amendment Roundup: The \"Lone Wolf\" Argument Gets Repeated in Khaya",
-   "url": "https://reason.com/volokh/2026/12/03/second-amendment-roundup-the-lone-wolf-argument-gets-repeated-in-khaya/",
-   "published": "2026-12-04T02:36:48.000Z",
-   "topics": [
-    "Ballot measures"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1664,36 +2934,12 @@
    "section": "politics"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
-   "url": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
-   "published": "2026-12-04T01:42:02.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
    "group": "Wire & public media",
    "title": "Carney abandons 2030 climate target as his major projects bill advances",
    "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-04T01:41:18.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/volokh/2026/12/03/satanic-temple-likely-not-entitled-have-krampus-display-in-iowa-state-capitol-rotunda/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Satanic Temple Likely Not Entitled Have Krampus Display in Iowa State Capitol Rotunda",
-   "url": "https://reason.com/volokh/2026/12/03/satanic-temple-likely-not-entitled-have-krampus-display-in-iowa-state-capitol-rotunda/",
    "published": "2026-12-04T01:41:18.000Z",
    "topics": [],
    "election": false,
@@ -1709,108 +2955,6 @@
    "published": "2026-12-04T01:41:14.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/judge-vacates-order-deposition-alleged-victim-cass-county-attempted-murder-case/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Judge vacates order for deposition of alleged victim in Cass County attempted murder case",
-   "url": "https://www.valleynewslive.com/2026/12/04/judge-vacates-order-deposition-alleged-victim-cass-county-attempted-murder-case/",
-   "published": "2026-12-04T01:30:15.000Z",
-   "topics": [
-    "Recounts & courts",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/judge-vacates-order-deposition-alleged-victim-cass-county-attempted-murder-case/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Judge vacates order for deposition of alleged victim in Cass County attempted murder case",
-   "url": "https://www.kfyrtv.com/2026/12/04/judge-vacates-order-deposition-alleged-victim-cass-county-attempted-murder-case/",
-   "published": "2026-12-04T01:30:15.000Z",
-   "topics": [
-    "Recounts & courts",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/they-got-engaged-after-meeting-facebook-he-says-he-lost-52000-an-alleged-scam/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "They got engaged after meeting on Facebook. He says he lost $52,000 in an alleged scam",
-   "url": "https://www.valleynewslive.com/2026/12/04/they-got-engaged-after-meeting-facebook-he-says-he-lost-52000-an-alleged-scam/",
-   "published": "2026-12-04T01:26:02.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/they-got-engaged-after-meeting-facebook-he-says-he-lost-52000-an-alleged-scam/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "They got engaged after meeting on Facebook. He says he lost $52,000 in an alleged scam",
-   "url": "https://www.kfyrtv.com/2026/12/04/they-got-engaged-after-meeting-facebook-he-says-he-lost-52000-an-alleged-scam/",
-   "published": "2026-12-04T01:26:02.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
-   "url": "https://www.valleynewslive.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-   "published": "2026-12-04T01:25:53.000Z",
-   "topics": [
-    "Misinformation & AI",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "DoorDash customers’ personal information exposed in AI cyberattack, company says",
-   "url": "https://www.kfyrtv.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
-   "published": "2026-12-04T01:25:53.000Z",
-   "topics": [
-    "Misinformation & AI",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/doj-accuses-obama-appointed-judge-treating-ilhan-omar-case-differently-than-high-profile-case-against-trump",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "DOJ accuses Obama-appointed judge in Omar probe of deviating from rulings made in case against Trump",
-   "url": "https://www.foxnews.com/politics/doj-accuses-obama-appointed-judge-treating-ilhan-omar-case-differently-than-high-profile-case-against-trump",
-   "published": "2026-12-04T01:14:29.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1852,90 +2996,6 @@
    "section": "politics"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Judge Blocks Washington State’s Transgender Sports Ban for Now",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/washington-state-transgender-girls-sports.html",
-   "published": "2026-12-04T00:50:48.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/mandan-girls-basketball-program-embraces-higher-expectations-2026/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Mandan girls basketball program embraces higher expectations in 2026",
-   "url": "https://www.kfyrtv.com/2026/12/04/mandan-girls-basketball-program-embraces-higher-expectations-2026/",
-   "published": "2026-12-04T00:47:15.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/minot-girls-basketball-embarks-new-season-after-state-championship/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Minot girls basketball embarks on new season after state championship",
-   "url": "https://www.kfyrtv.com/2026/12/04/minot-girls-basketball-embarks-new-season-after-state-championship/",
-   "published": "2026-12-04T00:43:44.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/gov-kelly-armstrong-lays-out-executive-budget-plan-2027-2029-biennium/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Gov. Kelly Armstrong lays out executive budget plan for the 2027-2029 biennium",
-   "url": "https://www.kfyrtv.com/2026/12/04/gov-kelly-armstrong-lays-out-executive-budget-plan-2027-2029-biennium/",
-   "published": "2026-12-04T00:34:45.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/incredibly-difficult-time-firefighter-dies-after-falling-overboard-royal-caribbean-cruise/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "‘Incredibly difficult time’: Firefighter dies after falling overboard on Royal Caribbean cruise",
-   "url": "https://www.valleynewslive.com/2026/12/04/incredibly-difficult-time-firefighter-dies-after-falling-overboard-royal-caribbean-cruise/",
-   "published": "2026-12-04T00:32:16.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/incredibly-difficult-time-firefighter-dies-after-falling-overboard-royal-caribbean-cruise/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "‘Incredibly difficult time’: Firefighter dies after falling overboard on Royal Caribbean cruise",
-   "url": "https://www.kfyrtv.com/2026/12/04/incredibly-difficult-time-firefighter-dies-after-falling-overboard-royal-caribbean-cruise/",
-   "published": "2026-12-04T00:32:16.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -1945,60 +3005,6 @@
    "published": "2026-12-04T00:27:56.000Z",
    "topics": [
     "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Jensen Huang’s New Jackets",
-   "url": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
-   "published": "2026-12-04T00:26:24.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/cover-band-hairball-comes-bismarck/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Cover band Hairball comes to Bismarck",
-   "url": "https://www.kfyrtv.com/2026/12/04/cover-band-hairball-comes-bismarck/",
-   "published": "2026-12-04T00:25:03.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/owners-killed-by-pet-dogs-deputies-say/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Mother, son killed by pet dogs, deputies say",
-   "url": "https://www.valleynewslive.com/2026/12/04/owners-killed-by-pet-dogs-deputies-say/",
-   "published": "2026-12-04T00:21:03.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/owners-killed-by-pet-dogs-deputies-say/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Mother, son killed by pet dogs, deputies say",
-   "url": "https://www.kfyrtv.com/2026/12/04/owners-killed-by-pet-dogs-deputies-say/",
-   "published": "2026-12-04T00:21:03.000Z",
-   "topics": [
-    "North Dakota"
    ],
    "election": true,
    "section": "politics"
@@ -2044,46 +3050,6 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/04/roughly-2600-trade-workers-site-harwood-data-center-campus-company-says/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Roughly 2,600 trade workers on site at Harwood data center campus, company says",
-   "url": "https://www.valleynewslive.com/2026/12/04/roughly-2600-trade-workers-site-harwood-data-center-campus-company-says/",
-   "published": "2026-12-04T00:02:15.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/04/roughly-2600-trade-workers-site-harwood-data-center-campus-company-says/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Roughly 2,600 trade workers on site at Harwood data center campus, company says",
-   "url": "https://www.kfyrtv.com/2026/12/04/roughly-2600-trade-workers-site-harwood-data-center-campus-company-says/",
-   "published": "2026-12-04T00:02:15.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/newsom-draws-ire-grouping-us-china-north-korea-fort-hood-gunman-seeks-reprieve",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Newsom draws ire for grouping US with China and North Korea as Fort Hood gunman seeks reprieve",
-   "url": "https://www.foxnews.com/politics/newsom-draws-ire-grouping-us-china-north-korea-fort-hood-gunman-seeks-reprieve",
-   "published": "2026-12-04T00:02:12.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -2122,20 +3088,6 @@
    "section": "politics"
   },
   {
-   "id": "kxnet|https://www.kxnet.com/news/local-news/woman-donates-over-100000-to-bismarck-police-to-fund-new-k-9/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Woman donates over $100,000 to Bismarck police to fund new K-9",
-   "url": "https://www.kxnet.com/news/local-news/woman-donates-over-100000-to-bismarck-police-to-fund-new-k-9/",
-   "published": "2026-12-03T23:51:52.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -2145,48 +3097,6 @@
    "published": "2026-12-03T23:50:33.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/03/explosion-starts-small-fire-roof-south-elementary-addition-west-fargo/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Explosion at South Elementary construction site in West Fargo injures 1, starts small roof fire",
-   "url": "https://www.valleynewslive.com/2026/12/03/explosion-starts-small-fire-roof-south-elementary-addition-west-fargo/",
-   "published": "2026-12-03T23:48:17.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/03/explosion-south-elementary-construction-site-west-fargo-injures-1-starts-small-roof-fire/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Explosion at South Elementary construction site in West Fargo injures 1, starts small roof fire",
-   "url": "https://www.kfyrtv.com/2026/12/03/explosion-south-elementary-construction-site-west-fargo-injures-1-starts-small-roof-fire/",
-   "published": "2026-12-03T23:48:17.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/03/youtube-tv-is-raising-its-prices-with-notifications-going-out-early-this-week-reports-say/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "YouTube TV is raising its prices, with notifications going out as early as this week, reports say",
-   "url": "https://www.kfyrtv.com/2026/12/03/youtube-tv-is-raising-its-prices-with-notifications-going-out-early-this-week-reports-say/",
-   "published": "2026-12-03T23:44:15.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -2202,34 +3112,6 @@
    "section": "politics"
   },
   {
-   "id": "kxnet|https://www.kxnet.com/north-dakota-news/gov-armstrong-proposes-more-property-tax-relief-stipends-for-teachers-in-budget-address/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Gov. Armstrong proposes more property tax relief, stipends for teachers in budget address",
-   "url": "https://www.kxnet.com/north-dakota-news/gov-armstrong-proposes-more-property-tax-relief-stipends-for-teachers-in-budget-address/",
-   "published": "2026-12-03T23:39:04.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/03/north-dakota-senator-grills-nvidia-ceo-over-alleged-spys-knowledge-him/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "North Dakota Senator grills Nvidia CEO over alleged spy’s knowledge of him",
-   "url": "https://www.kfyrtv.com/2026/12/03/north-dakota-senator-grills-nvidia-ceo-over-alleged-spys-knowledge-him/",
-   "published": "2026-12-03T23:38:08.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -2239,20 +3121,6 @@
    "published": "2026-12-03T23:28:51.000Z",
    "topics": [
     "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/03/how-manage-energy-costs-north-dakota-temperatures-drop/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "How to manage energy costs as North Dakota temperatures drop",
-   "url": "https://www.kfyrtv.com/2026/12/03/how-manage-energy-costs-north-dakota-temperatures-drop/",
-   "published": "2026-12-03T23:27:28.000Z",
-   "topics": [
-    "North Dakota"
    ],
    "election": true,
    "section": "politics"
@@ -2272,20 +3140,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/03/minot-mens-winter-refuge-offers-more-than-shelter-during-winter-months/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Minot Men’s Winter Refuge offers more than shelter during winter months",
-   "url": "https://www.kfyrtv.com/2026/12/03/minot-mens-winter-refuge-offers-more-than-shelter-during-winter-months/",
-   "published": "2026-12-03T23:17:26.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -2296,32 +3150,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "reason|https://reason.com/volokh/2026/12/03/how-many-opinions-has-justice-hiland-actually-written/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "How Many Opinions Has Justice Hiland Actually Written?",
-   "url": "https://reason.com/volokh/2026/12/03/how-many-opinions-has-justice-hiland-actually-written/",
-   "published": "2026-12-03T23:09:05.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Mississippi Republicans Approve Redrawn State Supreme Court Map",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/mississippi-republicans-state-supreme-court-map.html",
-   "published": "2026-12-03T23:01:49.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
   },
   {
    "id": "vergeai|https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
@@ -2345,56 +3173,6 @@
    "published": "2026-12-03T22:57:43.000Z",
    "topics": [
     "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "GOP senator reveals tech giant’s behind-the-scenes lobbying effort before Huang hearing: ‘I did not cooperate’",
-   "url": "https://www.foxnews.com/politics/gop-senator-reveals-tech-giants-behind-the-scenes-lobbying-effort-before-huang-hearing-i-did-not-cooperate",
-   "published": "2026-12-03T22:52:50.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
-   "published": "2026-12-03T22:41:23.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Kushner Sues Author and Publisher of New Book, Calling It a ‘Work of Fiction’",
-   "url": "https://www.nytimes.com/2026/12/03/us/jared-kushner-defamation-lawsuit.html",
-   "published": "2026-12-03T22:36:22.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kxnet|https://www.kxnet.com/news/local-news/minot-woman-holds-gift-drive-for-adults-with-disabilities/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Minot woman holds gift drive for adults with disabilities",
-   "url": "https://www.kxnet.com/news/local-news/minot-woman-holds-gift-drive-for-adults-with-disabilities/",
-   "published": "2026-12-03T22:36:04.000Z",
-   "topics": [
-    "North Dakota"
    ],
    "election": true,
    "section": "politics"
@@ -2450,32 +3228,6 @@
    "section": "ai"
   },
   {
-   "id": "reason|https://reason.com/2026/12/03/jensen-huang-and-nvidia-arent-state-assets-politicians-should-stop-acting-like-they-are/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Jensen Huang and Nvidia Aren't State Assets. Politicians Should Stop Acting Like They Are.",
-   "url": "https://reason.com/2026/12/03/jensen-huang-and-nvidia-arent-state-assets-politicians-should-stop-acting-like-they-are/",
-   "published": "2026-12-03T22:12:50.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kxnet|https://www.kxnet.com/news/local-news/morton-county-council-on-aging-asks-public-for-input-on-facilities-services/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Morton County Council on Aging asks public for input on facilities, services",
-   "url": "https://www.kxnet.com/news/local-news/morton-county-council-on-aging-asks-public-for-input-on-facilities-services/",
-   "published": "2026-12-03T21:57:11.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "npr|https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
    "source": "NPR Politics",
    "sourceId": "npr",
@@ -2502,18 +3254,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/2026/12/03/new-dea-telemedicine-rule-puts-drug-cops-between-family-doctors-and-their-patients/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "New DEA Telemedicine Rule Puts Drug Cops Between Family Doctors and Their Patients",
-   "url": "https://reason.com/2026/12/03/new-dea-telemedicine-rule-puts-drug-cops-between-family-doctors-and-their-patients/",
-   "published": "2026-12-03T21:47:44.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "ndmonitor|https://northdakotamonitor.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/",
    "source": "North Dakota Monitor",
    "sourceId": "ndmonitor",
@@ -2521,46 +3261,6 @@
    "title": "Trump signs measure to speed federal environmental reviews",
    "url": "https://northdakotamonitor.com/2026/12/03/repub/trump-signs-measure-to-speed-federal-environmental-reviews/",
    "published": "2026-12-03T21:35:54.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
-   "published": "2026-12-03T21:21:40.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
-   "url": "https://www.foxnews.com/politics/tech-titan-fumbles-fiery-senate-hearing-china-sales-alleged-spy-ties",
-   "published": "2026-12-03T21:02:23.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kxnet|https://www.kxnet.com/local-sports/minot-united-boys-hockey-reflects-on-season-opener-and-year-two-co-op-expectations/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Minot United boys hockey reflects on season opener and year two co-op expectations",
-   "url": "https://www.kxnet.com/local-sports/minot-united-boys-hockey-reflects-on-season-opener-and-year-two-co-op-expectations/",
-   "published": "2026-12-03T20:58:24.000Z",
    "topics": [
     "North Dakota"
    ],
@@ -2580,18 +3280,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/2026/12/03/congress-permitting-bill-adds-to-a-general-rollback-of-federal-housing-regulations/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Congress' Permitting Bill Adds to a General Rollback of Federal Housing Regulations",
-   "url": "https://reason.com/2026/12/03/congress-permitting-bill-adds-to-a-general-rollback-of-federal-housing-regulations/",
-   "published": "2026-12-03T20:35:31.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -2602,18 +3290,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "reason|https://reason.com/2026/12/03/voters-say-the-rich-get-special-treatment-why-not-end-corporate-welfare/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Voters Say the Rich Get 'Special Treatment.' Why Not End Corporate Welfare?",
-   "url": "https://reason.com/2026/12/03/voters-say-the-rich-get-special-treatment-why-not-end-corporate-welfare/",
-   "published": "2026-12-03T20:20:04.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
   },
   {
    "id": "ndmonitor|https://northdakotamonitor.com/2026/12/03/repub/us-senators-from-both-parties-grill-nvidia-boss-over-relationship-with-chinese-national/",
@@ -2627,56 +3303,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Watch: World's largest wildlife crossing opens in California",
-   "url": "https://www.bbc.co.uk/news/videos/ckj05ny9en1go?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T20:03:29.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
-   "published": "2026-12-03T20:02:21.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/2026/12/03/trump-says-contractors-should-check-with-him-before-answering-congressional-inquiries/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Trump Says Contractors Should Check With Him Before Answering Congressional Inquiries",
-   "url": "https://reason.com/2026/12/03/trump-says-contractors-should-check-with-him-before-answering-congressional-inquiries/",
-   "published": "2026-12-03T19:50:53.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/soros-backed-prosecutor-steve-descano-hot-seat-amid-eye-popping-crime-increase-fairfax-virginia",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
-   "url": "https://www.foxnews.com/politics/soros-backed-prosecutor-steve-descano-hot-seat-amid-eye-popping-crime-increase-fairfax-virginia",
-   "published": "2026-12-03T19:50:04.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -2704,56 +3330,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/2026/12/03/assault-weapon-myths-figured-prominently-in-the-scotus-arguments-about-ar-15-bans/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "'Assault Weapon' Myths Figured Prominently in the SCOTUS Arguments About AR-15 Bans",
-   "url": "https://reason.com/2026/12/03/assault-weapon-myths-figured-prominently-in-the-scotus-arguments-about-ar-15-bans/",
-   "published": "2026-12-03T19:35:17.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kxnet|https://www.kxnet.com/news/local-news/man-charged-in-crash-that-killed-two-mandan-teens-posts-100000-bond/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Man charged in crash that killed two Mandan teens posts $100,000 bond",
-   "url": "https://www.kxnet.com/news/local-news/man-charged-in-crash-that-killed-two-mandan-teens-posts-100000-bond/",
-   "published": "2026-12-03T19:33:48.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/volokh/2026/12/03/the-american-bar-association-proved-its-own-irrelevance-with-failed-attack-on-justice-sullvan/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "The American Bar Association Proved Its Own Irrelevance With Failed Attack On Justice Sullivan",
-   "url": "https://reason.com/volokh/2026/12/03/the-american-bar-association-proved-its-own-irrelevance-with-failed-attack-on-justice-sullvan/",
-   "published": "2026-12-03T19:21:57.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/podcast/2026/12/03/live-freed-up-birthday-extravaganza/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Freed Up Birthday Extravaganza!",
-   "url": "https://reason.com/podcast/2026/12/03/live-freed-up-birthday-extravaganza/",
-   "published": "2026-12-03T19:20:17.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "npr|https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
    "source": "NPR Politics",
    "sourceId": "npr",
@@ -2764,30 +3340,6 @@
    "topics": [
     "Senate"
    ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/ice-weakened-officer-readiness-thousands-recruits-deportation-wing-reducing-training-watchdog",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "ICE 'weakened officer readiness' for thousands of recruits in deportation wing by reducing training: watchdog",
-   "url": "https://www.foxnews.com/politics/ice-weakened-officer-readiness-thousands-recruits-deportation-wing-reducing-training-watchdog",
-   "published": "2026-12-03T19:15:22.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Jeffries, Trump phone call focused on ‘healthcare and immigration’ ahead of new Congress taking office",
-   "url": "https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office",
-   "published": "2026-12-03T19:07:08.000Z",
-   "topics": [],
    "election": true,
    "section": "politics"
   },
@@ -2893,18 +3445,6 @@
    "section": "politics"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Trump and Jeffries Talk Health Care and Immigration in Cordial Call",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-jeffries-call.html",
-   "published": "2026-12-03T18:08:40.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -2915,18 +3455,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Top State Department Lawyer Abruptly Resigns",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/top-state-department-lawyer-resigns.html",
-   "published": "2026-12-03T17:54:41.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "vergeai|https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
@@ -3033,18 +3561,6 @@
    "section": "politics"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
-   "url": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
-   "published": "2026-12-03T17:01:53.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "motherjones|https://www.motherjones.com/politics/2026/12/trumps-not-building-a-ballroom-hes-building-a-convention-center/",
    "source": "Mother Jones",
    "sourceId": "motherjones",
@@ -3093,18 +3609,6 @@
    "section": "ai"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
-   "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html",
-   "published": "2026-12-03T16:15:04.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "axios|https://www.axios.com/2026/12/03/europa-clipper-earth-flyby",
    "source": "Axios",
    "sourceId": "axios",
@@ -3114,44 +3618,6 @@
    "published": "2026-12-03T15:41:34.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Why are tech firms worried about our online security?",
-   "url": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T15:30:34.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vergeai|https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "source": "The Verge: AI",
-   "sourceId": "vergeai",
-   "group": "Tech press",
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "published": "2026-12-03T15:16:24.000Z",
-   "topics": [],
-   "election": false,
-   "section": "ai"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Tech companies issue urgent call for advanced security over AI threat",
-   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-03T14:55:41.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -3222,44 +3688,6 @@
    "title": "Average Global Temperatures Hit a Frightening Milestone Last Month",
    "url": "https://www.motherjones.com/politics/2026/12/november-average-global-temperatures-record-2-celsius-preindustrial-paris-agreement-consequences/",
    "published": "2026-12-03T12:30:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "motherjones|https://www.motherjones.com/politics/2026/12/supreme-court-assualt-rifle-ban-hearing/",
-   "source": "Mother Jones",
-   "sourceId": "motherjones",
-   "group": "Left-leaning",
-   "title": "Supreme Court Puzzles Over How to Overturn Assault Rifle Bans",
-   "url": "https://www.motherjones.com/politics/2026/12/supreme-court-assualt-rifle-ban-hearing/",
-   "published": "2026-12-03T12:30:00.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "motherjones|https://www.motherjones.com/politics/2026/12/jd-vance-is-auditioning-to-lead-the-post-evangelical-right/",
-   "source": "Mother Jones",
-   "sourceId": "motherjones",
-   "group": "Left-leaning",
-   "title": "JD Vance Is Auditioning to Lead the Post-Evangelical Right",
-   "url": "https://www.motherjones.com/politics/2026/12/jd-vance-is-auditioning-to-lead-the-post-evangelical-right/",
-   "published": "2026-12-03T12:30:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "npr|https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-   "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-   "published": "2026-12-03T12:24:02.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -3453,32 +3881,6 @@
    "section": "politics"
   },
   {
-   "id": "npr|https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-   "published": "2026-12-03T10:00:00.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "npr|https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-   "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration",
-   "published": "2026-12-03T10:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "wiredai|https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
    "source": "WIRED: AI",
    "sourceId": "wiredai",
@@ -3526,18 +3928,6 @@
     "Misinformation & AI"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "npr|https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-   "published": "2026-12-03T04:32:36.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -3603,18 +3993,6 @@
    "section": "politics"
   },
   {
-   "id": "axios|https://www.axios.com/2026/12/03/lutnick-senate-testimony-nvidia",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "How Lutnick went from \"no\" to \"LFG\" on Jensen Huang testimony",
-   "url": "https://www.axios.com/2026/12/03/lutnick-senate-testimony-nvidia",
-   "published": "2026-12-03T00:45:11.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -3651,20 +4029,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "npr|https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-   "published": "2026-12-02T23:53:57.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
   },
   {
    "id": "ndmonitor|https://northdakotamonitor.com/2026/12/02/repub/gop-ags-52-members-of-congress-urge-justices-to-take-up-challenge-to-abortion-shield-laws/",
@@ -3726,32 +4090,6 @@
    "title": "Watch: 'The People's Tree' lights up for the season at the US Capitol",
    "url": "https://www.bbc.co.uk/news/videos/c5j9mykklm23o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-02T23:31:13.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kxnet|https://www.kxnet.com/north-dakota-news/bismarck-parents-child-neglect-charges/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Child neglect charges spark protests at ND Capitol",
-   "url": "https://www.kxnet.com/north-dakota-news/bismarck-parents-child-neglect-charges/",
-   "published": "2026-12-02T23:27:06.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "What video is real and what's fake from California storm?",
-   "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T23:24:12.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -3839,82 +4177,6 @@
    "section": "highered"
   },
   {
-   "id": "pbs|https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules",
-   "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules",
-   "published": "2026-12-02T22:12:03.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
-   "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato",
-   "published": "2026-12-02T22:02:06.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/02/jimmy-gomez-resignation-delay-staff-democrat",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Scoop: Jimmy Gomez resignation delayed by staff loss",
-   "url": "https://www.axios.com/2026/12/02/jimmy-gomez-resignation-delay-staff-democrat",
-   "published": "2026-12-02T21:56:31.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/02/cotton-trump-economics-credit-card-rates",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Scoop: Cotton torches GOP's populist flirtation",
-   "url": "https://www.axios.com/2026/12/02/cotton-trump-economics-credit-card-rates",
-   "published": "2026-12-02T21:45:40.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "US Senate passes bill to compel release of more Epstein documents",
-   "url": "https://www.bbc.co.uk/news/articles/cm0evdypv4yno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-02T21:31:29.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Let me be clear: AI is a national emergency | Bernie Sanders",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/02/let-me-be-clear-ai-is-a-national-emergency",
-   "published": "2026-12-02T21:29:49.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "guardian|https://www.theguardian.com/us-news/video/2026/dec/02/better-safer-than-sorry-bernie-sanders-declares-ai-a-national-emergency-video",
    "source": "The Guardian US Politics",
    "sourceId": "guardian",
@@ -3926,32 +4188,6 @@
     "Misinformation & AI"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "WATCH: Nvidia's Jensen Huang testifies in Senate hearing after alleged spy affair",
-   "url": "https://www.pbs.org/newshour/politics/watch-live-nvidias-jensen-huang-expected-to-testify-in-senate-hearing-after-alleged-spy-affair",
-   "published": "2026-12-02T20:43:41.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/politics/how-a-cryptic-message-from-the-trump-administration-is-keeping-these-tps-beneficiaries-in-limbo",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "How a cryptic message from the Trump administration is keeping these TPS beneficiaries in limbo",
-   "url": "https://www.pbs.org/newshour/politics/how-a-cryptic-message-from-the-trump-administration-is-keeping-these-tps-beneficiaries-in-limbo",
-   "published": "2026-12-02T20:34:55.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -4031,34 +4267,6 @@
    "section": "politics"
   },
   {
-   "id": "axios|https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Supreme Court asks: Are AR-15s too popular to ban?",
-   "url": "https://www.axios.com/2026/12/02/supreme-court-ar-15-bans-second-amendment-arguments",
-   "published": "2026-12-02T18:39:04.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
-   "url": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
-   "published": "2026-12-02T18:37:51.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "politico|https://www.politico.com/news/2026/12/02/jack-smith-trump-investigations-memoir-01188693",
    "source": "Politico",
    "sourceId": "politico",
@@ -4068,46 +4276,6 @@
    "published": "2026-12-02T18:14:46.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Lutnick reschedules Senate testimony, which now will be behind closed doors",
-   "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia",
-   "published": "2026-12-02T17:46:28.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/politics/rep-ayanna-pressley-is-released-from-a-hospital-after-being-treated-for-acute-severe-hypertension",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "Rep. Ayanna Pressley is released from a hospital after being treated for acute severe hypertension",
-   "url": "https://www.pbs.org/newshour/politics/rep-ayanna-pressley-is-released-from-a-hospital-after-being-treated-for-acute-severe-hypertension",
-   "published": "2026-12-02T17:30:40.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/politics/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "Senate passes bill allowing states and victims to sue for Epstein files and sends it to Trump",
-   "url": "https://www.pbs.org/newshour/politics/senate-passes-bill-allowing-states-and-victims-to-sue-for-epstein-files-and-sends-it-to-trump",
-   "published": "2026-12-02T17:10:24.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -4137,44 +4305,6 @@
    "section": "politics"
   },
   {
-   "id": "axios|https://www.axios.com/2026/12/02/house-republicans-rule-breakers-change-freedom-caucus",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "House GOP's push to rein in rule breakers falls flat",
-   "url": "https://www.axios.com/2026/12/02/house-republicans-rule-breakers-change-freedom-caucus",
-   "published": "2026-12-02T17:01:39.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/02/warren-buffett-economic-wisdom",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "The economic wisdom of Warren Buffett",
-   "url": "https://www.axios.com/2026/12/02/warren-buffett-economic-wisdom",
-   "published": "2026-12-02T16:58:09.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/politics/watch-survivors-and-house-lawmakers-urge-senate-to-pass-2nd-epstein-files-transparency-act",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "WATCH: Survivors and House lawmakers urge Senate to pass 2nd Epstein Files Transparency Act",
-   "url": "https://www.pbs.org/newshour/politics/watch-survivors-and-house-lawmakers-urge-senate-to-pass-2nd-epstein-files-transparency-act",
-   "published": "2026-12-02T16:56:24.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "wiredai|https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
    "source": "WIRED: AI",
    "sourceId": "wiredai",
@@ -4189,18 +4319,6 @@
    "section": "ai"
   },
   {
-   "id": "pbs|https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "Nvidia's top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
-   "url": "https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang",
-   "published": "2026-12-02T16:08:45.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "politico|https://www.politico.com/news/2026/12/02/louisiana-election-runoff-2026-01187591",
    "source": "Politico",
    "sourceId": "politico",
@@ -4210,30 +4328,6 @@
    "published": "2026-12-02T15:00:00.000Z",
    "topics": [],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Bari Weiss radically overhauled 60 Minutes. So far, it hasn’t moved the needle with viewers",
-   "url": "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
-   "published": "2026-12-02T12:00:30.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/ice-detention-pregnancy",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Revealed: ICE detained 800 pregnant immigrants for unprecedented lengths of time",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/02/ice-detention-pregnancy",
-   "published": "2026-12-02T11:00:30.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -4293,18 +4387,6 @@
    "group": "Right-leaning",
    "title": "<i>Tony —</i> the Year’s Ugliest Movie Character",
    "url": "https://www.nationalreview.com/article/tony-the-year-s-ugliest-movie-character",
-   "published": "2026-12-02T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/looking-at-taiwanese-democracy-from-the-inside",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "Looking at Taiwanese Democracy from the Inside",
-   "url": "https://www.nationalreview.com/article/looking-at-taiwanese-democracy-from-the-inside",
    "published": "2026-12-02T11:00:00.000Z",
    "topics": [],
    "election": false,
@@ -4407,18 +4489,6 @@
    "section": "highered"
   },
   {
-   "id": "natreview|https://www.nationalreview.com/article/warren-buffett-r-i-p",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "Warren Buffett, R.I.P.",
-   "url": "https://www.nationalreview.com/article/warren-buffett-r-i-p",
-   "published": "2026-12-02T02:13:42.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "openai|https://openai.com/index/expanding-our-salesforce-partnership",
    "source": "OpenAI News",
    "sourceId": "openai",
@@ -4443,18 +4513,6 @@
    "topics": [],
    "election": false,
    "section": "highered"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/politics/watch-vance-tells-gop-to-stop-licking-our-wounds-after-losses-and-address-economic-insecurity",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "WATCH: Vance tells GOP to 'stop licking our wounds' after losses and address economic insecurity",
-   "url": "https://www.pbs.org/newshour/politics/watch-vance-tells-gop-to-stop-licking-our-wounds-after-losses-and-address-economic-insecurity",
-   "published": "2026-12-02T00:15:39.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "openai|https://openai.com/business/customer-stories/godaddy",
@@ -4538,47 +4596,6 @@
    "section": "politics"
   },
   {
-   "id": "natreview|https://www.nationalreview.com/article/nato-s-depth-isn-t-necessarily-an-asset",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "NATO’s ‘Depth’ Isn’t Necessarily an Asset",
-   "url": "https://www.nationalreview.com/article/nato-s-depth-isn-t-necessarily-an-asset",
-   "published": "2026-12-01T22:22:30.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/01/repub/us-senate-dems-in-discussions-over-how-to-curb-spending-for-trumps-war-in-iran/",
-   "source": "North Dakota Monitor",
-   "sourceId": "ndmonitor",
-   "group": "Local ND",
-   "title": "US Senate Dems in discussions over how to curb spending for Trump’s war in Iran",
-   "url": "https://northdakotamonitor.com/2026/12/01/repub/us-senate-dems-in-discussions-over-how-to-curb-spending-for-trumps-war-in-iran/",
-   "published": "2026-12-01T21:53:13.000Z",
-   "topics": [
-    "Senate",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/01/audit-panel-recommends-repeal-of-north-dakota-bioscience-grant-program-after-critical-audit/",
-   "source": "North Dakota Monitor",
-   "sourceId": "ndmonitor",
-   "group": "Local ND",
-   "title": "Audit panel recommends repeal of North Dakota bioscience grant program after critical audit",
-   "url": "https://northdakotamonitor.com/2026/12/01/audit-panel-recommends-repeal-of-north-dakota-bioscience-grant-program-after-critical-audit/",
-   "published": "2026-12-01T21:38:50.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "wiredai|https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
    "source": "WIRED: AI",
    "sourceId": "wiredai",
@@ -4589,47 +4606,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Chuck Schumer wins Senate leadership vote – video",
-   "url": "https://www.theguardian.com/us-news/video/2026/dec/01/chuck-schumer-wins-vote-for-senate-majority-leader-video",
-   "published": "2026-12-01T19:09:06.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/01/repub/schumer-defeats-van-hollen-in-closed-door-vote-for-us-senate-majority-leader/",
-   "source": "North Dakota Monitor",
-   "sourceId": "ndmonitor",
-   "group": "Local ND",
-   "title": "Schumer defeats Van Hollen in closed-door vote for US Senate majority leader",
-   "url": "https://northdakotamonitor.com/2026/12/01/repub/schumer-defeats-van-hollen-in-closed-door-vote-for-us-senate-majority-leader/",
-   "published": "2026-12-01T18:46:26.000Z",
-   "topics": [
-    "Senate",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "politico|https://www.politico.com/cartoons/2026/12/01/matt-wuerker-cartoons-december-2026-01186348",
-   "source": "Politico",
-   "sourceId": "politico",
-   "group": "Center / mixed",
-   "title": "December 2026",
-   "url": "https://www.politico.com/cartoons/2026/12/01/matt-wuerker-cartoons-december-2026-01186348",
-   "published": "2026-12-01T16:39:02.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "openai|https://openai.com/index/openai-aws-reinvent-2026",
@@ -4888,12 +4864,12 @@
    "section": "highered"
   },
   {
-   "id": "openai|https://openai.com/business/customer-stories/clay-plugins-openai",
+   "id": "openai|https://openai.com/business/customer-stories/ifood",
    "source": "OpenAI News",
    "sourceId": "openai",
    "group": "Company announcements",
-   "title": "Clay helps sales teams win with Codex and ChatGPT",
-   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "url": "https://openai.com/business/customer-stories/ifood",
    "published": "2026-11-24T00:00:00.000Z",
    "topics": [
     "Models & products"
@@ -4902,12 +4878,12 @@
    "section": "ai"
   },
   {
-   "id": "openai|https://openai.com/business/customer-stories/ifood",
+   "id": "openai|https://openai.com/business/customer-stories/clay-plugins-openai",
    "source": "OpenAI News",
    "sourceId": "openai",
    "group": "Company announcements",
-   "title": "How iFood scales coding agents across 15,000 repositories",
-   "url": "https://openai.com/business/customer-stories/ifood",
+   "title": "Clay helps sales teams win with Codex and ChatGPT",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
    "published": "2026-11-24T00:00:00.000Z",
    "topics": [
     "Models & products"
