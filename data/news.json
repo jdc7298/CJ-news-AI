@@ -1,6 +1,366 @@
 {
- "generatedAt": "2026-12-20T04:43:21.980Z",
+ "generatedAt": "2026-12-20T10:25:56.209Z",
  "items": [
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/premium/4834375/legacy-in-peanuts-books-toms-haisten-willis/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "A legacy in peanuts rekindles memories of a beloved brand",
+   "url": "https://www.washingtonexaminer.com/premium/4834375/legacy-in-peanuts-books-toms-haisten-willis/",
+   "published": "2026-12-20T10:25:36.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Teacher hit 5-year-old boy with autism multiple times for rattling papers, lawyer says",
+   "url": "https://www.kfyrtv.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
+   "published": "2026-12-20T10:18:34.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Teacher hit 5-year-old boy with autism multiple times for rattling papers, lawyer says",
+   "url": "https://www.valleynewslive.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
+   "published": "2026-12-20T10:18:34.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+   "published": "2026-12-20T10:05:08.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Refugees",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+   "published": "2026-12-20T10:01:50.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+   "published": "2026-12-20T10:01:23.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+   "published": "2026-12-20T10:00:50.000Z",
+   "topics": [
+    "Voting & access"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "published": "2026-12-20T10:00:38.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
+   "url": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump",
+   "published": "2026-12-20T10:00:36.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/immigrant-business-owner-turns-tables-socialist-councilman-sat-pledge-allegiance-disgrace",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Immigrant business owner turns tables on his socialist councilman who sat for Pledge of Allegiance: 'Disgrace'",
+   "url": "https://www.foxnews.com/politics/immigrant-business-owner-turns-tables-socialist-councilman-sat-pledge-allegiance-disgrace",
+   "published": "2026-12-20T10:00:22.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "published": "2026-12-20T10:00:19.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/trump-gop-critic-eyes-2028-run-call-return-reagan-conservatism",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Trump GOP critic eyes 2028 run with call for return to Reagan conservatism",
+   "url": "https://www.foxnews.com/politics/trump-gop-critic-eyes-2028-run-call-return-reagan-conservatism",
+   "published": "2026-12-20T10:00:03.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "4 million Americans have no vote in Congress. Who represents them?",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+   "published": "2026-12-20T10:00:00.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4836695/jesus-king-of-the-jews-christmas-no-kings/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "No Kings? Christmas tells a different story",
+   "url": "https://www.washingtonexaminer.com/op-eds/4836695/jesus-king-of-the-jews-christmas-no-kings/",
+   "published": "2026-12-20T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/opinion/editorials/4839123/trump-nypd-take-on-subway-crime/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Trump and the NYPD take on subway crime",
+   "url": "https://www.washingtonexaminer.com/opinion/editorials/4839123/trump-nypd-take-on-subway-crime/",
+   "published": "2026-12-20T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4838393/christmas-story-bible-tyndale/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Do our children still know the Christmas story?",
+   "url": "https://www.washingtonexaminer.com/op-eds/4838393/christmas-story-bible-tyndale/",
+   "published": "2026-12-20T09:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Senate sinks $1.15 trillion defense bill",
+   "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+   "published": "2026-12-20T08:38:03.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Senate passes bipartisan health care package",
+   "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
+   "published": "2026-12-20T08:19:38.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Senate passes short-term FISA renewal measures",
+   "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
+   "published": "2026-12-20T08:15:19.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/volokh/2026/12/20/open-thread-424/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Open Thread",
+   "url": "https://reason.com/volokh/2026/12/20/open-thread-424/",
+   "published": "2026-12-20T08:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+   "published": "2026-12-20T07:56:49.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+   "published": "2026-12-20T06:51:42.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Senate passes landmark college sports bill, sending it to Trump",
+   "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
+   "published": "2026-12-20T06:48:14.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+   "published": "2026-12-20T06:27:11.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/bismarck-toy-show-shoppers-find-sweet-holiday-tradition/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Bismarck toy show shoppers find a sweet holiday tradition",
+   "url": "https://www.kfyrtv.com/2026/12/20/bismarck-toy-show-shoppers-find-sweet-holiday-tradition/",
+   "published": "2026-12-20T05:41:31.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/wreaths-across-america-draws-2700-north-dakota-veterans-cemetery/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Wreaths Across America draws 2,700 to North Dakota Veterans Cemetery",
+   "url": "https://www.kfyrtv.com/2026/12/20/wreaths-across-america-draws-2700-north-dakota-veterans-cemetery/",
+   "published": "2026-12-20T05:16:05.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
+   "url": "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
+   "published": "2026-12-20T05:09:47.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+   "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+   "published": "2026-12-20T05:02:02.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
   {
    "id": "vnl|https://www.valleynewslive.com/2026/12/20/detached-garage-damaged-fire-climax-no-injuries-reported/",
    "source": "Valley News Live (Fargo)",
@@ -51,20 +411,6 @@
    "published": "2026-12-20T04:09:00.000Z",
    "topics": [
     "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-   "published": "2026-12-20T04:07:34.000Z",
-   "topics": [
-    "Recounts & courts"
    ],
    "election": true,
    "section": "politics"
@@ -201,18 +547,6 @@
    "section": "politics"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-   "published": "2026-12-20T02:11:34.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kxnet|https://www.kxnet.com/news/national-wreaths-across-america-ceremony-held-at-north-dakota-veterans-cemetery/",
    "source": "KX News (Bismarck)",
    "sourceId": "kxnet",
@@ -220,6 +554,20 @@
    "title": "National Wreaths Across America Ceremony held at North Dakota Veterans Cemetery",
    "url": "https://www.kxnet.com/news/national-wreaths-across-america-ceremony-held-at-north-dakota-veterans-cemetery/",
    "published": "2026-12-20T01:45:26.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+   "url": "https://www.kfyrtv.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "published": "2026-12-20T01:39:55.000Z",
    "topics": [
     "North Dakota"
    ],
@@ -651,30 +999,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
-   "url": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
-   "published": "2026-12-19T20:43:30.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "TPUSA crowd roars as ex-Trump aide John McEntee blasts Iran war as 'mistake'",
-   "url": "https://thehill.com/homenews/administration/6292792-john-mcentee-trump-iran-war-mistake/",
-   "published": "2026-12-19T20:37:33.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/19/manhunt-underway-georgia-murder-suspect-who-escaped-hospital-police-say/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -750,18 +1074,6 @@
    "title": "'Tis the Season for IEEPA Tariff Refunds",
    "url": "https://reason.com/volokh/2026/12/19/tis-the-season-for-ieepa-tariff-refunds/",
    "published": "2026-12-19T19:51:34.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/senate/4840722/thune-roberts-heritage-foundation-into-ground/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Thune calls Kevin Roberts ‘irrelevant’ and says he’s run ‘Heritage Foundation into the ground’",
-   "url": "https://www.washingtonexaminer.com/news/senate/4840722/thune-roberts-heritage-foundation-into-ground/",
-   "published": "2026-12-19T19:50:36.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -847,56 +1159,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Rubio clears way for deportation of all Somali refugees who have not become permanent US residents",
-   "url": "https://www.washingtonexaminer.com/policy/immigration/4840706/rubio-dhs-remove-somali-refugee-not-permanent-us-resident/",
-   "published": "2026-12-19T19:04:43.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/opinion/immigration/6289168-democrats-plan-immigration-reform/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump’s economically foolish immigration policies are hurting America",
-   "url": "https://thehill.com/opinion/immigration/6289168-democrats-plan-immigration-reform/",
-   "published": "2026-12-19T19:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/in_focus/4829841/low-gop-voter-turnout-midterms-2028/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Was it vote-switching or turnout that cost the GOP the midterm elections? The answer could decide 2028",
-   "url": "https://www.washingtonexaminer.com/in_focus/4829841/low-gop-voter-turnout-midterms-2028/",
-   "published": "2026-12-19T19:00:00.000Z",
-   "topics": [
-    "Voting & access"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
-   "url": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
-   "published": "2026-12-19T18:43:28.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/19/release-rudolph-peta-wants-norad-stop-showing-reindeer-santa-tracker/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -939,18 +1201,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Booker’s stand on Trump judicial nominee could keep Congress working until Christmas or beyond",
-   "url": "https://thehill.com/homenews/senate/6292743-booker-delays-butler-nomination/",
-   "published": "2026-12-19T18:27:04.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -977,12 +1227,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/19/arlington-national-cemetery-hosts-wreaths-across-america/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kxnet|https://www.kxnet.com/news/central-mclean-cruises-to-class-b-semifinal-spot/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
    "group": "Local ND",
-   "title": "Arlington National Cemetery hosts Wreaths Across America",
-   "url": "https://www.valleynewslive.com/2026/12/19/arlington-national-cemetery-hosts-wreaths-across-america/",
+   "title": "Central McLean carries new chemistry into Our Redeemers title game rematch",
+   "url": "https://www.kxnet.com/news/central-mclean-cruises-to-class-b-semifinal-spot/",
    "published": "2026-12-19T17:15:00.000Z",
    "topics": [
     "North Dakota"
@@ -991,12 +1241,12 @@
    "section": "politics"
   },
   {
-   "id": "kxnet|https://www.kxnet.com/news/central-mclean-cruises-to-class-b-semifinal-spot/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/19/arlington-national-cemetery-hosts-wreaths-across-america/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
-   "title": "Central McLean carries new chemistry into Our Redeemers title game rematch",
-   "url": "https://www.kxnet.com/news/central-mclean-cruises-to-class-b-semifinal-spot/",
+   "title": "Arlington National Cemetery hosts Wreaths Across America",
+   "url": "https://www.valleynewslive.com/2026/12/19/arlington-national-cemetery-hosts-wreaths-across-america/",
    "published": "2026-12-19T17:15:00.000Z",
    "topics": [
     "North Dakota"
@@ -1709,20 +1959,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/reports-former-bison-head-coach-matt-entz-near-deal-with-wake-forest/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Reports: Former Bison head coach Matt Entz near deal with Wake Forest",
-   "url": "https://www.kfyrtv.com/2026/12/19/reports-former-bison-head-coach-matt-entz-near-deal-with-wake-forest/",
-   "published": "2026-12-19T04:53:09.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/19/reports-former-bison-head-coach-matt-entz-near-deal-with-wake-forest/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -1763,48 +1999,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/2-michigan-deputies-shot-critically-injured-while-responding-welfare-check-suspect-dead/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "2 Michigan deputies shot, critically injured while responding to welfare check; suspect dead",
-   "url": "https://www.kfyrtv.com/2026/12/19/2-michigan-deputies-shot-critically-injured-while-responding-welfare-check-suspect-dead/",
-   "published": "2026-12-19T03:43:41.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/19/2-michigan-deputies-shot-critically-injured-while-responding-welfare-check-suspect-dead/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "2 Michigan deputies shot, critically injured while responding to welfare check; suspect dead",
-   "url": "https://www.valleynewslive.com/2026/12/19/2-michigan-deputies-shot-critically-injured-while-responding-welfare-check-suspect-dead/",
-   "published": "2026-12-19T03:43:41.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/suspect-killed-after-officer-k-9-stabbed-while-serving-warrant-man-accused-stabbing-family-member/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Suspect killed after officer, K-9 stabbed while serving warrant to man accused of stabbing a family member",
-   "url": "https://www.kfyrtv.com/2026/12/19/suspect-killed-after-officer-k-9-stabbed-while-serving-warrant-man-accused-stabbing-family-member/",
-   "published": "2026-12-19T02:39:39.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -1824,20 +2018,6 @@
    "title": "Congress passes first full farm bill in eight years",
    "url": "https://www.kxnet.com/news/national-news/congress-passes-first-full-farm-bill-in-eight-years/",
    "published": "2026-12-19T01:20:29.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/state-senator-looking-into-potential-closure-rolette-county-skilled-nursing-home/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "State Senator looking into potential closure of Rolette County skilled nursing home",
-   "url": "https://www.kfyrtv.com/2026/12/19/state-senator-looking-into-potential-closure-rolette-county-skilled-nursing-home/",
-   "published": "2026-12-19T01:11:38.000Z",
    "topics": [
     "North Dakota"
    ],
@@ -2106,18 +2286,6 @@
    "section": "politics"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "College Students Search for Spouses at Turning Point USA’s Speed-Dating Event",
-   "url": "https://www.nytimes.com/2026/12/18/us/politics/turning-point-usa-speed-dating.html",
-   "published": "2026-12-18T22:14:50.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "ndmonitor|https://northdakotamonitor.com/2026/12/18/repub/bill-regulating-college-sports-pay-tied-up-in-us-senates-lengthy-to-do-list/",
    "source": "North Dakota Monitor",
    "sourceId": "ndmonitor",
@@ -2353,18 +2521,6 @@
    "section": "highered"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/chicago-officials-fast-track-push-erase-andrew-jackson-name-park-cut-public-comment-time-half",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Chicago officials fast-track push to erase Andrew Jackson’s name from park, cut public comment time in half",
-   "url": "https://www.foxnews.com/politics/chicago-officials-fast-track-push-erase-andrew-jackson-name-park-cut-public-comment-time-half",
-   "published": "2026-12-18T20:12:53.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "ndmonitor|https://northdakotamonitor.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/",
    "source": "North Dakota Monitor",
    "sourceId": "ndmonitor",
@@ -2386,18 +2542,6 @@
    "title": "Thomas and Alito: The Most Independent Justices of the Modern Era",
    "url": "https://reason.com/volokh/2026/12/18/thomas-and-alito-the-most-independent-justices-of-the-modern-era/",
    "published": "2026-12-18T20:05:17.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "9 Ways Science Is Under Siege",
-   "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-   "published": "2026-12-18T20:03:46.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -2436,20 +2580,6 @@
    "published": "2026-12-18T19:39:58.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/cory-booker-through-night-senate-speech-fizzles-2-hours-delaying-farm-bill-supports",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Cory Booker's 'through the night' Senate speech fizzles out after 2 hours, delaying farm bill he supports",
-   "url": "https://www.foxnews.com/politics/cory-booker-through-night-senate-speech-fizzles-2-hours-delaying-farm-bill-supports",
-   "published": "2026-12-18T19:39:19.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -2514,42 +2644,6 @@
     "Misinformation & AI"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
-   "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
-   "published": "2026-12-18T18:57:06.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Congress Defied Trump on Epstein Files Transparency Act Veto by a Historic Margin",
-   "url": "https://www.nytimes.com/2026/12/18/us/politics/congress-trump-epstein-historic-veto-override.html",
-   "published": "2026-12-18T18:47:02.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/man-arrested-allegedly-kicking-ice-officer-fleeing-attack-caught-camera",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Man arrested after allegedly kicking ICE officer then fleeing in attack caught on camera",
-   "url": "https://www.foxnews.com/politics/man-arrested-allegedly-kicking-ice-officer-fleeing-attack-caught-camera",
-   "published": "2026-12-18T18:18:41.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -2625,32 +2719,6 @@
    "section": "politics"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
-   "url": "https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
-   "published": "2026-12-18T17:27:44.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
-   "url": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
-   "published": "2026-12-18T17:27:15.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "reason|https://reason.com/2026/12/18/mamdanis-education-plan-for-nyc-is-out-and-its-actually-not-terrible/",
    "source": "Reason (libertarian)",
    "sourceId": "reason",
@@ -2714,18 +2782,6 @@
    "section": "politics"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Congress Clears First Long-Term Farm Bill in Nearly a Decade",
-   "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-passes-farm-bill.html",
-   "published": "2026-12-18T16:16:42.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -2778,18 +2834,6 @@
    "section": "politics"
   },
   {
-   "id": "npr|https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-   "published": "2026-12-18T15:52:14.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "axios|https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
    "source": "Axios",
    "sourceId": "axios",
@@ -2797,18 +2841,6 @@
    "title": "House Ethics refers Cory Mills to DOJ after sweeping misconduct probe",
    "url": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct",
    "published": "2026-12-18T15:48:06.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
-   "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
-   "published": "2026-12-18T15:46:02.000Z",
    "topics": [],
    "election": true,
    "section": "politics"
@@ -2826,18 +2858,6 @@
    "section": "politics"
   },
   {
-   "id": "npr|https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-   "published": "2026-12-18T15:26:52.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "reason|https://reason.com/2026/12/18/think-californias-property-insurance-is-a-mess-wait-until-the-state-runs-it/",
    "source": "Reason (libertarian)",
    "sourceId": "reason",
@@ -2845,18 +2865,6 @@
    "title": "Think California's Property Insurance Is a Mess? Wait Until the State Runs It.",
    "url": "https://reason.com/2026/12/18/think-californias-property-insurance-is-a-mess-wait-until-the-state-runs-it/",
    "published": "2026-12-18T15:00:13.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/2026/12/18/avengers-doomsday-is-pure-superhero-slop/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Avengers: Doomsday Is Pure Superhero Slop",
-   "url": "https://reason.com/2026/12/18/avengers-doomsday-is-pure-superhero-slop/",
-   "published": "2026-12-18T14:45:10.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -4238,18 +4246,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-   "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-17T07:52:54.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
   },
   {
    "id": "hechinger|https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse/",
