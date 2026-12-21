@@ -1,6 +1,239 @@
 {
- "generatedAt": "2026-12-20T22:46:21.018Z",
+ "generatedAt": "2026-12-21T01:35:38.783Z",
  "items": [
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "After Long Standstill, Federal Election Commission Can Resume Its Work",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
+   "published": "2026-12-21T00:40:07.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Klobuchar: Resistance to Operation Metro Surge among ‘top civil rights movements of our century’",
+   "url": "https://thehill.com/homenews/state-watch/6293860-amy-klobuchar-operation-metro-surge-resistance-civil-rights-movements/",
+   "published": "2026-12-21T00:23:57.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "US Senate passes export-control bill amid Nvidia concerns",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "published": "2026-12-21T00:19:42.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Newsom ‘doesn’t understand’ politics and hasn’t impressed voters nationwide, Dingell says",
+   "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841013/newsom-doesnt-understand-politics-hasnt-impressed-voters-dingell/",
+   "published": "2026-12-21T00:15:02.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/congress-passes-bill-requiring-infant-formula-makers-report-contamination-within-day/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Congress passes bill requiring infant formula makers to report contamination within a day",
+   "url": "https://www.valleynewslive.com/2026/12/20/congress-passes-bill-requiring-infant-formula-makers-report-contamination-within-day/",
+   "published": "2026-12-20T23:53:34.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/minot-couple-spread-christmas-cheer-santa-mrs-claus/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Minot couple spread Christmas cheer as Santa and Mrs. Claus",
+   "url": "https://www.kfyrtv.com/2026/12/20/minot-couple-spread-christmas-cheer-santa-mrs-claus/",
+   "published": "2026-12-20T23:40:34.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/mamdanis-anti-rich-push-backfires-wealthy-cash-nyc-home-sales",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Mamdani’s anti-rich push backfires as wealthy cash in on NYC home sales",
+   "url": "https://www.foxnews.com/politics/mamdanis-anti-rich-push-backfires-wealthy-cash-nyc-home-sales",
+   "published": "2026-12-20T23:32:12.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/congress-passes-health-care-package-with-infant-formula-rural-hospital-provisions/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Congress passes health care package with infant formula, rural hospital provisions",
+   "url": "https://www.kfyrtv.com/2026/12/20/congress-passes-health-care-package-with-infant-formula-rural-hospital-provisions/",
+   "published": "2026-12-20T23:31:14.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+   "url": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms",
+   "published": "2026-12-20T23:24:18.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/news/dickinson-man-35-killed-in-highway-85-rollover/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Dickinson man, 35, killed in Highway 85 rollover",
+   "url": "https://www.kxnet.com/news/dickinson-man-35-killed-in-highway-85-rollover/",
+   "published": "2026-12-20T23:15:54.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
+   "url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
+   "published": "2026-12-20T23:13:31.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+   "published": "2026-12-20T23:07:02.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/fargo-commissioners-consider-final-adoption-rental-car-tax-lodging-ordinances-dec-21/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Fargo commissioners to consider final adoption of rental car tax, lodging ordinances Dec. 21",
+   "url": "https://www.valleynewslive.com/2026/12/20/fargo-commissioners-consider-final-adoption-rental-car-tax-lodging-ordinances-dec-21/",
+   "published": "2026-12-20T23:06:16.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/defense-bill-with-north-dakota-military-projects-stalls-senate/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Defense bill with North Dakota military projects stalls in Senate",
+   "url": "https://www.kfyrtv.com/2026/12/20/defense-bill-with-north-dakota-military-projects-stalls-senate/",
+   "published": "2026-12-20T22:54:55.000Z",
+   "topics": [
+    "Senate",
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Vance hecklers at Turning Point were coordinated by Nick Fuentes: Report",
+   "url": "https://thehill.com/homenews/administration/6293781-fuentes-backed-vance-hecklers/",
+   "published": "2026-12-20T22:52:55.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "JD Vance Heckled at Turning Point Conference",
+   "url": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
+   "published": "2026-12-20T22:50:19.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Vance allies think Murdoch outlets are trying to sabotage the VP",
+   "url": "https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028",
+   "published": "2026-12-20T22:50:08.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/one-seriously-injured-after-i-29-crash/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "One seriously injured after I-29 crash",
+   "url": "https://www.kfyrtv.com/2026/12/20/one-seriously-injured-after-i-29-crash/",
+   "published": "2026-12-20T22:43:52.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
   {
    "id": "axios|https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028",
    "source": "Axios",
@@ -128,18 +361,6 @@
    "section": "politics"
   },
   {
-   "id": "nyt|https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "JD Vance Heckled at Turning Point Conference",
-   "url": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
-   "published": "2026-12-20T21:56:39.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "fox|https://www.foxnews.com/politics/attorney-cancel-andrew-jackson-leads-group-gave-1m-obama-presidential-center",
    "source": "Fox News Politics",
    "sourceId": "fox",
@@ -186,6 +407,20 @@
    "group": "Local ND",
    "title": "Hoeven votes against college sports bill, Cramer votes for it",
    "url": "https://www.valleynewslive.com/2026/12/20/hoeven-votes-against-college-sports-bill-cramer-votes-it/",
+   "published": "2026-12-20T21:30:49.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/hoeven-votes-against-college-sports-bill-cramer-votes-it/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Hoeven votes against college sports bill, Cramer votes for it",
+   "url": "https://www.kfyrtv.com/2026/12/20/hoeven-votes-against-college-sports-bill-cramer-votes-it/",
    "published": "2026-12-20T21:30:49.000Z",
    "topics": [
     "North Dakota"
@@ -324,7 +559,7 @@
    "group": "Left-leaning",
    "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
    "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-   "published": "2026-12-20T20:14:51.000Z",
+   "published": "2026-12-20T20:14:52.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -370,12 +605,12 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
    "title": "Murder suspect captured back at hospital after escape, authorities say",
-   "url": "https://www.kfyrtv.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
+   "url": "https://www.valleynewslive.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
    "published": "2026-12-20T19:57:31.000Z",
    "topics": [
     "North Dakota"
@@ -384,12 +619,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "Murder suspect captured back at hospital after escape, authorities say",
-   "url": "https://www.valleynewslive.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
+   "url": "https://www.kfyrtv.com/2026/12/20/murder-suspect-captured-back-hospital-after-escape-authorities-say/",
    "published": "2026-12-20T19:57:31.000Z",
    "topics": [
     "North Dakota"
@@ -474,12 +709,12 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/week-ahead-washington-december-20/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/week-ahead-washington-december-20/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
    "title": "Week Ahead in Washington: December 20",
-   "url": "https://www.kfyrtv.com/2026/12/20/week-ahead-washington-december-20/",
+   "url": "https://www.valleynewslive.com/2026/12/20/week-ahead-washington-december-20/",
    "published": "2026-12-20T18:43:49.000Z",
    "topics": [
     "North Dakota"
@@ -488,12 +723,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/20/week-ahead-washington-december-20/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/week-ahead-washington-december-20/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "Week Ahead in Washington: December 20",
-   "url": "https://www.valleynewslive.com/2026/12/20/week-ahead-washington-december-20/",
+   "url": "https://www.kfyrtv.com/2026/12/20/week-ahead-washington-december-20/",
    "published": "2026-12-20T18:43:49.000Z",
    "topics": [
     "North Dakota"
@@ -578,12 +813,12 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
    "title": "New laws for employers in 2027: What changes Jan. 1 in your state",
-   "url": "https://www.kfyrtv.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
+   "url": "https://www.valleynewslive.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
    "published": "2026-12-20T18:02:16.000Z",
    "topics": [
     "North Dakota"
@@ -592,12 +827,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "New laws for employers in 2027: What changes Jan. 1 in your state",
-   "url": "https://www.valleynewslive.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
+   "url": "https://www.kfyrtv.com/2026/12/20/new-laws-employers-2027-what-changes-jan-1-your-state/",
    "published": "2026-12-20T18:02:16.000Z",
    "topics": [
     "North Dakota"
@@ -682,18 +917,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Kim accuses Lutnick of ‘selling out our national security’ in Nvidia scandal",
-   "url": "https://thehill.com/policy/technology/6293412-senator-kim-calls-lutnick-resignation/",
-   "published": "2026-12-20T17:32:23.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -744,18 +967,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/senate/6293325-kennedy-nividia-national-security/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Kennedy on export control changes: 'This is pancreatic cancer serious'",
-   "url": "https://thehill.com/homenews/senate/6293325-kennedy-nividia-national-security/",
-   "published": "2026-12-20T17:17:48.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -765,20 +976,6 @@
    "published": "2026-12-20T17:12:28.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Senate unanimously passes chip bills amid Nvidia fallout",
-   "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
-   "published": "2026-12-20T17:02:11.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -922,18 +1119,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4838381/republican-party-midterm-elections-losses-gop-strategy/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "How the Republican Party can recover in 2027",
-   "url": "https://www.washingtonexaminer.com/op-eds/4838381/republican-party-midterm-elections-losses-gop-strategy/",
-   "published": "2026-12-20T16:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -972,12 +1157,12 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
    "title": "Police investigating alleged incident involving opossum at fraternity",
-   "url": "https://www.kfyrtv.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
+   "url": "https://www.valleynewslive.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
    "published": "2026-12-20T15:49:10.000Z",
    "topics": [
     "North Dakota"
@@ -986,12 +1171,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "Police investigating alleged incident involving opossum at fraternity",
-   "url": "https://www.valleynewslive.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
+   "url": "https://www.kfyrtv.com/2026/12/20/police-investigating-alleged-incident-involving-opossum-fraternity/",
    "published": "2026-12-20T15:49:10.000Z",
    "topics": [
     "North Dakota"
@@ -1011,18 +1196,6 @@
     "Misinformation & AI"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Haley Stevens says she would consider working for Trump despite being a Democrat",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
-   "published": "2026-12-20T15:33:41.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -1116,12 +1289,12 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
    "title": "‘My military career’s f****** over’: Airman found guilty in deadly wrong-way crash",
-   "url": "https://www.kfyrtv.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
+   "url": "https://www.valleynewslive.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
    "published": "2026-12-20T13:57:47.000Z",
    "topics": [
     "North Dakota"
@@ -1130,12 +1303,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "‘My military career’s f****** over’: Airman found guilty in deadly wrong-way crash",
-   "url": "https://www.valleynewslive.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
+   "url": "https://www.kfyrtv.com/2026/12/20/my-military-careers-f-over-airman-found-guilty-deadly-wrong-way-crash/",
    "published": "2026-12-20T13:57:47.000Z",
    "topics": [
     "North Dakota"
@@ -1151,18 +1324,6 @@
    "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
    "url": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
    "published": "2026-12-20T13:12:16.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-   "published": "2026-12-20T13:10:23.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -1189,6 +1350,20 @@
    "published": "2026-12-20T13:00:00.000Z",
    "topics": [],
    "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/news/top-stories/minot-woman-71-dies-in-rollover-crash-near-washburn/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Minot woman, 71, dies in rollover crash near Washburn",
+   "url": "https://www.kxnet.com/news/top-stories/minot-woman-71-dies-in-rollover-crash-near-washburn/",
+   "published": "2026-12-20T12:43:00.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
    "section": "politics"
   },
   {
@@ -1278,12 +1453,12 @@
    "section": "ai"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/missing-grandmothers-body-found-submerged-car-days-after-she-sent-im-drowning-text/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/missing-grandmothers-body-found-submerged-car-days-after-she-sent-im-drowning-text/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
    "title": "Missing grandmother’s body found in submerged car days after she sent ‘I’m drowning’ text",
-   "url": "https://www.kfyrtv.com/2026/12/20/missing-grandmothers-body-found-submerged-car-days-after-she-sent-im-drowning-text/",
+   "url": "https://www.valleynewslive.com/2026/12/20/missing-grandmothers-body-found-submerged-car-days-after-she-sent-im-drowning-text/",
    "published": "2026-12-20T11:32:10.000Z",
    "topics": [
     "North Dakota"
@@ -1292,12 +1467,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/20/missing-grandmothers-body-found-submerged-car-days-after-she-sent-im-drowning-text/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/missing-grandmothers-body-found-submerged-car-days-after-she-sent-im-drowning-text/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "Missing grandmother’s body found in submerged car days after she sent ‘I’m drowning’ text",
-   "url": "https://www.valleynewslive.com/2026/12/20/missing-grandmothers-body-found-submerged-car-days-after-she-sent-im-drowning-text/",
+   "url": "https://www.kfyrtv.com/2026/12/20/missing-grandmothers-body-found-submerged-car-days-after-she-sent-im-drowning-text/",
    "published": "2026-12-20T11:32:10.000Z",
    "topics": [
     "North Dakota"
@@ -1416,12 +1591,12 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
    "title": "Teacher hit 5-year-old boy with autism multiple times for rattling papers, lawyer says",
-   "url": "https://www.kfyrtv.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
+   "url": "https://www.valleynewslive.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
    "published": "2026-12-20T10:18:34.000Z",
    "topics": [
     "North Dakota"
@@ -1430,12 +1605,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "Teacher hit 5-year-old boy with autism multiple times for rattling papers, lawyer says",
-   "url": "https://www.valleynewslive.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
+   "url": "https://www.kfyrtv.com/2026/12/20/teacher-hit-5-year-old-boy-with-autism-multiple-times-rattling-papers-lawyer-says/",
    "published": "2026-12-20T10:18:34.000Z",
    "topics": [
     "North Dakota"
@@ -1708,12 +1883,12 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
+   "id": "vnl|https://www.valleynewslive.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
    "group": "Local ND",
    "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-   "url": "https://www.kfyrtv.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "url": "https://www.valleynewslive.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
    "published": "2026-12-20T01:39:55.000Z",
    "topics": [
     "North Dakota"
@@ -1722,12 +1897,12 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
    "group": "Local ND",
    "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
-   "url": "https://www.valleynewslive.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "url": "https://www.kfyrtv.com/2026/12/20/ice-prepares-nationwide-arrests-somali-refugees-following-rubio-directive/",
    "published": "2026-12-20T01:39:55.000Z",
    "topics": [
     "North Dakota"
@@ -1838,20 +2013,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/nd-outdoors-woody-encroachment/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "ND Outdoors: Woody encroachment",
-   "url": "https://www.kfyrtv.com/2026/12/19/nd-outdoors-woody-encroachment/",
-   "published": "2026-12-19T22:10:36.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "fox|https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
    "source": "Fox News Politics",
    "sourceId": "fox",
@@ -1880,20 +2041,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/family-honors-teen-killed-kentucky-crash-with-fund-help-children-go-hunting/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Family honors teen killed in Kentucky crash with fund to help children go hunting",
-   "url": "https://www.kfyrtv.com/2026/12/19/family-honors-teen-killed-kentucky-crash-with-fund-help-children-go-hunting/",
-   "published": "2026-12-19T21:40:58.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/19/family-honors-teen-killed-kentucky-crash-with-fund-help-children-go-hunting/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -1908,20 +2055,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/screaming-help-man-62-attacked-carjacked-while-getting-gas/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "‘Screaming for help’: Man, 62, attacked, carjacked while getting gas",
-   "url": "https://www.kfyrtv.com/2026/12/19/screaming-help-man-62-attacked-carjacked-while-getting-gas/",
-   "published": "2026-12-19T21:27:57.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/19/screaming-help-man-62-attacked-carjacked-while-getting-gas/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -1929,20 +2062,6 @@
    "title": "‘Screaming for help’: Man, 62, attacked, carjacked while getting gas",
    "url": "https://www.valleynewslive.com/2026/12/19/screaming-help-man-62-attacked-carjacked-while-getting-gas/",
    "published": "2026-12-19T21:27:57.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/woman-accused-animal-cruelty-after-63-cats-were-removed-her-home/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Woman accused of animal cruelty after 63 cats were removed from her home",
-   "url": "https://www.kfyrtv.com/2026/12/19/woman-accused-animal-cruelty-after-63-cats-were-removed-her-home/",
-   "published": "2026-12-19T21:03:15.000Z",
    "topics": [
     "North Dakota"
    ],
@@ -1985,48 +2104,6 @@
    "published": "2026-12-19T20:51:20.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/19/manhunt-underway-georgia-murder-suspect-who-escaped-hospital-police-say/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Manhunt underway for Georgia murder suspect who escaped hospital, police say",
-   "url": "https://www.kfyrtv.com/2026/12/19/manhunt-underway-georgia-murder-suspect-who-escaped-hospital-police-say/",
-   "published": "2026-12-19T20:18:47.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/19/manhunt-underway-georgia-murder-suspect-who-escaped-hospital-police-say/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Manhunt underway for Georgia murder suspect who escaped hospital, police say",
-   "url": "https://www.valleynewslive.com/2026/12/19/manhunt-underway-georgia-murder-suspect-who-escaped-hospital-police-say/",
-   "published": "2026-12-19T20:18:47.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/19/peta-urging-norad-stop-showing-reindeer-its-annual-santa-tracker/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "PETA urging NORAD to stop showing reindeer on its annual Santa tracker",
-   "url": "https://www.valleynewslive.com/2026/12/19/peta-urging-norad-stop-showing-reindeer-its-annual-santa-tracker/",
-   "published": "2026-12-19T20:05:29.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -2101,18 +2178,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
-   "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
-   "published": "2026-12-19T16:52:54.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -2280,20 +2345,6 @@
    "section": "ai"
   },
   {
-   "id": "kxnet|https://www.kxnet.com/news/local-news/rolette-nursing-home-closure-leaves-families-concerned/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Rolette nursing home closure leaves families concerned",
-   "url": "https://www.kxnet.com/news/local-news/rolette-nursing-home-closure-leaves-families-concerned/",
-   "published": "2026-12-19T14:47:31.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "fox|https://www.foxnews.com/politics/trump-scores-deal-5th-largest-us-trade-partner-stop-sharp-price-spikes-2027",
    "source": "Fox News Politics",
    "sourceId": "fox",
@@ -2342,6 +2393,18 @@
    "section": "politics"
   },
   {
+   "id": "vergeai|https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "source": "The Verge: AI",
+   "sourceId": "vergeai",
+   "group": "Tech press",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published": "2026-12-19T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "ai"
+  },
+  {
    "id": "wiredai|https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
    "source": "WIRED: AI",
    "sourceId": "wiredai",
@@ -2352,18 +2415,6 @@
    "topics": [
     "Data & privacy"
    ],
-   "election": false,
-   "section": "ai"
-  },
-  {
-   "id": "vergeai|https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "source": "The Verge: AI",
-   "sourceId": "vergeai",
-   "group": "Tech press",
-   "title": "Our favorite Installer things of 2026",
-   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "published": "2026-12-19T13:00:00.000Z",
-   "topics": [],
    "election": false,
    "section": "ai"
   },
@@ -2416,6 +2467,18 @@
    "section": "politics"
   },
   {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
+   "url": "https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
+   "published": "2026-12-19T12:00:39.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
    "id": "guardian|https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations",
    "source": "The Guardian US Politics",
    "sourceId": "guardian",
@@ -2442,18 +2505,6 @@
    "section": "politics"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/jfk-collision-revives-decades-old-fight-over-air-traffic-control-canada-settled-30-years-ago",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "JFK collision revives decades-old fight over air traffic control that Canada settled 30 years ago",
-   "url": "https://www.foxnews.com/politics/jfk-collision-revives-decades-old-fight-over-air-traffic-control-canada-settled-30-years-ago",
-   "published": "2026-12-19T12:00:20.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "axios|https://www.axios.com/2026/12/19/trump-eisenkot-meeting-agenda",
    "source": "Axios",
    "sourceId": "axios",
@@ -2473,18 +2524,6 @@
    "title": "Vance’s 2028 audition comes to a head today",
    "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
    "published": "2026-12-19T12:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/left-turns-itself-slamming-progressive-bloc-over-jeffries-reversal-branding-mamdani-zionist-tool",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Left turns on itself, slamming progressive ‘Bloc’ over Jeffries reversal and branding Mamdani ‘Zionist tool’",
-   "url": "https://www.foxnews.com/politics/left-turns-itself-slamming-progressive-bloc-over-jeffries-reversal-branding-mamdani-zionist-tool",
-   "published": "2026-12-19T11:30:43.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -2644,20 +2683,6 @@
    "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
    "published": "2026-12-19T06:00:31.000Z",
    "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kxnet|https://www.kxnet.com/sports/local-sports/friday-night-frenzy-december-18th/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Friday Night Frenzy- December 18th",
-   "url": "https://www.kxnet.com/sports/local-sports/friday-night-frenzy-december-18th/",
-   "published": "2026-12-19T05:58:16.000Z",
-   "topics": [
-    "North Dakota"
-   ],
    "election": true,
    "section": "politics"
   },
@@ -3369,18 +3394,6 @@
    "section": "politics"
   },
   {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/18/new-york-tenants-nycha-housing",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "New York City is demolishing this public housing development. The tenants are fighting back",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/new-york-tenants-nycha-housing",
-   "published": "2026-12-18T13:00:07.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -3523,6 +3536,18 @@
    "section": "politics"
   },
   {
+   "id": "motherjones|https://www.motherjones.com/politics/2026/12/ice-missouri-dhs-deportations-st-louis-photo-photoessay-constantine-bertha/",
+   "source": "Mother Jones",
+   "sourceId": "motherjones",
+   "group": "Left-leaning",
+   "title": "ICE’s “Shadow Surge” Hits Missouri",
+   "url": "https://www.motherjones.com/politics/2026/12/ice-missouri-dhs-deportations-st-louis-photo-photoessay-constantine-bertha/",
+   "published": "2026-12-18T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
    "id": "natreview|https://www.nationalreview.com/article/the-week-the-nvidia-scandal-comes-for-howard-lutnick",
    "source": "National Review",
    "sourceId": "natreview",
@@ -3591,18 +3616,6 @@
    "group": "Right-leaning",
    "title": "An Independent Federal Reserve Still Needs Accountability",
    "url": "https://www.nationalreview.com/article/an-independent-federal-reserve-still-needs-accountability",
-   "published": "2026-12-18T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "motherjones|https://www.motherjones.com/politics/2026/12/ice-missouri-dhs-deportations-st-louis-photo-photoessay-constantine-bertha/",
-   "source": "Mother Jones",
-   "sourceId": "motherjones",
-   "group": "Left-leaning",
-   "title": "ICE’s “Shadow Surge” Hits Missouri",
-   "url": "https://www.motherjones.com/politics/2026/12/ice-missouri-dhs-deportations-st-louis-photo-photoessay-constantine-bertha/",
    "published": "2026-12-18T11:00:00.000Z",
    "topics": [],
    "election": false,
@@ -3871,32 +3884,6 @@
    ],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-   "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-18T01:30:09.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Bitter fights overshadow late breakthroughs in GOP's final sprint",
-   "url": "https://www.axios.com/2026/12/18/senate-republicans-lutnick-congress-trump",
-   "published": "2026-12-18T00:33:09.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "openai|https://openai.com/business/customer-stories/abundance-wealth-counselors",
