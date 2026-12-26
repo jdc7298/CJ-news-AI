@@ -1,6 +1,550 @@
 {
- "generatedAt": "2026-12-26T11:37:22.568Z",
+ "generatedAt": "2026-12-26T16:57:59.617Z",
  "items": [
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Lawmakers from both parties oppose military operation against Cuba",
+   "url": "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/",
+   "published": "2026-12-26T16:34:19.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Waltz says Cuba's regime is 'losing its footing, it's shaky'",
+   "url": "https://thehill.com/homenews/administration/6302649-waltz-criticized-cuba-regime/",
+   "published": "2026-12-26T16:14:11.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Gov. Sanders advocates for GOP to return to 'conservative roots' ahead of 2028",
+   "url": "https://thehill.com/homenews/campaign/6302650-sanders-outlines-gop-vision/",
+   "published": "2026-12-26T16:01:09.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
+   "url": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
+   "published": "2026-12-26T16:00:31.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "The year the big tech backlash got real",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
+   "published": "2026-12-26T16:00:26.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "End the economic war on Iran too",
+   "url": "https://thehill.com/opinion/international/6301935-iran-sanctions-economic-warfare/",
+   "published": "2026-12-26T16:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/policy/technology/4844858/gavin-newsom-edits-into-home-alone-2-depsite-ai-laws/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Gavin Newsom edits himself into Home Alone 2 despite his own AI laws",
+   "url": "https://www.washingtonexaminer.com/policy/technology/4844858/gavin-newsom-edits-into-home-alone-2-depsite-ai-laws/",
+   "published": "2026-12-26T15:56:15.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
+   "url": "https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
+   "published": "2026-12-26T15:50:20.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "published": "2026-12-26T15:36:06.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Boko Haram kills 56 Chadian soldiers in deadly raid",
+   "url": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+   "published": "2026-12-26T15:26:54.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+   "url": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+   "published": "2026-12-26T15:25:28.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "US storm continues to disrupt holiday travel",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-26T15:12:08.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+   "published": "2026-12-26T15:00:30.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "John Wayne airport? 90s move to honor Reagan gave foretaste of controversy",
+   "url": "https://www.theguardian.com/us-news/2026/dec/27/john-wayne-airport-ronald-reagan-controversy",
+   "published": "2026-12-26T15:00:25.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "The taxman cometh: Democrats move to ensure free speech is not free",
+   "url": "https://thehill.com/opinion/congress-blog/6299638-taxing-campaign-contributions-free-speech/",
+   "published": "2026-12-26T15:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4844574/turning-point-usa-charlie-kirk-nick-fuentes-racism/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Charlie Kirk drew the line. Draw it again",
+   "url": "https://www.washingtonexaminer.com/op-eds/4844574/turning-point-usa-charlie-kirk-nick-fuentes-racism/",
+   "published": "2026-12-26T15:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+   "published": "2026-12-26T14:58:09.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+   "url": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/",
+   "published": "2026-12-26T14:58:04.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Cubans spot US Navy warship off coast over Christmas",
+   "url": "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
+   "published": "2026-12-26T14:31:25.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Iran threatens to turn US's AI infrastructure 'into ashes' if more attacks are launched",
+   "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+   "published": "2026-12-26T14:24:21.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/opinion/energy-environment/6297759-higher-energy-prices-hinge-on-supreme-court-case/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Higher energy prices hinge on a Supreme Court case",
+   "url": "https://thehill.com/opinion/energy-environment/6297759-higher-energy-prices-hinge-on-supreme-court-case/",
+   "published": "2026-12-26T14:00:00.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Live updates: Tension builds up in Congress over potential military action in Cuba",
+   "url": "https://thehill.com/homenews/administration/6302553-live-updates-tension-builds-up-in-congress-over-potential-military-action-in-cuba/",
+   "published": "2026-12-26T14:00:00.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/4819563/january-supplemental-security-direct-payment-up-to-1029-goes-out-in-five-days/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "January Supplemental Security direct payment up to $1,029 goes out in five days",
+   "url": "https://www.washingtonexaminer.com/news/4819563/january-supplemental-security-direct-payment-up-to-1029-goes-out-in-five-days/",
+   "published": "2026-12-26T14:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4841902/andy-burnham-10-year-plan-liberty/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Andy Burnham: Hold my pint",
+   "url": "https://www.washingtonexaminer.com/op-eds/4841902/andy-burnham-10-year-plan-liberty/",
+   "published": "2026-12-26T14:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Kyiv mayor says city was struck by Russia minutes after Christmas ceasefire ended",
+   "url": "https://thehill.com/policy/international/6302582-russia-attacks-ukraine-capital/",
+   "published": "2026-12-26T13:58:34.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Cassidy, Gallego, Kim lead latest bipartisan push against military intervention in Cuba",
+   "url": "https://thehill.com/policy/defense/6302564-lawmakers-oppose-cuba-military-action/",
+   "published": "2026-12-26T13:08:10.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/26/repub/incoming-democratic-congress-raises-hopes-for-bipartisan-immigration-package/",
+   "source": "North Dakota Monitor",
+   "sourceId": "ndmonitor",
+   "group": "Local ND",
+   "title": "Incoming Democratic Congress raises hopes for bipartisan immigration package",
+   "url": "https://northdakotamonitor.com/2026/12/26/repub/incoming-democratic-congress-raises-hopes-for-bipartisan-immigration-package/",
+   "published": "2026-12-26T13:00:38.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "‘They spew hate’: Texas Muslims on edge after mosque attacks and Islamophobic threats",
+   "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
+   "published": "2026-12-26T13:00:24.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+   "url": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
+   "published": "2026-12-26T13:00:05.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/opinion/finance/6300560-copenhagen-consensus-best-buys/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "The best gifts for the world's poorest children",
+   "url": "https://thehill.com/opinion/finance/6300560-copenhagen-consensus-best-buys/",
+   "published": "2026-12-26T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/world/4840354/el-salvador-haiti-deployment-transforms-fight-gangs/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "El Salvador’s Haiti deployment transforms fight against gangs",
+   "url": "https://www.washingtonexaminer.com/news/world/4840354/el-salvador-haiti-deployment-transforms-fight-gangs/",
+   "published": "2026-12-26T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/policy/defense/4840554/minesweepers-dogs-workhorse-demining-effort/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "A minesweeper’s best friend: Why dogs are the unexpected workhorse of global demining efforts",
+   "url": "https://www.washingtonexaminer.com/policy/defense/4840554/minesweepers-dogs-workhorse-demining-effort/",
+   "published": "2026-12-26T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+   "published": "2026-12-26T12:38:21.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+   "published": "2026-12-26T12:38:18.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/26/the-1st-amendment-right-to-record-police-had-1-of-its-most-significant-years-ever-in-2026/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "The 1st Amendment Right To Record Police Had 1 of Its Most Significant Years Ever in 2026",
+   "url": "https://reason.com/2026/12/26/the-1st-amendment-right-to-record-police-had-1-of-its-most-significant-years-ever-in-2026/",
+   "published": "2026-12-26T12:30:36.000Z",
+   "topics": [
+    "Ballot measures"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "motherjones|https://www.motherjones.com/politics/2026/12/hero-of-2026-andre-janones/",
+   "source": "Mother Jones",
+   "sourceId": "motherjones",
+   "group": "Left-leaning",
+   "title": "Hero of 2026: André Janones",
+   "url": "https://www.motherjones.com/politics/2026/12/hero-of-2026-andre-janones/",
+   "published": "2026-12-26T12:30:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "motherjones|https://www.motherjones.com/politics/2026/12/hero-of-2026-resale-platforms/",
+   "source": "Mother Jones",
+   "sourceId": "motherjones",
+   "group": "Left-leaning",
+   "title": "Hero of 2026: Resale Platforms",
+   "url": "https://www.motherjones.com/politics/2026/12/hero-of-2026-resale-platforms/",
+   "published": "2026-12-26T12:30:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
+   "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+   "published": "2026-12-26T12:00:21.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Congress \"literally can't keep up\" with all the AI bills",
+   "url": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+   "published": "2026-12-26T12:00:12.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/volokh/2026/12/26/today-in-supreme-court-history-december-26-1907-6/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Today in Supreme Court History: December 26, 1907",
+   "url": "https://reason.com/volokh/2026/12/26/today-in-supreme-court-history-december-26-1907-6/",
+   "published": "2026-12-26T12:00:06.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/in_focus/4836383/democrats-electoral-college-national-popular-vote-rocky/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Democrats see opening to change Electoral College, but road to national popular vote remains rocky",
+   "url": "https://www.washingtonexaminer.com/in_focus/4836383/democrats-electoral-college-national-popular-vote-rocky/",
+   "published": "2026-12-26T12:00:00.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Americans are arming up for an uncertain 2027",
+   "url": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
+   "published": "2026-12-26T11:50:09.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/26/kwanzaa-holiday-black-history",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
+   "url": "https://www.axios.com/2026/12/26/kwanzaa-holiday-black-history",
+   "published": "2026-12-26T11:40:09.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2026/12/26/archives-january-2027/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Archives: January 2027",
+   "url": "https://reason.com/2026/12/26/archives-january-2027/",
+   "published": "2026-12-26T11:30:49.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
   {
    "id": "axios|https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
    "source": "Axios",
@@ -166,66 +710,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/news/4817230/first-round-january-social-security-18-days/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "First round of January Social Security payments goes out in 18 days",
-   "url": "https://www.washingtonexaminer.com/news/4817230/first-round-january-social-security-18-days/",
-   "published": "2026-12-26T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/technology/4840022/apple-new-watch-privacy-laws/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Did you get a spying device for Christmas? Apple’s new Watch tests US privacy laws",
-   "url": "https://www.washingtonexaminer.com/policy/technology/4840022/apple-new-watch-privacy-laws/",
-   "published": "2026-12-26T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/senate/4844076/doj-investigate-usaid-files-eric-schmitt/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Missouri Republican says DOJ should investigate USAID’s funding of left-wing groups",
-   "url": "https://www.washingtonexaminer.com/news/senate/4844076/doj-investigate-usaid-files-eric-schmitt/",
-   "published": "2026-12-26T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4844569/us-europe-relations-rubio-win-at-home/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Rubio gets it right: Europe lectures America from a glass house",
-   "url": "https://www.washingtonexaminer.com/op-eds/4844569/us-europe-relations-rubio-win-at-home/",
-   "published": "2026-12-26T11:00:00.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/in_focus/4844741/democrats-jacky-liang-problem/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Democrats have a Jacky Liang problem",
-   "url": "https://www.washingtonexaminer.com/in_focus/4844741/democrats-jacky-liang-problem/",
-   "published": "2026-12-26T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "wiredai|https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
    "source": "WIRED: AI",
    "sourceId": "wiredai",
@@ -238,30 +722,6 @@
    ],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-   "published": "2026-12-26T10:01:40.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-   "published": "2026-12-26T10:01:28.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/26/suspect-death-baby-boy-found-face-down-toilet-acted-out-spite-police-say/",
@@ -328,30 +788,6 @@
    "section": "ai"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/news/entertainment/4837026/2026-year-in-numbers-us/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "The year in numbers that defined the US",
-   "url": "https://www.washingtonexaminer.com/news/entertainment/4837026/2026-year-in-numbers-us/",
-   "published": "2026-12-26T10:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/opinion/editorials/4841834/nato-must-prepare-punish-vladimir-putin/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "NATO must prepare to punish Putin",
-   "url": "https://www.washingtonexaminer.com/opinion/editorials/4841834/nato-must-prepare-punish-vladimir-putin/",
-   "published": "2026-12-26T10:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "motherjones|https://www.motherjones.com/media/2026/12/inconsequential-investigations-google-video-archive-team-doppelganger-neutral-milk-hotel-2026-update/",
    "source": "Mother Jones",
    "sourceId": "motherjones",
@@ -401,18 +837,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
-   "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
-   "published": "2026-12-26T06:07:58.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -508,30 +932,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "US gas prices hit a record high for Christmas Day pricing",
-   "url": "https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/",
-   "published": "2026-12-26T02:41:12.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/finance-and-economy/4844760/joe-concha-touts-trump-accounts-entrepreneur-pledges-match/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Joe Concha touts Trump accounts as entrepreneur pledges $1 million match",
-   "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4844760/joe-concha-touts-trump-accounts-entrepreneur-pledges-match/",
-   "published": "2026-12-26T02:18:36.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kxnet|https://www.kxnet.com/news/local-news/restaurant-in-minot-stays-open-for-christmas/",
    "source": "KX News (Bismarck)",
    "sourceId": "kxnet",
@@ -595,18 +995,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
-   "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
-   "published": "2026-12-26T00:42:49.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -692,30 +1080,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
-   "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
-   "published": "2026-12-25T23:20:35.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
-   "url": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/",
-   "published": "2026-12-25T22:54:39.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/25/man-killed-4-injured-crash-after-driver-flees-traffic-stop-christmas-eve-police-say/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -784,18 +1148,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Top House Democrat clashes with Justice Department over Epstein files",
-   "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
-   "published": "2026-12-25T22:06:25.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "kxnet|https://www.kxnet.com/north-dakota-news/great-plains-food-bank-gets-3-1-donation-from-mackenzie-scott/",
    "source": "KX News (Bismarck)",
    "sourceId": "kxnet",
@@ -833,18 +1185,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-25T21:15:05.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -928,18 +1268,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Diesel below $5 for first time in months",
-   "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/",
-   "published": "2026-12-25T20:00:25.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/25/zoo-welcomes-baby-pygmy-hippo-time-christmas/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -975,18 +1303,6 @@
    "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
    "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-25T19:25:43.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump questions Serbia explosions: ‘Why would it be Russia?’",
-   "url": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
-   "published": "2026-12-25T19:04:35.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -1044,42 +1360,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump shares Christmas message on crime, midterm losses",
-   "url": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
-   "published": "2026-12-25T18:11:20.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "The 3 Trump projects at the center of a legal fight with DC",
-   "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
-   "published": "2026-12-25T18:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "This Christmas, remember children in Ukraine and in detention centers",
-   "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
-   "published": "2026-12-25T18:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kxnet|https://www.kxnet.com/news/local-news/how-to-safely-dispose-of-trees-after-christmas/",
    "source": "KX News (Bismarck)",
    "sourceId": "kxnet",
@@ -1091,18 +1371,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Winter storms disrupt Christmas travel",
-   "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/",
-   "published": "2026-12-25T17:40:34.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -1244,18 +1512,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Washington needs a simple rule: Pay for your policy priorities",
-   "url": "https://thehill.com/opinion/finance/6299625-congress-needs-paygo-rule/",
-   "published": "2026-12-25T17:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/25/santa-letters-show-christmas-toy-requests-1985-today/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -1267,18 +1523,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-   "published": "2026-12-25T16:49:53.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -1468,18 +1712,6 @@
    "section": "politics"
   },
   {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Epstein scandal to continue in 2027 after Congress overrides Trump veto",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/epstein-scandal-2027-democrats-republicans",
-   "published": "2026-12-25T12:00:54.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "axios|https://www.axios.com/2026/12/25/sad-christmas-music-why-we-like",
    "source": "Axios",
    "sourceId": "axios",
@@ -1513,18 +1745,6 @@
    "published": "2026-12-25T11:30:47.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Why every US presidential candidate rolls up their sleeves and writes a bland book",
-   "url": "https://www.theguardian.com/us-news/2026/dec/25/presidential-candidate-books",
-   "published": "2026-12-25T11:00:52.000Z",
-   "topics": [],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1732,20 +1952,6 @@
    "section": "politics"
   },
   {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "ICE must disclose location of detainees subject to final removal, judge rules",
-   "url": "https://www.theguardian.com/us-news/2026/dec/24/ice-detainee-location-final-removal",
-   "published": "2026-12-25T00:02:41.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/24/woman-airlifted-after-single-vehicle-crash-east-mapleton/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -1807,18 +2013,6 @@
    "published": "2026-12-24T23:26:21.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "published": "2026-12-24T23:06:11.000Z",
-   "topics": [],
-   "election": true,
    "section": "politics"
   },
   {
@@ -2003,6 +2197,18 @@
    "title": "The Environmental Benefits of Electrification -- Brazil Edition",
    "url": "https://reason.com/volokh/2026/12/24/the-environmental-benefits-of-electrification-brazil-edition/",
    "published": "2026-12-24T17:01:08.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+   "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+   "published": "2026-12-24T16:49:27.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -2730,20 +2936,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/volokh/2026/12/23/city-ordinance-limiting-unrelated-cohabitation-exceeds-scope-of-police-power-ohio-supreme-court-rules/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "City Ordinance Limiting Unrelated Cohabitation Exceeds Scope of Police Power, Ohio Supreme Court Rules",
-   "url": "https://reason.com/volokh/2026/12/23/city-ordinance-limiting-unrelated-cohabitation-exceeds-scope-of-police-power-ohio-supreme-court-rules/",
-   "published": "2026-12-23T22:00:03.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "insidehighered|https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
    "source": "Inside Higher Ed",
    "sourceId": "insidehighered",
@@ -2782,30 +2974,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/2026/12/23/california-city-cracks-down-on-christmas-cocoa-and-popcorn-stands/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "California City Cracks Down on Christmas Cocoa and Popcorn Stands",
-   "url": "https://reason.com/2026/12/23/california-city-cracks-down-on-christmas-cocoa-and-popcorn-stands/",
-   "published": "2026-12-23T21:20:03.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "motherjones|https://www.motherjones.com/politics/2026/12/transgender-ice-detention-aurora-dhs-ada-arista-salinas-jail/",
-   "source": "Mother Jones",
-   "sourceId": "motherjones",
-   "group": "Left-leaning",
-   "title": "The Unrelenting Horror of Being Trans In ICE Detention",
-   "url": "https://www.motherjones.com/politics/2026/12/transgender-ice-detention-aurora-dhs-ada-arista-salinas-jail/",
-   "published": "2026-12-23T21:15:42.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/articles/cw23j3mplzm8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -2813,18 +2981,6 @@
    "title": "International graduates in US face uncertain futures amid work permit delays",
    "url": "https://www.bbc.co.uk/news/articles/cw23j3mplzm8o?at_medium=RSS&at_campaign=rss",
    "published": "2026-12-23T21:06:20.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Trump Is Trying To Deport Somali Refugees for a Problem His Administration Created",
-   "url": "https://reason.com/2026/12/23/trump-is-trying-to-deport-somali-refugees-for-a-problem-his-administration-created/",
-   "published": "2026-12-23T21:00:35.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -2868,18 +3024,6 @@
    "section": "politics"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/dems-offer-rare-praise-musks-generous-christmastime-gift-childrens-trump-accounts",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Dems offer rare praise of Musk’s generous Christmastime gift to children’s Trump accounts",
-   "url": "https://www.foxnews.com/politics/dems-offer-rare-praise-musks-generous-christmastime-gift-childrens-trump-accounts",
-   "published": "2026-12-23T19:39:58.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/nation/mlb-says-it-has-lost-money-7-straight-seasons-in-letter-to-congress-defending-salary-cap-push",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -2889,18 +3033,6 @@
    "published": "2026-12-23T19:36:15.000Z",
    "topics": [],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
-   "url": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
-   "published": "2026-12-23T19:30:36.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -2988,18 +3120,6 @@
    "section": "politics"
   },
   {
-   "id": "motherjones|https://www.motherjones.com/environment/2026/12/heartland-institute-climate-denial-crisis-annual-conference-holiday-card/",
-   "source": "Mother Jones",
-   "sourceId": "motherjones",
-   "group": "Left-leaning",
-   "title": "The Heartland Institute Wants You to Know It Had a Very Good Year",
-   "url": "https://www.motherjones.com/environment/2026/12/heartland-institute-climate-denial-crisis-annual-conference-holiday-card/",
-   "published": "2026-12-23T18:20:27.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "ndmonitor|https://northdakotamonitor.com/2026/12/23/repub/trump-administration-sued-over-policy-targeting-somali-refugees/",
    "source": "North Dakota Monitor",
    "sourceId": "ndmonitor",
@@ -3011,30 +3131,6 @@
     "Recounts & courts",
     "North Dakota"
    ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
-   "url": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report",
-   "published": "2026-12-23T17:30:40.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/bidens-troubled-presidential-library-bid-hits-unlikely-roadblock-over-citys-homeless-population",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Homeless population becomes unlikely hurdle for presidential library of America’s record vote-getter",
-   "url": "https://www.foxnews.com/politics/bidens-troubled-presidential-library-bid-hits-unlikely-roadblock-over-citys-homeless-population",
-   "published": "2026-12-23T17:03:09.000Z",
-   "topics": [],
    "election": true,
    "section": "politics"
   },
@@ -3095,66 +3191,6 @@
    "section": "ai"
   },
   {
-   "id": "guardian|https://www.theguardian.com/us-news/ng-interactive/2026/dec/23/conspiracy-theories-list-year-review",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "What conspiracy theorists think happened in 2026",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/23/conspiracy-theories-list-year-review",
-   "published": "2026-12-23T15:30:46.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
-   "url": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
-   "published": "2026-12-23T15:26:46.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T15:26:37.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "'Camera captures a lot if you allow it': Eastwood on being an introvert",
-   "url": "https://www.bbc.co.uk/news/videos/c8e33z3yg1d4o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T15:16:52.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "npr|https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-   "published": "2026-12-23T15:15:40.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -3169,32 +3205,6 @@
    "section": "ai"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-   "url": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
-   "published": "2026-12-23T15:09:16.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "European Union and the Netherlands push back on new U.S. chip restrictions",
-   "url": "https://www.pbs.org/newshour/world/european-union-and-the-netherlands-push-back-on-new-u-s-chip-restrictions",
-   "published": "2026-12-23T14:30:57.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -3205,46 +3215,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
-   "url": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
-   "published": "2026-12-23T14:00:15.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "pbs|https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension",
-   "source": "PBS NewsHour Politics",
-   "sourceId": "pbs",
-   "group": "Wire & public media",
-   "title": "U.S. and Brazil recognize each other's ambassadors, easing months of tension",
-   "url": "https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension",
-   "published": "2026-12-23T13:30:25.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T12:36:17.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
   },
   {
    "id": "vergeai|https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
@@ -3261,30 +3231,6 @@
    "section": "ai"
   },
   {
-   "id": "npr|https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-   "published": "2026-12-23T12:14:37.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/politics/video/2026/dec/23/gavin-newsom-2028-run-politics-weekly-america",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "'I have a mission' - Gavin Newsom is weighing up a 2028 run | Politics Weekly America",
-   "url": "https://www.theguardian.com/politics/video/2026/dec/23/gavin-newsom-2028-run-politics-weekly-america",
-   "published": "2026-12-23T12:00:31.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/features/1055139/no-human-in-the-loop",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -3295,30 +3241,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "npr|https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
-   "published": "2026-12-23T11:41:50.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "npr|https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-   "published": "2026-12-23T11:41:43.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "wiredai|https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
