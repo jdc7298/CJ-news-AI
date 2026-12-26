@@ -1,6 +1,448 @@
 {
- "generatedAt": "2026-12-26T05:07:27.119Z",
+ "generatedAt": "2026-12-26T11:37:22.568Z",
  "items": [
+  {
+   "id": "axios|https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Workers don't want to be AI's fall guy",
+   "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+   "published": "2026-12-26T11:30:07.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/26/wrongly-accused-man-his-parents-brother-killed-crash-they-drove-him-home-jail/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Wrongly accused man, his parents and brother killed in crash as they drove him home from jail",
+   "url": "https://www.kfyrtv.com/2026/12/26/wrongly-accused-man-his-parents-brother-killed-crash-they-drove-him-home-jail/",
+   "published": "2026-12-26T11:03:59.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/26/wrongly-accused-man-his-parents-brother-killed-crash-they-drove-him-home-jail/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Wrongly accused man, his parents and brother killed in crash as they drove him home from jail",
+   "url": "https://www.valleynewslive.com/2026/12/26/wrongly-accused-man-his-parents-brother-killed-crash-they-drove-him-home-jail/",
+   "published": "2026-12-26T11:03:59.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+   "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+   "published": "2026-12-26T11:00:21.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
+   "published": "2026-12-26T11:00:20.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+   "url": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
+   "published": "2026-12-26T11:00:07.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "Trump Accounts Spur a New Form of Philanthropy",
+   "url": "https://www.nationalreview.com/article/trump-accounts-spur-a-new-form-of-philanthropy",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/a-federal-judge-s-failure-to-impose-life-sentence-on-luigi-mangione",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "A Federal Judge’s Failure to Impose Life Sentence on Luigi Mangione",
+   "url": "https://www.nationalreview.com/article/a-federal-judge-s-failure-to-impose-life-sentence-on-luigi-mangione",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/tolkien-and-lewis-were-rebels-with-a-cause",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "Tolkien and Lewis Were Rebels with a Cause",
+   "url": "https://www.nationalreview.com/article/tolkien-and-lewis-were-rebels-with-a-cause",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/christmas-has-come-and-gone-let-s-bite-some-bullets",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "Christmas Has Come and Gone — Let’s Bite Some Bullets",
+   "url": "https://www.nationalreview.com/article/christmas-has-come-and-gone-let-s-bite-some-bullets",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/george-washington-s-boldest-stroke",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "George Washington’s Boldest Stroke",
+   "url": "https://www.nationalreview.com/article/george-washington-s-boldest-stroke",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/campaign/6301630-rubio-vance-desantis-sanders-cruz/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "5 Republicans most likely to succeed Trump as president",
+   "url": "https://thehill.com/homenews/campaign/6301630-rubio-vance-desantis-sanders-cruz/",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump and Federal Reserve set for confrontation in 2027",
+   "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/4817230/first-round-january-social-security-18-days/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "First round of January Social Security payments goes out in 18 days",
+   "url": "https://www.washingtonexaminer.com/news/4817230/first-round-january-social-security-18-days/",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/policy/technology/4840022/apple-new-watch-privacy-laws/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Did you get a spying device for Christmas? Apple’s new Watch tests US privacy laws",
+   "url": "https://www.washingtonexaminer.com/policy/technology/4840022/apple-new-watch-privacy-laws/",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/senate/4844076/doj-investigate-usaid-files-eric-schmitt/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Missouri Republican says DOJ should investigate USAID’s funding of left-wing groups",
+   "url": "https://www.washingtonexaminer.com/news/senate/4844076/doj-investigate-usaid-files-eric-schmitt/",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4844569/us-europe-relations-rubio-win-at-home/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Rubio gets it right: Europe lectures America from a glass house",
+   "url": "https://www.washingtonexaminer.com/op-eds/4844569/us-europe-relations-rubio-win-at-home/",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/in_focus/4844741/democrats-jacky-liang-problem/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Democrats have a Jacky Liang problem",
+   "url": "https://www.washingtonexaminer.com/in_focus/4844741/democrats-jacky-liang-problem/",
+   "published": "2026-12-26T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "wiredai|https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source": "WIRED: AI",
+   "sourceId": "wiredai",
+   "group": "Tech press",
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "published": "2026-12-26T10:30:00.000Z",
+   "topics": [
+    "Models & products"
+   ],
+   "election": false,
+   "section": "ai"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+   "published": "2026-12-26T10:01:40.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+   "published": "2026-12-26T10:01:28.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/26/suspect-death-baby-boy-found-face-down-toilet-acted-out-spite-police-say/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Suspect in death of baby boy found face down in toilet acted out of spite, police say",
+   "url": "https://www.kfyrtv.com/2026/12/26/suspect-death-baby-boy-found-face-down-toilet-acted-out-spite-police-say/",
+   "published": "2026-12-26T10:00:39.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/26/suspect-death-baby-boy-found-face-down-toilet-acted-out-spite-police-say/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Suspect in death of baby boy found face down in toilet acted out of spite, police say",
+   "url": "https://www.valleynewslive.com/2026/12/26/suspect-death-baby-boy-found-face-down-toilet-acted-out-spite-police-say/",
+   "published": "2026-12-26T10:00:39.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+   "published": "2026-12-26T10:00:29.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "Ahead of 2028, Vance navigates the VP trap",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "published": "2026-12-26T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "wiredai|https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "source": "WIRED: AI",
+   "sourceId": "wiredai",
+   "group": "Tech press",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "published": "2026-12-26T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "ai"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/entertainment/4837026/2026-year-in-numbers-us/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "The year in numbers that defined the US",
+   "url": "https://www.washingtonexaminer.com/news/entertainment/4837026/2026-year-in-numbers-us/",
+   "published": "2026-12-26T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/opinion/editorials/4841834/nato-must-prepare-punish-vladimir-putin/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "NATO must prepare to punish Putin",
+   "url": "https://www.washingtonexaminer.com/opinion/editorials/4841834/nato-must-prepare-punish-vladimir-putin/",
+   "published": "2026-12-26T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "motherjones|https://www.motherjones.com/media/2026/12/inconsequential-investigations-google-video-archive-team-doppelganger-neutral-milk-hotel-2026-update/",
+   "source": "Mother Jones",
+   "sourceId": "motherjones",
+   "group": "Left-leaning",
+   "title": "A Midnight Phone Call. A Missing Movie. Decades of Questions.",
+   "url": "https://www.motherjones.com/media/2026/12/inconsequential-investigations-google-video-archive-team-doppelganger-neutral-milk-hotel-2026-update/",
+   "published": "2026-12-26T08:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/volokh/2026/12/26/open-thread-430/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Open Thread",
+   "url": "https://reason.com/volokh/2026/12/26/open-thread-430/",
+   "published": "2026-12-26T08:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/26/teen-couple-fighting-their-lives-after-serious-crash-way-christmas-party/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Teen couple fighting for their lives after serious crash on the way to Christmas party",
+   "url": "https://www.kfyrtv.com/2026/12/26/teen-couple-fighting-their-lives-after-serious-crash-way-christmas-party/",
+   "published": "2026-12-26T07:59:28.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/26/teen-couple-fighting-their-lives-after-serious-crash-way-christmas-party/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Teen couple fighting for their lives after serious crash on the way to Christmas party",
+   "url": "https://www.valleynewslive.com/2026/12/26/teen-couple-fighting-their-lives-after-serious-crash-way-christmas-party/",
+   "published": "2026-12-26T07:59:28.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+   "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+   "published": "2026-12-26T06:07:58.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/26/blind-dad-7-was-asleep-couch-when-police-say-his-estranged-wife-stabbed-him/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Blind dad of 7 was asleep on the couch when police say his estranged wife stabbed him",
+   "url": "https://www.kfyrtv.com/2026/12/26/blind-dad-7-was-asleep-couch-when-police-say-his-estranged-wife-stabbed-him/",
+   "published": "2026-12-26T05:08:44.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/26/blind-dad-7-was-asleep-couch-when-police-say-his-estranged-wife-stabbed-him/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Blind dad of 7 was asleep on the couch when police say his estranged wife stabbed him",
+   "url": "https://www.valleynewslive.com/2026/12/26/blind-dad-7-was-asleep-couch-when-police-say-his-estranged-wife-stabbed-him/",
+   "published": "2026-12-26T05:08:44.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
   {
    "id": "vnl|https://www.valleynewslive.com/2026/12/25/gift-keeps-giving-this-holiday-weekend-with-mild-sunny-conditions-expected/",
    "source": "Valley News Live (Fargo)",
@@ -460,18 +902,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/foreign-policy/4844724/eu-nato-decry-suspected-russian-missile-incursion-finnish-airspace/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "EU and NATO decry suspected Russian missile incursion into Finnish airspace",
-   "url": "https://www.washingtonexaminer.com/policy/foreign-policy/4844724/eu-nato-decry-suspected-russian-missile-incursion-finnish-airspace/",
-   "published": "2026-12-25T20:42:52.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -574,32 +1004,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/in_focus/4844349/children-education-reading-biographies-american-history/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Give a child a biography",
-   "url": "https://www.washingtonexaminer.com/in_focus/4844349/children-education-reading-biographies-american-history/",
-   "published": "2026-12-25T19:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Pope Leo asks world to ‘wake up’ about AI during Christmas address",
-   "url": "https://www.washingtonexaminer.com/policy/technology/4844713/pope-leo-asks-world-wake-up-ai-christmas-address/",
-   "published": "2026-12-25T18:50:06.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "axios|https://www.axios.com/2026/12/25/america-shrinking-christmas-table-family-seniors",
    "source": "Axios",
    "sourceId": "axios",
@@ -671,18 +1075,6 @@
    "title": "This Christmas, remember children in Ukraine and in detention centers",
    "url": "https://thehill.com/opinion/international/6301431-trump-ukraine-detention-children/",
    "published": "2026-12-25T18:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/politics/4844706/trump-crackdown-on-sickos-barbarians-in-christmas-message/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Trump calls for crackdown on ‘sickos’ and ‘barbarians’ in Christmas message",
-   "url": "https://www.washingtonexaminer.com/politics/4844706/trump-crackdown-on-sickos-barbarians-in-christmas-message/",
-   "published": "2026-12-25T17:55:13.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -902,20 +1294,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Gen Z's love affair with AI is hitting a wall",
-   "url": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/",
-   "published": "2026-12-25T16:43:36.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/25/dickinson-high-school-awarded-national-banner-unified-champion-school-recognition/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -930,18 +1308,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",
-   "url": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/",
-   "published": "2026-12-25T16:40:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -949,18 +1315,6 @@
    "title": "WATCH: Trump takes calls from kids and service members on Christmas Eve",
    "url": "https://www.pbs.org/newshour/politics/watch-trump-takes-calls-from-kids-and-service-members-on-christmas-eve",
    "published": "2026-12-25T16:28:32.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/4844687/joe-concha-not-thankful-for-dsa-christmas-video/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Joe Concha has one thing he’s not thankful for this Christmas: DSA’s holiday video",
-   "url": "https://www.washingtonexaminer.com/news/4844687/joe-concha-not-thankful-for-dsa-christmas-video/",
-   "published": "2026-12-25T16:04:29.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -989,58 +1343,6 @@
    "published": "2026-12-25T16:00:09.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4843943/ai-regulatory-capture-open-source/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "The hijacking of AI regulation",
-   "url": "https://www.washingtonexaminer.com/restoring-america/courage-strength-optimism/4843943/ai-regulatory-capture-open-source/",
-   "published": "2026-12-25T16:00:00.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4844621/synagogue-security-antisemitism-mamdani-new-york/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "‘Where’s the security?’ My son’s question at an NYC church should haunt Mamdani",
-   "url": "https://www.washingtonexaminer.com/op-eds/4844621/synagogue-security-antisemitism-mamdani-new-york/",
-   "published": "2026-12-25T16:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "China threatens to retaliate as Trump says he will sign chip restriction bill",
-   "url": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
-   "published": "2026-12-25T15:44:47.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/25/whats-open-christmas-day/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "What’s open on Christmas Day",
-   "url": "https://www.kfyrtv.com/2026/12/25/whats-open-christmas-day/",
-   "published": "2026-12-25T14:59:21.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1312,20 +1614,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/25/family-nolan-wells-renews-push-federal-investigation-into-his-death/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Family of Nolan Wells renews push for federal investigation into his death",
-   "url": "https://www.kfyrtv.com/2026/12/25/family-nolan-wells-renews-push-federal-investigation-into-his-death/",
-   "published": "2026-12-25T10:19:19.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/25/family-nolan-wells-renews-push-federal-investigation-into-his-death/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -1430,34 +1718,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/25/we-people-space-force/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "We The People: Space Force",
-   "url": "https://www.kfyrtv.com/2026/12/25/we-people-space-force/",
-   "published": "2026-12-25T04:32:50.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/25/technology-parts-drive-up-collision-repair-costs-bismarck-body-shops/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Technology, parts drive up collision repair costs at Bismarck body shops",
-   "url": "https://www.kfyrtv.com/2026/12/25/technology-parts-drive-up-collision-repair-costs-bismarck-body-shops/",
-   "published": "2026-12-25T04:21:32.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/25/i-cant-get-him-back-mother-spends-christmas-eve-mourning-son-killed-argument-over-playstation-5/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -1550,34 +1810,6 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/24/who-killed-my-daughter-suspect-womans-death-identified-years-after-moms-billboard-plea/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "‘Who killed my daughter?’: Suspect in woman’s death identified years after mom’s billboard plea",
-   "url": "https://www.valleynewslive.com/2026/12/24/who-killed-my-daughter-suspect-womans-death-identified-years-after-moms-billboard-plea/",
-   "published": "2026-12-24T23:12:29.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/24/new-mexican-restaurant-debuts-south-fargo/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "New Mexican restaurant debuts in south Fargo",
-   "url": "https://www.valleynewslive.com/2026/12/24/new-mexican-restaurant-debuts-south-fargo/",
-   "published": "2026-12-24T23:07:58.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -1586,34 +1818,6 @@
    "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
    "published": "2026-12-24T23:06:11.000Z",
    "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/24/mahnomen-public-schools-exploring-four-day-school-week/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Mahnomen Public Schools exploring four-day school week",
-   "url": "https://www.valleynewslive.com/2026/12/24/mahnomen-public-schools-exploring-four-day-school-week/",
-   "published": "2026-12-24T23:05:28.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/24/fargo-man-among-three-finalists-north-dakota-state-board-higher-education-vacancy/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Fargo man among three finalists for North Dakota State Board of Higher Education vacancy",
-   "url": "https://www.valleynewslive.com/2026/12/24/fargo-man-among-three-finalists-north-dakota-state-board-higher-education-vacancy/",
-   "published": "2026-12-24T23:02:36.000Z",
-   "topics": [
-    "North Dakota"
-   ],
    "election": true,
    "section": "politics"
   },
@@ -1726,20 +1930,6 @@
    "url": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops",
    "published": "2026-12-24T19:00:20.000Z",
    "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "published": "2026-12-24T18:55:21.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
    "election": true,
    "section": "politics"
   },
@@ -1999,6 +2189,18 @@
     "Recounts & courts"
    ],
    "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "How Trump’s wall could flood the darkest skies on the US-Mexico border with light",
+   "url": "https://www.theguardian.com/global-development/2026/dec/24/trump-wall-flood-us-mexico-border-skies-light",
+   "published": "2026-12-24T12:00:23.000Z",
+   "topics": [],
+   "election": false,
    "section": "politics"
   },
   {
@@ -2738,18 +2940,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/2026/12/23/clint-eastwoods-peaceful-vision/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Clint Eastwood's Peaceful Vision",
-   "url": "https://reason.com/2026/12/23/clint-eastwoods-peaceful-vision/",
-   "published": "2026-12-23T19:08:49.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "guardian|https://www.theguardian.com/us-news/commentisfree/2026/dec/23/self-censorship-jounralism-politics",
    "source": "The Guardian US Politics",
    "sourceId": "guardian",
@@ -2875,18 +3065,6 @@
    ],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
-   "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
-   "published": "2026-12-23T16:24:24.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "hechinger|https://hechingerreport.org/college-closure-tracker/",
@@ -3043,32 +3221,6 @@
    "section": "politics"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
-   "url": "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj",
-   "published": "2026-12-23T14:00:13.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "motherjones|https://www.motherjones.com/politics/2026/12/monster-of-2026-news-outlets-partnering-with-prediction-markets/",
-   "source": "Mother Jones",
-   "sourceId": "motherjones",
-   "group": "Left-leaning",
-   "title": "Monster of 2026: News Outlets Partnering With Prediction Markets",
-   "url": "https://www.motherjones.com/politics/2026/12/monster-of-2026-news-outlets-partnering-with-prediction-markets/",
-   "published": "2026-12-23T14:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/u-s-and-brazil-recognize-each-others-ambassadors-easing-months-of-tension",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -3169,171 +3321,6 @@
    "section": "politics"
   },
   {
-   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/23/north-dakota-supreme-court-rules-against-mineral-owners-contesting-oil-royalty-deductions/",
-   "source": "North Dakota Monitor",
-   "sourceId": "ndmonitor",
-   "group": "Local ND",
-   "title": "North Dakota Supreme Court rules against mineral owners contesting oil royalty deductions",
-   "url": "https://northdakotamonitor.com/2026/12/23/north-dakota-supreme-court-rules-against-mineral-owners-contesting-oil-royalty-deductions/",
-   "published": "2026-12-23T11:00:42.000Z",
-   "topics": [
-    "Recounts & courts",
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/23/why-expect-holiday-traditions-to-stay-the-same-even-as-life-continually-changes/",
-   "source": "North Dakota Monitor",
-   "sourceId": "ndmonitor",
-   "group": "Local ND",
-   "title": "Commentary: Why expect holiday traditions to stay the same, even as life continually changes?",
-   "url": "https://northdakotamonitor.com/2026/12/23/why-expect-holiday-traditions-to-stay-the-same-even-as-life-continually-changes/",
-   "published": "2026-12-23T11:00:33.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/23/ferc-taking-public-comments-for-bakken-east-natural-gas-pipeline/",
-   "source": "North Dakota Monitor",
-   "sourceId": "ndmonitor",
-   "group": "Local ND",
-   "title": "FERC taking public comments for Bakken East natural gas pipeline",
-   "url": "https://northdakotamonitor.com/2026/12/23/ferc-taking-public-comments-for-bakken-east-natural-gas-pipeline/",
-   "published": "2026-12-23T11:00:31.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "‘Crying and panicking’: inside an ICE facility where pandemonium hindered efforts to save a man’s life",
-   "url": "https://www.theguardian.com/us-news/2026/dec/23/jesus-molina-veya-death-georgia-ice",
-   "published": "2026-12-23T11:00:30.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Idealism, Capitalism and the Law Firm That Cut a Deal With Trump",
-   "url": "https://www.nytimes.com/2026/12/23/podcasts/the-daily/paul-weiss-trump.html",
-   "published": "2026-12-23T11:00:25.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/the-economic-miracle-of-christmas-lights",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "The Economic Miracle of Christmas Lights",
-   "url": "https://www.nationalreview.com/article/the-economic-miracle-of-christmas-lights",
-   "published": "2026-12-23T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/jd-vance-s-math-problem",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "JD Vance’s Math Problem",
-   "url": "https://www.nationalreview.com/article/jd-vance-s-math-problem",
-   "published": "2026-12-23T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/the-supreme-court-must-affirm-supremacy-in-federal-drug-pricing-program",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "The Supreme Court Must Affirm Supremacy in Federal Drug-Pricing Program",
-   "url": "https://www.nationalreview.com/article/the-supreme-court-must-affirm-supremacy-in-federal-drug-pricing-program",
-   "published": "2026-12-23T11:00:00.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/after-the-blue-wave-democrats-are-coming-down-on-the-side-of-school-choice",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "After the Blue Wave, Democrats Are Coming Down on the Side of School Choice",
-   "url": "https://www.nationalreview.com/article/after-the-blue-wave-democrats-are-coming-down-on-the-side-of-school-choice",
-   "published": "2026-12-23T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/is-wes-moore-guilty-of-stolen-valor",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "Is Wes Moore Guilty of Stolen Valor?",
-   "url": "https://www.nationalreview.com/article/is-wes-moore-guilty-of-stolen-valor",
-   "published": "2026-12-23T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/the-condescending-smell-of-the-debut",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "The Condescending Smell of <i>The Debut</i>",
-   "url": "https://www.nationalreview.com/article/the-condescending-smell-of-the-debut",
-   "published": "2026-12-23T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T10:54:54.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "politico|https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
-   "source": "Politico",
-   "sourceId": "politico",
-   "group": "Center / mixed",
-   "title": "‘Lawfare’ is coming",
-   "url": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
-   "published": "2026-12-23T10:45:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "wiredai|https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "source": "WIRED: AI",
    "sourceId": "wiredai",
@@ -3348,108 +3335,6 @@
    "section": "ai"
   },
   {
-   "id": "axios|https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
-   "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
-   "published": "2026-12-23T10:20:06.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
-   "url": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
-   "published": "2026-12-23T10:15:46.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Democrats draw a line at the Red Cross",
-   "url": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
-   "published": "2026-12-23T10:10:05.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "The impact of Elon Musk’s aid cuts is beginning to emerge. And the bodycount is rising | Justice Malala",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/23/elon-musk-usaid-cuts-deaths-accountable",
-   "published": "2026-12-23T10:00:30.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Why AI giants publicize their own nightmares",
-   "url": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
-   "published": "2026-12-23T10:00:07.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "npr|https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "Trump upended education in America. What can a new Congress do about it?",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "published": "2026-12-23T10:00:00.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-23T09:57:01.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/23/vance-luke-schroeder-taylor-van-kirk",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Exclusive: Taylor Van Kirk leaves V.P. office for private sector",
-   "url": "https://www.axios.com/2026/12/23/vance-luke-schroeder-taylor-van-kirk",
-   "published": "2026-12-23T09:56:49.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "wiredai|https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
    "source": "WIRED: AI",
    "sourceId": "wiredai",
@@ -3462,18 +3347,6 @@
    ],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
-   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
-   "published": "2026-12-23T05:40:11.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "openai|https://openai.com/index/animating-worlds",
@@ -3733,33 +3606,6 @@
    "topics": [],
    "election": false,
    "section": "highered"
-  },
-  {
-   "id": "wiredai|https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-   "source": "WIRED: AI",
-   "sourceId": "wiredai",
-   "group": "Tech press",
-   "title": "2026 Was the Year of ‘Too Big to Fire’",
-   "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-   "published": "2026-12-21T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "ai"
-  },
-  {
-   "id": "wiredai|https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-   "source": "WIRED: AI",
-   "sourceId": "wiredai",
-   "group": "Tech press",
-   "title": "Why People Hate Data Centers This Time Around",
-   "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-   "published": "2026-12-21T11:00:00.000Z",
-   "topics": [
-    "Data & privacy",
-    "Chips & infrastructure"
-   ],
-   "election": false,
-   "section": "ai"
   },
   {
    "id": "highereddive|https://www.highereddive.com/news/week-in-review-purdue-globals-680m-exit-from-kaplan-deal/886367/",
