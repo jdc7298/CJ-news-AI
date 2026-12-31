@@ -1,6 +1,515 @@
 {
- "generatedAt": "2026-12-30T23:11:59.249Z",
+ "generatedAt": "2026-12-31T03:41:45.084Z",
  "items": [
+  {
+   "id": "politico|https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+   "source": "Politico",
+   "sourceId": "politico",
+   "group": "Center / mixed",
+   "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+   "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+   "published": "2026-12-31T14:00:09.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/youre-going-die-man-accused-stabbing-ex-girlfriend-multiple-times-christmas-day/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "‘You’re going to die’: Man accused of stabbing ex-girlfriend on Christmas Day, court records say",
+   "url": "https://www.kfyrtv.com/2026/12/31/youre-going-die-man-accused-stabbing-ex-girlfriend-multiple-times-christmas-day/",
+   "published": "2026-12-31T03:34:32.000Z",
+   "topics": [
+    "Recounts & courts",
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/31/youre-going-die-man-accused-stabbing-ex-girlfriend-multiple-times-christmas-day/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "‘You’re going to die’: Man accused of stabbing ex-girlfriend multiple times on Christmas Day",
+   "url": "https://www.valleynewslive.com/2026/12/31/youre-going-die-man-accused-stabbing-ex-girlfriend-multiple-times-christmas-day/",
+   "published": "2026-12-31T03:33:33.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
+   "url": "https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/",
+   "published": "2026-12-31T03:30:11.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "Trump Weighs New Round of Major Strikes Against Iran",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
+   "published": "2026-12-31T03:12:59.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Trump meets with national security team to weigh fresh strikes on Iran",
+   "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+   "published": "2026-12-31T03:11:43.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
+   "url": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
+   "published": "2026-12-31T02:56:38.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+   "url": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+   "published": "2026-12-31T02:45:01.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "published": "2026-12-31T02:43:03.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+   "url": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+   "published": "2026-12-31T02:32:49.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "published": "2026-12-31T02:19:56.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "politico|https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260",
+   "source": "Politico",
+   "sourceId": "politico",
+   "group": "Center / mixed",
+   "title": "26 Wuerker cartoons that defined 2026",
+   "url": "https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260",
+   "published": "2026-12-31T02:03:23.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/north-dakota-news/flu-and-covid-cases-rise-as-preparations-begin-for-new-years/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Flu and COVID cases rise as preparations begin for New Year's",
+   "url": "https://www.kxnet.com/north-dakota-news/flu-and-covid-cases-rise-as-preparations-begin-for-new-years/",
+   "published": "2026-12-31T01:47:41.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/justice/4848520/commerce-department-tiktok-settlement-doj/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Commerce Department denies role in TikTok settlement with Justice Department",
+   "url": "https://www.washingtonexaminer.com/news/justice/4848520/commerce-department-tiktok-settlement-doj/",
+   "published": "2026-12-31T01:16:32.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "New Mexico report reveals missed warning signs at Epstein’s Zorro Ranch",
+   "url": "https://thehill.com/homenews/state-watch/6309181-epstein-zorro-ranch-report/",
+   "published": "2026-12-31T01:07:16.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/lack-snow-leaves-north-dakota-snowmobilers-looking-elsewhere-ride/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Lack of snow leaves North Dakota snowmobilers looking elsewhere to ride",
+   "url": "https://www.kfyrtv.com/2026/12/31/lack-snow-leaves-north-dakota-snowmobilers-looking-elsewhere-ride/",
+   "published": "2026-12-31T00:59:31.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/second-attorney-daniel-breijo-case-moves-withdraw-months-before-trial/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Second attorney in Daniel Breijo case moves to withdraw, months before trial",
+   "url": "https://www.kfyrtv.com/2026/12/31/second-attorney-daniel-breijo-case-moves-withdraw-months-before-trial/",
+   "published": "2026-12-31T00:58:06.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/31/fargo-says-diesel-spill-came-sanford-medical-center/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Fargo says diesel spill came from Sanford medical center",
+   "url": "https://www.valleynewslive.com/2026/12/31/fargo-says-diesel-spill-came-sanford-medical-center/",
+   "published": "2026-12-31T00:50:57.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/30/foggy-frosty-travel-continues-system-brings-change-this-weekend/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Foggy, frosty travel continues; system brings change this weekend",
+   "url": "https://www.valleynewslive.com/2026/12/30/foggy-frosty-travel-continues-system-brings-change-this-weekend/",
+   "published": "2026-12-31T00:48:39.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "pbs|https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+   "source": "PBS NewsHour Politics",
+   "sourceId": "pbs",
+   "group": "Wire & public media",
+   "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+   "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+   "published": "2026-12-31T00:47:30.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/faster-pesticide-reviews-could-affect-north-dakota-farmers/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Faster pesticide reviews could affect North Dakota farmers",
+   "url": "https://www.kfyrtv.com/2026/12/31/faster-pesticide-reviews-could-affect-north-dakota-farmers/",
+   "published": "2026-12-31T00:46:42.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/year-end-farm-tax-planning/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Year-end farm tax planning",
+   "url": "https://www.kfyrtv.com/2026/12/31/year-end-farm-tax-planning/",
+   "published": "2026-12-31T00:38:09.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/mandan-hockey-training-facility-moves-step-closer/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Mandan hockey training facility moves a step closer",
+   "url": "https://www.kfyrtv.com/2026/12/31/mandan-hockey-training-facility-moves-step-closer/",
+   "published": "2026-12-31T00:32:05.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/justice/4848465/judge-denies-dc-vote-trump-golf-course-overhaul/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Judge denies DC bid to block New Year’s Eve vote on Trump golf course overhaul",
+   "url": "https://www.washingtonexaminer.com/news/justice/4848465/judge-denies-dc-vote-trump-golf-course-overhaul/",
+   "published": "2026-12-31T00:16:38.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
+   "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
+   "published": "2026-12-31T00:11:42.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/susan-smith-denied-parole-again-reporter-hearing-its-lasting-impact/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Susan Smith denied parole again: A reporter on the hearing and its lasting impact",
+   "url": "https://www.kfyrtv.com/2026/12/31/susan-smith-denied-parole-again-reporter-hearing-its-lasting-impact/",
+   "published": "2026-12-31T00:10:02.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/31/susan-smith-denied-parole-again-reporter-hearing-its-lasting-impact/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Susan Smith denied parole again: A reporter on the hearing and its lasting impact",
+   "url": "https://www.valleynewslive.com/2026/12/31/susan-smith-denied-parole-again-reporter-hearing-its-lasting-impact/",
+   "published": "2026-12-31T00:10:02.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+   "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
+   "published": "2026-12-31T00:05:56.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/goehring-raises-concerns-over-low-stock-pond-levels/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Goehring raises concerns over low stock pond levels",
+   "url": "https://www.kfyrtv.com/2026/12/30/goehring-raises-concerns-over-low-stock-pond-levels/",
+   "published": "2026-12-30T23:48:48.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "DeSantis says 'the worst Democrat' would win over 'your favorite Republican' if presidential election held now",
+   "url": "https://thehill.com/homenews/campaign/6309088-ron-desantis-gop-2028/",
+   "published": "2026-12-30T23:40:13.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/we-people-historical-caverns-missouri/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "We The People: Historical caverns in Missouri",
+   "url": "https://www.kfyrtv.com/2026/12/30/we-people-historical-caverns-missouri/",
+   "published": "2026-12-30T23:38:08.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/news/local-news/kids-in-bismarck-play-with-vintage-toys-at-interactive-exhibit/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Kids in Bismarck play with vintage toys at interactive exhibit",
+   "url": "https://www.kxnet.com/news/local-news/kids-in-bismarck-play-with-vintage-toys-at-interactive-exhibit/",
+   "published": "2026-12-30T23:36:30.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/30/medina-farm-family-seeks-permanent-fix-road-access/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Medina farm family seeks permanent fix for road access",
+   "url": "https://www.valleynewslive.com/2026/12/30/medina-farm-family-seeks-permanent-fix-road-access/",
+   "published": "2026-12-30T23:30:41.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/investigating-dangers-retail-nitrous-oxide-sales/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Investigating the dangers of retail nitrous oxide sales",
+   "url": "https://www.kfyrtv.com/2026/12/30/investigating-dangers-retail-nitrous-oxide-sales/",
+   "published": "2026-12-30T23:28:42.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2026/12/30/investigating-dangers-retail-nitrous-oxide-sales/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Investigating the dangers of retail nitrous oxide sales",
+   "url": "https://www.valleynewslive.com/2026/12/30/investigating-dangers-retail-nitrous-oxide-sales/",
+   "published": "2026-12-30T23:28:42.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump vetoes BAAJA tweaks, Boebert water bill",
+   "url": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/",
+   "published": "2026-12-30T23:28:22.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Days later, Trump formally informs Congress of Cuba strikes",
+   "url": "https://thehill.com/newsletters/defense-national-security/6309047-trump-notified-congress-cuban-facilities/",
+   "published": "2026-12-30T23:16:10.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Trump signs bill banning prediction market bets on deaths and wars",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/",
+   "published": "2026-12-30T23:14:56.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kxnet|https://www.kxnet.com/news/local-news/bismarck-nonprofits-handling-increased-donations-before-new-years/",
+   "source": "KX News (Bismarck)",
+   "sourceId": "kxnet",
+   "group": "Local ND",
+   "title": "Bismarck nonprofits handling increased donations before New Year's",
+   "url": "https://www.kxnet.com/news/local-news/bismarck-nonprofits-handling-increased-donations-before-new-years/",
+   "published": "2026-12-30T23:14:18.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
   {
    "id": "hill|https://thehill.com/policy/energy-environment/6309038-minnesota-mining-leases-superior-national-forest-boundary-waters-twin-metals/",
    "source": "The Hill",
@@ -40,12 +549,12 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/administration/6308992-vance-silent-cuba-strikes/",
+   "id": "hill|https://thehill.com/homenews/6308992-vance-silent-cuba-strikes/",
    "source": "The Hill",
    "sourceId": "hill",
    "group": "Center / mixed",
    "title": "Vance notably silent as Rubio takes center stage on Cuba strikes",
-   "url": "https://thehill.com/homenews/administration/6308992-vance-silent-cuba-strikes/",
+   "url": "https://thehill.com/homenews/6308992-vance-silent-cuba-strikes/",
    "published": "2026-12-30T23:00:44.000Z",
    "topics": [],
    "election": false,
@@ -64,18 +573,6 @@
    "section": "politics"
   },
   {
-   "id": "npr|https://www.npr.org/2026/12/30/nx-s1-6096173/new-mexico-lawmakers-call-for-legal-changes-after-probe-into-epsteins-zorro-ranch",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "New Mexico lawmakers call for legal changes after probe into Epstein's Zorro Ranch",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096173/new-mexico-lawmakers-call-for-legal-changes-after-probe-into-epsteins-zorro-ranch",
-   "published": "2026-12-30T22:57:16.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "hill|https://thehill.com/homenews/administration/6309002-exim-reauthorization-limits-profits/",
    "source": "The Hill",
    "sourceId": "hill",
@@ -85,18 +582,6 @@
    "published": "2026-12-30T22:57:15.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "politico|https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
-   "source": "Politico",
-   "sourceId": "politico",
-   "group": "Center / mixed",
-   "title": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-   "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
-   "published": "2026-12-30T22:55:09.000Z",
-   "topics": [],
-   "election": true,
    "section": "politics"
   },
   {
@@ -296,20 +781,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Schumer calls for AI guardrails after Google data breach",
-   "url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/",
-   "published": "2026-12-30T22:21:41.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/30/dispute-williston-parking-lot-leads-death-threat/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -335,18 +806,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/house/6308842-brooke-butler-dccc-campaign-executive-director/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Brooke Butler named DCCC executive director",
-   "url": "https://thehill.com/homenews/house/6308842-brooke-butler-dccc-campaign-executive-director/",
-   "published": "2026-12-30T22:12:56.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -430,18 +889,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "House Foreign Affairs chair: Trump doesn’t need declaration of war to strike Cuba",
-   "url": "https://thehill.com/homenews/house/6308851-mast-defends-war-powers-authority/",
-   "published": "2026-12-30T21:47:15.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "examiner|https://www.washingtonexaminer.com/policy/finance-and-economy/4848261/sec-chair-touts-trump-accounts-as-antidote-to-a-consumption-culture-that-spends-300-on-sneakers/",
    "source": "Washington Examiner",
    "sourceId": "examiner",
@@ -449,18 +896,6 @@
    "title": "SEC chairman touts Trump Accounts as antidote to a ‘consumption culture’ that spends ‘$300 on sneakers’",
    "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4848261/sec-chair-touts-trump-accounts-as-antidote-to-a-consumption-culture-that-spends-300-on-sneakers/",
    "published": "2026-12-30T21:46:26.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/energy-and-environment/4848190/us-diesel-prices-hit-yearly-record-high/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "US diesel prices hit yearly record high",
-   "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4848190/us-diesel-prices-hit-yearly-record-high/",
-   "published": "2026-12-30T21:40:07.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -487,18 +922,6 @@
    "title": "Democrats' promises to get tough on data centers face a big test in booming Texas",
    "url": "https://www.pbs.org/newshour/politics/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas",
    "published": "2026-12-30T21:33:50.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/house/6308747-democrats-reject-dsa-cuba-praise/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Democrats criticize DSA statement praising Cuban government",
-   "url": "https://thehill.com/homenews/house/6308747-democrats-reject-dsa-cuba-praise/",
-   "published": "2026-12-30T21:33:08.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -582,18 +1005,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/news/justice/4848105/wilmerhale-lawyer-chinese-espionage-trump-security-clearances/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Lawyer at firm Trump targeted allegedly used sex to compromise US diplomats for China: Report",
-   "url": "https://www.washingtonexaminer.com/news/justice/4848105/wilmerhale-lawyer-chinese-espionage-trump-security-clearances/",
-   "published": "2026-12-30T21:24:43.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/30/sports-spotlight-morgan-snyder/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -633,30 +1044,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Trump convenes Iran meeting as he considers fresh strikes",
-   "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
-   "published": "2026-12-30T21:13:14.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as 'alternative' to US imperialism as Dems prepare to take majorities",
-   "url": "https://thehill.com/homenews/administration/6307249-live-updates-trump-cuba-120th-congress/",
-   "published": "2026-12-30T21:12:07.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -718,7 +1105,7 @@
    "group": "Left-leaning",
    "title": "1921 Tulsa Race Massacre Site Is Named a National Monument",
    "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-tulsa-race-massacre-monument.html",
-   "published": "2026-12-30T20:59:28.000Z",
+   "published": "2026-12-30T20:59:29.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -731,18 +1118,6 @@
    "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
    "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
    "published": "2026-12-30T20:58:41.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/house/4848039/al-green-media-siding-with-trump-impeachment/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Al Green accuses legacy media of siding with Trump on impeachment",
-   "url": "https://www.washingtonexaminer.com/news/house/4848039/al-green-media-siding-with-trump-impeachment/",
-   "published": "2026-12-30T20:58:30.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -838,18 +1213,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/technology/4847803/utah-data-center-tax-incentive-deal-google/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Utah approves $6.1 billion data center tax incentive deal with Google amid national backlash",
-   "url": "https://www.washingtonexaminer.com/policy/technology/4847803/utah-data-center-tax-incentive-deal-google/",
-   "published": "2026-12-30T20:26:23.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/massachusetts-voters-said-they-want-more-government-transparency-lawmakers-say-not-for-them",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -912,20 +1275,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/christa-pike-survived-her-execution-what-happens-next-tennessee/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Christa Pike survived her execution. What happens next in Tennessee?",
-   "url": "https://www.kfyrtv.com/2026/12/30/christa-pike-survived-her-execution-what-happens-next-tennessee/",
-   "published": "2026-12-30T19:36:22.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/30/christa-pike-survived-her-execution-what-happens-next-tennessee/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -934,21 +1283,6 @@
    "url": "https://www.valleynewslive.com/2026/12/30/christa-pike-survived-her-execution-what-happens-next-tennessee/",
    "published": "2026-12-30T19:36:22.000Z",
    "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/rapper-future-accused-rape-domestic-violence-lawsuit-filed-by-mother-his-child/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Rapper Future accused of rape, domestic violence in lawsuit filed by mother of his child",
-   "url": "https://www.kfyrtv.com/2026/12/30/rapper-future-accused-rape-domestic-violence-lawsuit-filed-by-mother-his-child/",
-   "published": "2026-12-30T19:27:37.000Z",
-   "topics": [
-    "Recounts & courts",
     "North Dakota"
    ],
    "election": true,
@@ -974,7 +1308,7 @@
    "source": "KX News (Bismarck)",
    "sourceId": "kxnet",
    "group": "Local ND",
-   "title": "City of Burlington issues boil water advisory",
+   "title": "UPDATE: City of Burlington issues boil water advisory",
    "url": "https://www.kxnet.com/news/local-news/city-of-burlington-issues-boil-water-advisory/",
    "published": "2026-12-30T19:23:00.000Z",
    "topics": [
@@ -1020,20 +1354,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/family-4-their-3-cats-found-dead-inside-home-where-carbon-monoxide-was-detected/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Family of 4, their 3 cats found dead inside home where carbon monoxide was detected",
-   "url": "https://www.kfyrtv.com/2026/12/30/family-4-their-3-cats-found-dead-inside-home-where-carbon-monoxide-was-detected/",
-   "published": "2026-12-30T18:55:07.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/30/family-4-their-3-cats-found-dead-inside-home-where-carbon-monoxide-was-detected/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -1041,20 +1361,6 @@
    "title": "Family of 4, their 3 cats found dead inside home where carbon monoxide was detected",
    "url": "https://www.valleynewslive.com/2026/12/30/family-4-their-3-cats-found-dead-inside-home-where-carbon-monoxide-was-detected/",
    "published": "2026-12-30T18:55:07.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/big-apple-big-bill-new-york-tops-new-years-eve-ranking-last-costs/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Big Apple, big bill: New York tops New Year’s Eve ranking, last on costs",
-   "url": "https://www.kfyrtv.com/2026/12/30/big-apple-big-bill-new-york-tops-new-years-eve-ranking-last-costs/",
-   "published": "2026-12-30T18:49:50.000Z",
    "topics": [
     "North Dakota"
    ],
@@ -1162,18 +1468,6 @@
    "section": "politics"
   },
   {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-30T18:09:22.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -1183,20 +1477,6 @@
    "published": "2026-12-30T18:02:06.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/wildlife-officers-investigating-after-skinned-mutilated-bear-found-north-carolina/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Wildlife officers investigating after skinned, mutilated bear found in North Carolina",
-   "url": "https://www.kfyrtv.com/2026/12/30/wildlife-officers-investigating-after-skinned-mutilated-bear-found-north-carolina/",
-   "published": "2026-12-30T17:58:40.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1264,20 +1544,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/wendys-is-offering-1-cent-burger-today-heres-how-get-it/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Wendy’s is offering a 1-cent burger today. Here’s how to get it",
-   "url": "https://www.kfyrtv.com/2026/12/30/wendys-is-offering-1-cent-burger-today-heres-how-get-it/",
-   "published": "2026-12-30T17:40:50.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/30/wendys-is-offering-1-cent-burger-today-heres-how-get-it/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -1285,34 +1551,6 @@
    "title": "Wendy’s is offering a 1-cent burger today. Here’s how to get it",
    "url": "https://www.valleynewslive.com/2026/12/30/wendys-is-offering-1-cent-burger-today-heres-how-get-it/",
    "published": "2026-12-30T17:40:50.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/dad-accused-using-3-month-old-daughter-shield-during-traffic-stop-authorities-say/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Dad accused of using 3-month-old daughter as shield during traffic stop, authorities say",
-   "url": "https://www.kfyrtv.com/2026/12/30/dad-accused-using-3-month-old-daughter-shield-during-traffic-stop-authorities-say/",
-   "published": "2026-12-30T17:37:22.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/30/dad-accused-using-3-month-old-daughter-shield-during-traffic-stop-authorities-say/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Dad accused of using 3-month-old daughter as shield during traffic stop, authorities say",
-   "url": "https://www.valleynewslive.com/2026/12/30/dad-accused-using-3-month-old-daughter-shield-during-traffic-stop-authorities-say/",
-   "published": "2026-12-30T17:37:22.000Z",
    "topics": [
     "North Dakota"
    ],
@@ -1394,20 +1632,6 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/30/grand-forks-man-charged-with-sexual-abuse-child/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Grand Forks man charged with sexual abuse of child",
-   "url": "https://www.valleynewslive.com/2026/12/30/grand-forks-man-charged-with-sexual-abuse-child/",
-   "published": "2026-12-30T17:18:37.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "motherjones|https://www.motherjones.com/politics/2026/12/immigration-texas-oysters-diane-wilson-mexico/",
    "source": "Mother Jones",
    "sourceId": "motherjones",
@@ -1429,20 +1653,6 @@
    "published": "2026-12-30T17:15:00.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/gov-rhoden-reappoints-shawnie-rechtenbaugh-south-dakota-human-services-secretary/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Gov. Rhoden reappoints Shawnie Rechtenbaugh as South Dakota Human Services Secretary",
-   "url": "https://www.kfyrtv.com/2026/12/30/gov-rhoden-reappoints-shawnie-rechtenbaugh-south-dakota-human-services-secretary/",
-   "published": "2026-12-30T17:00:00.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1472,34 +1682,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/mother-16-rescued-children-gives-birth-17th-child-while-custody/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Mother of 16 rescued children gives birth to 17th child while in custody",
-   "url": "https://www.kfyrtv.com/2026/12/30/mother-16-rescued-children-gives-birth-17th-child-while-custody/",
-   "published": "2026-12-30T16:50:01.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/30/mother-16-rescued-children-gives-birth-17th-child-while-custody/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Mother of 16 rescued children gives birth to 17th child while in custody",
-   "url": "https://www.valleynewslive.com/2026/12/30/mother-16-rescued-children-gives-birth-17th-child-while-custody/",
-   "published": "2026-12-30T16:50:01.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "guardian|https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
    "source": "The Guardian US Politics",
    "sourceId": "guardian",
@@ -1509,20 +1691,6 @@
    "published": "2026-12-30T16:48:18.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/30/136-years-after-wounded-knee-rapid-city-man-reflects-remembrance-healing/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "136 years after Wounded Knee, Rapid City man reflects on remembrance and healing",
-   "url": "https://www.kfyrtv.com/2026/12/30/136-years-after-wounded-knee-rapid-city-man-reflects-remembrance-healing/",
-   "published": "2026-12-30T16:47:04.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1538,20 +1706,6 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/30/former-construction-manager-accused-stealing-more-than-1m-company/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Former construction manager accused of stealing more than $1M from company",
-   "url": "https://www.valleynewslive.com/2026/12/30/former-construction-manager-accused-stealing-more-than-1m-company/",
-   "published": "2026-12-30T16:33:53.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "reason|https://reason.com/2026/12/30/a-war-powers-resolution-wont-stop-trumps-war-in-cuba-heres-what-might/",
    "source": "Reason (libertarian)",
    "sourceId": "reason",
@@ -1561,34 +1715,6 @@
    "published": "2026-12-30T16:31:05.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/30/fargo-man-charged-with-murder-after-fatal-apartment-altercation/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Fargo man charged with murder after fatal apartment altercation",
-   "url": "https://www.valleynewslive.com/2026/12/30/fargo-man-charged-with-murder-after-fatal-apartment-altercation/",
-   "published": "2026-12-30T16:25:10.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/30/sober-dui-how-drivers-say-they-were-arrested-impaired-driving-despite-being-sober/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "‘Sober DUI’: How drivers say they were arrested for impaired driving despite being sober",
-   "url": "https://www.valleynewslive.com/2026/12/30/sober-dui-how-drivers-say-they-were-arrested-impaired-driving-despite-being-sober/",
-   "published": "2026-12-30T16:23:34.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1675,20 +1801,6 @@
    "published": "2026-12-30T15:42:08.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kxnet|https://www.kxnet.com/news/local-news/bismarck-pd-seeks-assistance-locating-micheal-mckenzie-jr/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Bismarck PD seeks assistance locating Micheal Mckenzie Jr.",
-   "url": "https://www.kxnet.com/news/local-news/bismarck-pd-seeks-assistance-locating-micheal-mckenzie-jr/",
-   "published": "2026-12-30T15:41:10.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -2282,18 +2394,6 @@
    "section": "politics"
   },
   {
-   "id": "nyt|https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "published": "2026-12-30T10:18:27.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "axios|https://www.axios.com/2026/12/30/medicare-for-all-democrats-2028-presidential-primary",
    "source": "Axios",
    "sourceId": "axios",
@@ -2524,20 +2624,6 @@
    "section": "politics"
   },
   {
-   "id": "kxnet|https://www.kxnet.com/news/local-news/ward-county-states-attorneys-office-hosts-retirement-party-for-outgoing-prosecutor-roza-larson/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "Ward County state's attorney's office hosts retirement party for outgoing prosecutor Roza Larson",
-   "url": "https://www.kxnet.com/news/local-news/ward-county-states-attorneys-office-hosts-retirement-party-for-outgoing-prosecutor-roza-larson/",
-   "published": "2026-12-30T02:16:47.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -2547,20 +2633,6 @@
    "published": "2026-12-30T01:33:11.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "kxnet|https://www.kxnet.com/news/local-news/north-dakota-thrift-stores-see-spikes-in-donations-after-christmas/",
-   "source": "KX News (Bismarck)",
-   "sourceId": "kxnet",
-   "group": "Local ND",
-   "title": "North Dakota thrift stores see spikes in donations after Christmas",
-   "url": "https://www.kxnet.com/news/local-news/north-dakota-thrift-stores-see-spikes-in-donations-after-christmas/",
-   "published": "2026-12-30T01:17:13.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -2669,18 +2741,6 @@
    "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
    "url": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
    "published": "2026-12-29T22:23:55.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "Woman Who Was Fatally Shot by Police in Oregon Was Unarmed, Officials Say",
-   "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html",
-   "published": "2026-12-29T22:11:32.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -2896,6 +2956,20 @@
    "section": "politics"
   },
   {
+   "id": "npr|https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+   "published": "2026-12-29T15:52:49.000Z",
+   "topics": [
+    "Senate"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
    "id": "fox|https://www.foxnews.com/politics/asra-nomani-protest-inc-changes-flags-influence-network-cuba-mobilizes-nationwide",
    "source": "Fox News Politics",
    "sourceId": "fox",
@@ -2970,18 +3044,6 @@
    ],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
-   "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
-   "published": "2026-12-29T13:45:04.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "bbc|https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
@@ -3061,18 +3123,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "The U.S. Attack on Cuba",
-   "url": "https://www.nytimes.com/2026/12/29/podcasts/the-daily/us-attack-cuba.html",
-   "published": "2026-12-29T11:00:05.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -3241,32 +3291,6 @@
    "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
    "url": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
    "published": "2026-12-29T10:00:48.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Whistleblower lawsuit rocks Minnesota as insider exposes disturbing retaliation over fraud warnings: 'Gagged'",
-   "url": "https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged",
-   "published": "2026-12-29T10:00:44.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Trump's Havana strike lights fuse on war powers showdown",
-   "url": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
-   "published": "2026-12-29T10:00:38.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -3982,18 +4006,6 @@
    "section": "ai"
   },
   {
-   "id": "mittr|https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "source": "MIT Technology Review: AI",
-   "sourceId": "mittr",
-   "group": "Tech press",
-   "title": "AI in science: 5 existential questions, answered",
-   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "published": "2026-12-22T10:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "ai"
-  },
-  {
    "id": "highereddive|https://www.highereddive.com/news/appeals-court-reverses-decision-favoring-university-of-utah-in-retaliation/886516/",
    "source": "Higher Ed Dive",
    "sourceId": "highereddive",
@@ -4004,6 +4016,18 @@
    "topics": [],
    "election": false,
    "section": "highered"
+  },
+  {
+   "id": "mittr|https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "source": "MIT Technology Review: AI",
+   "sourceId": "mittr",
+   "group": "Tech press",
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "published": "2026-12-22T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "ai"
   },
   {
    "id": "hechinger|https://hechingerreport.org/deepfakes-privacy-fears-misinformation-how-schools-are-teaching-students-to-understand-ais-risks/",
@@ -4459,18 +4483,6 @@
    ],
    "election": false,
    "section": "highered"
-  },
-  {
-   "id": "openai|https://openai.com/business/customer-stories/perfectted",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "group": "Company announcements",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "url": "https://openai.com/business/customer-stories/perfectted",
-   "published": "2026-12-17T00:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "ai"
   }
  ]
 }
