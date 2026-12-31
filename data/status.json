@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T03:41:45.084Z",
+ "generatedAt": "2026-12-31T11:35:41.116Z",
  "sources": [
   {
    "id": "axios",
@@ -9,8 +9,8 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 797
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 394
   },
   {
    "id": "politico",
@@ -18,10 +18,10 @@
    "group": "Center / mixed",
    "section": "politics",
    "ok": true,
-   "count": 7,
+   "count": 6,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 570
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 281
   },
   {
    "id": "reason",
@@ -31,8 +31,8 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 919
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 578
   },
   {
    "id": "hill",
@@ -42,8 +42,8 @@
    "ok": true,
    "count": 15,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 504
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 259
   },
   {
    "id": "openai",
@@ -53,8 +53,8 @@
    "ok": true,
    "count": 18,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 1163
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 884
   },
   {
    "id": "hechinger",
@@ -62,10 +62,10 @@
    "group": "Education nonprofit news",
    "section": "highered",
    "ok": true,
-   "count": 9,
+   "count": 8,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 1023
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 813
   },
   {
    "id": "highereddive",
@@ -75,8 +75,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 938
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 796
   },
   {
    "id": "insidehighered",
@@ -86,8 +86,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 996
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 812
   },
   {
    "id": "motherjones",
@@ -97,8 +97,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 326
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 230
   },
   {
    "id": "nyt",
@@ -108,8 +108,8 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 339
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 208
   },
   {
    "id": "guardian",
@@ -119,8 +119,8 @@
    "ok": true,
    "count": 16,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 244
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 166
   },
   {
    "id": "bismtrib",
@@ -130,8 +130,8 @@
    "ok": false,
    "count": 0,
    "error": "HTTP 429",
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 995
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 745
   },
   {
    "id": "kfyr",
@@ -141,8 +141,8 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 959
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 669
   },
   {
    "id": "kxnet",
@@ -152,8 +152,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 877
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 998
   },
   {
    "id": "ndmonitor",
@@ -163,8 +163,8 @@
    "ok": true,
    "count": 8,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 1068
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 806
   },
   {
    "id": "vnl",
@@ -174,8 +174,8 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 968
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 762
   },
   {
    "id": "fox",
@@ -185,8 +185,8 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 432
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 251
   },
   {
    "id": "natreview",
@@ -196,8 +196,8 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 419
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 264
   },
   {
    "id": "examiner",
@@ -207,8 +207,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 1092
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 911
   },
   {
    "id": "mittr",
@@ -216,10 +216,10 @@
    "group": "Tech press",
    "section": "ai",
    "ok": true,
-   "count": 6,
+   "count": 5,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 1066
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 848
   },
   {
    "id": "vergeai",
@@ -229,8 +229,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 1064
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 860
   },
   {
    "id": "wiredai",
@@ -240,8 +240,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 1052
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 823
   },
   {
    "id": "bbc",
@@ -249,10 +249,10 @@
    "group": "Wire & public media",
    "section": "politics",
    "ok": true,
-   "count": 24,
+   "count": 23,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 401
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 284
   },
   {
    "id": "npr",
@@ -262,8 +262,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 276
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 146
   },
   {
    "id": "pbs",
@@ -271,10 +271,10 @@
    "group": "Wire & public media",
    "section": "politics",
    "ok": true,
-   "count": 16,
+   "count": 14,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 231
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 193
   },
   {
    "id": "nd-list",
@@ -283,8 +283,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 342
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 147
   },
   {
    "id": "nd-info",
@@ -293,8 +293,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 72
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 28
   },
   {
    "id": "nd-type-SW",
@@ -303,48 +303,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 62
-  },
-  {
-   "id": "nd-type-LEG",
-   "name": "ND results: Legislative contests",
-   "group": "Official results",
-   "ok": true,
-   "count": 1,
-   "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 167
-  },
-  {
-   "id": "nd-type-MUN",
-   "name": "ND results: City contests",
-   "group": "Official results",
-   "ok": true,
-   "count": 1,
-   "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 174
-  },
-  {
-   "id": "nd-type-CON",
-   "name": "ND results: Conservation contests",
-   "group": "Official results",
-   "ok": true,
-   "count": 1,
-   "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 180
-  },
-  {
-   "id": "nd-type-SCH",
-   "name": "ND results: School contests",
-   "group": "Official results",
-   "ok": true,
-   "count": 1,
-   "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 189
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 35
   },
   {
    "id": "nd-type-JUD",
@@ -353,8 +313,38 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 217
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 74
+  },
+  {
+   "id": "nd-type-CON",
+   "name": "ND results: Conservation contests",
+   "group": "Official results",
+   "ok": true,
+   "count": 1,
+   "error": null,
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 87
+  },
+  {
+   "id": "nd-type-LEG",
+   "name": "ND results: Legislative contests",
+   "group": "Official results",
+   "ok": true,
+   "count": 1,
+   "error": null,
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 91
+  },
+  {
+   "id": "nd-type-SCH",
+   "name": "ND results: School contests",
+   "group": "Official results",
+   "ok": true,
+   "count": 1,
+   "error": null,
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 94
   },
   {
    "id": "nd-type-CW",
@@ -363,8 +353,18 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2026-12-31T03:41:45.084Z",
-   "ms": 262
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 111
+  },
+  {
+   "id": "nd-type-MUN",
+   "name": "ND results: City contests",
+   "group": "Official results",
+   "ok": true,
+   "count": 1,
+   "error": null,
+   "fetchedAt": "2026-12-31T11:35:41.116Z",
+   "ms": 113
   }
  ]
 }
