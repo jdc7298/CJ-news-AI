@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:02:01.012Z",
+ "generatedAt": "2027-01-01T06:30:52.910Z",
  "sources": [
   {
    "id": "axios",
@@ -9,8 +9,8 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 286
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 688
   },
   {
    "id": "politico",
@@ -18,10 +18,10 @@
    "group": "Center / mixed",
    "section": "politics",
    "ok": true,
-   "count": 6,
+   "count": 4,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 234
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 610
   },
   {
    "id": "reason",
@@ -31,8 +31,8 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 544
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 937
   },
   {
    "id": "hill",
@@ -42,8 +42,8 @@
    "ok": true,
    "count": 15,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 211
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 522
   },
   {
    "id": "openai",
@@ -53,8 +53,8 @@
    "ok": true,
    "count": 13,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 487
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1251
   },
   {
    "id": "hechinger",
@@ -64,8 +64,8 @@
    "ok": true,
    "count": 8,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 406
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1101
   },
   {
    "id": "highereddive",
@@ -75,8 +75,8 @@
    "ok": true,
    "count": 8,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 394
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1029
   },
   {
    "id": "insidehighered",
@@ -86,8 +86,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 440
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1055
   },
   {
    "id": "motherjones",
@@ -97,8 +97,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 166
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 347
   },
   {
    "id": "nyt",
@@ -108,8 +108,8 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 161
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 401
   },
   {
    "id": "guardian",
@@ -117,21 +117,21 @@
    "group": "Left-leaning",
    "section": "politics",
    "ok": true,
-   "count": 16,
+   "count": 15,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 146
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 287
   },
   {
    "id": "bismtrib",
    "name": "Bismarck Tribune",
    "group": "Local ND",
    "section": "politics",
-   "ok": true,
-   "count": 1,
-   "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 495
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429",
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1062
   },
   {
    "id": "kfyr",
@@ -141,8 +141,8 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 344
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 908
   },
   {
    "id": "kxnet",
@@ -152,8 +152,8 @@
    "ok": true,
    "count": 9,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 326
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1056
   },
   {
    "id": "ndmonitor",
@@ -163,8 +163,8 @@
    "ok": true,
    "count": 8,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 342
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1161
   },
   {
    "id": "vnl",
@@ -174,8 +174,8 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 398
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1083
   },
   {
    "id": "fox",
@@ -185,8 +185,8 @@
    "ok": true,
    "count": 25,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 177
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 487
   },
   {
    "id": "natreview",
@@ -196,8 +196,8 @@
    "ok": true,
    "count": 20,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 226
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 484
   },
   {
    "id": "examiner",
@@ -207,8 +207,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 448
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1167
   },
   {
    "id": "mittr",
@@ -218,8 +218,8 @@
    "ok": true,
    "count": 5,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 415
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1110
   },
   {
    "id": "vergeai",
@@ -229,8 +229,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 423
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1146
   },
   {
    "id": "wiredai",
@@ -240,8 +240,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 428
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 1136
   },
   {
    "id": "bbc",
@@ -249,10 +249,10 @@
    "group": "Wire & public media",
    "section": "politics",
    "ok": true,
-   "count": 24,
+   "count": 21,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 173
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 277
   },
   {
    "id": "npr",
@@ -262,8 +262,8 @@
    "ok": true,
    "count": 10,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 194
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 228
   },
   {
    "id": "pbs",
@@ -271,10 +271,10 @@
    "group": "Wire & public media",
    "section": "politics",
    "ok": true,
-   "count": 12,
+   "count": 13,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 147
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 213
   },
   {
    "id": "nd-list",
@@ -283,8 +283,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 194
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 321
   },
   {
    "id": "nd-info",
@@ -293,8 +293,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 45
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 54
   },
   {
    "id": "nd-type-SW",
@@ -303,28 +303,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 47
-  },
-  {
-   "id": "nd-type-JUD",
-   "name": "ND results: Judicial contests",
-   "group": "Official results",
-   "ok": true,
-   "count": 1,
-   "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 57
-  },
-  {
-   "id": "nd-type-MUN",
-   "name": "ND results: City contests",
-   "group": "Official results",
-   "ok": true,
-   "count": 1,
-   "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 110
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 56
   },
   {
    "id": "nd-type-SCH",
@@ -333,8 +313,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 111
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 140
   },
   {
    "id": "nd-type-LEG",
@@ -343,8 +323,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 143
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 168
   },
   {
    "id": "nd-type-CON",
@@ -353,8 +333,28 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 160
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 168
+  },
+  {
+   "id": "nd-type-MUN",
+   "name": "ND results: City contests",
+   "group": "Official results",
+   "ok": true,
+   "count": 1,
+   "error": null,
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 187
+  },
+  {
+   "id": "nd-type-JUD",
+   "name": "ND results: Judicial contests",
+   "group": "Official results",
+   "ok": true,
+   "count": 1,
+   "error": null,
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 218
   },
   {
    "id": "nd-type-CW",
@@ -363,8 +363,8 @@
    "ok": true,
    "count": 1,
    "error": null,
-   "fetchedAt": "2027-01-01T00:02:01.012Z",
-   "ms": 238
+   "fetchedAt": "2027-01-01T06:30:52.910Z",
+   "ms": 253
   }
  ]
 }
