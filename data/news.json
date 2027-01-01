@@ -1,6 +1,744 @@
 {
- "generatedAt": "2027-01-01T06:30:52.910Z",
+ "generatedAt": "2027-01-01T15:17:14.301Z",
  "items": [
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/world/4849642/europe-enacts-total-ban-russia-liquefied-natural-gas-major-blow-putin-war/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Europe enacts ban on Russia’s liquefied natural gas in major blow to Putin’s war effort",
+   "url": "https://www.washingtonexaminer.com/news/world/4849642/europe-enacts-total-ban-russia-liquefied-natural-gas-major-blow-putin-war/",
+   "published": "2027-01-01T15:13:34.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "Board approves four of Trump's controversial DC renovation projects",
+   "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T15:02:17.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "John Roberts warns of dangers of threats to judges in end-of-year message",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+   "published": "2027-01-01T15:01:16.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Inside the lobbying war over the US AI laws",
+   "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+   "published": "2027-01-01T15:00:22.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/opinion/national-security/6309265-trump-iran-blockade-costs/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Iran, Cuba conflicts threaten to create a munitions crisis",
+   "url": "https://thehill.com/opinion/national-security/6309265-trump-iran-blockade-costs/",
+   "published": "2027-01-01T15:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2027/01/01/moorhead-caseys-sells-1-million-lottery-ticket/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Moorhead Casey’s sells $1 million lottery ticket",
+   "url": "https://www.valleynewslive.com/2027/01/01/moorhead-caseys-sells-1-million-lottery-ticket/",
+   "published": "2027-01-01T14:38:43.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6311484-donald-trump-cuba-castro-family/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump predicts Castros will leave Cuba",
+   "url": "https://thehill.com/homenews/administration/6311484-donald-trump-cuba-castro-family/",
+   "published": "2027-01-01T14:24:47.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Martin Rowson on new year 2027 – cartoon",
+   "url": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+   "published": "2027-01-01T14:18:39.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
+   "published": "2027-01-01T14:00:22.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Predictions for 2027: AI, presidential race, Trump and Iran",
+   "url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/",
+   "published": "2027-01-01T14:00:00.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T13:48:33.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+   "url": "https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/",
+   "published": "2027-01-01T13:42:56.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Trump says no ‘imminent’ strikes planned for Iran and won’t rule out ground troops in Cuba",
+   "url": "https://www.washingtonexaminer.com/news/white-house/4849611/trump-no-imminent-strikes-planned-misbehaving-iran/",
+   "published": "2027-01-01T13:42:45.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/healthcare/6311467-california-brie-listeria-outbreak/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "2 hospitalized in listeria outbreak linked to recalled cheeses: What to know",
+   "url": "https://thehill.com/policy/healthcare/6311467-california-brie-listeria-outbreak/",
+   "published": "2027-01-01T13:42:01.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/asra-nomani-why-anti-american-network-bans-saying-cuba-fundraising-efforts",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
+   "url": "https://www.foxnews.com/politics/asra-nomani-why-anti-american-network-bans-saying-cuba-fundraising-efforts",
+   "published": "2027-01-01T13:37:55.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6311443-donald-trump-democrats-2027/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump raises 'real possibility' of 'working' with Democrats in 2027",
+   "url": "https://thehill.com/homenews/administration/6311443-donald-trump-democrats-2027/",
+   "published": "2027-01-01T13:35:14.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Live updates: Trump warns Iran is 'misbehaving'; panel advances East Potomac Park, Lincoln Memorial plans",
+   "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+   "published": "2027-01-01T13:30:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2027/01/01/north-dakota-lawmakers-propose-harsher-penalties-fleeing-police/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "North Dakota lawmakers to propose harsher penalties for fleeing police",
+   "url": "https://www.valleynewslive.com/2027/01/01/north-dakota-lawmakers-propose-harsher-penalties-fleeing-police/",
+   "published": "2027-01-01T13:26:04.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "nyt|https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+   "source": "New York Times Politics",
+   "sourceId": "nyt",
+   "group": "Left-leaning",
+   "title": "How One Democrat Overcame Attacks on Transgender Issues",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+   "published": "2027-01-01T13:06:55.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/volokh/2027/01/01/happy-prime-new-year/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Happy Prime New Year!",
+   "url": "https://reason.com/volokh/2027/01/01/happy-prime-new-year/",
+   "published": "2027-01-01T13:01:05.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/us-news/2027/jan/01/lawmakers-prosecute-defend-trump-administration",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "The nine US lawmakers who will prosecute and defend the Trump administration in 2027",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/lawmakers-prosecute-defend-trump-administration",
+   "published": "2027-01-01T13:00:21.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "guardian|https://www.theguardian.com/commentisfree/2027/jan/01/medicare-for-all-bernie-sanders",
+   "source": "The Guardian US Politics",
+   "sourceId": "guardian",
+   "group": "Left-leaning",
+   "title": "The foundational principles of Medicare for All | Bernie Sanders",
+   "url": "https://www.theguardian.com/commentisfree/2027/jan/01/medicare-for-all-bernie-sanders",
+   "published": "2027-01-01T13:00:21.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/ilhan-omar-probe-everything-need-know-case-against-progressive-lawmaker",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Ilhan Omar probe: Everything you need to know about the case against the progressive lawmaker",
+   "url": "https://www.foxnews.com/politics/ilhan-omar-probe-everything-need-know-case-against-progressive-lawmaker",
+   "published": "2027-01-01T13:00:05.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/opinion/healthcare/6309572-medicare-imaging-price-gap/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Same scan, five times the price: Medicare must stop overpaying for routine care",
+   "url": "https://thehill.com/opinion/healthcare/6309572-medicare-imaging-price-gap/",
+   "published": "2027-01-01T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/newsletters/whole-hog-politics/6310831-trump-democratic-congress-2027/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "5 predictions for politics in 2027",
+   "url": "https://thehill.com/newsletters/whole-hog-politics/6310831-trump-democratic-congress-2027/",
+   "published": "2027-01-01T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "vergeai|https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source": "The Verge: AI",
+   "sourceId": "vergeai",
+   "group": "Tech press",
+   "title": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "published": "2027-01-01T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "ai"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/supreme-court/4833193/seven-major-cases-supreme-court-2027/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Seven major cases the Supreme Court will hear in 2027",
+   "url": "https://www.washingtonexaminer.com/news/supreme-court/4833193/seven-major-cases-supreme-court-2027/",
+   "published": "2027-01-01T13:00:00.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/house/4843223/mike-johnson-speakership-highs-lows/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "The highs and lows of Mike Johnson’s speakership",
+   "url": "https://www.washingtonexaminer.com/news/house/4843223/mike-johnson-speakership-highs-lows/",
+   "published": "2027-01-01T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/world/4847812/11-year-old-mongolian-royal-pain-china-enthroned-top-buddhist-cleric/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "11-year-old DC-born Mongolian becomes royal pain for China after being enthroned as top Buddhist cleric",
+   "url": "https://www.washingtonexaminer.com/news/world/4847812/11-year-old-mongolian-royal-pain-china-enthroned-top-buddhist-cleric/",
+   "published": "2027-01-01T13:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/op-eds/4848311/ohio-christian-voters-gop-2028/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Christian voters told us what issues Republicans need to take seriously",
+   "url": "https://www.washingtonexaminer.com/op-eds/4848311/ohio-christian-voters-gop-2028/",
+   "published": "2027-01-01T13:00:00.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2027/01/01/work-requirements-medicaid-expansion-members-loom-north-dakota/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Work requirements for Medicaid Expansion members loom in North Dakota",
+   "url": "https://www.valleynewslive.com/2027/01/01/work-requirements-medicaid-expansion-members-loom-north-dakota/",
+   "published": "2027-01-01T12:58:14.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2027/01/01/hearing-set-proposed-matbus-route-4-changes/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Hearing set on proposed MATBUS Route 4 changes",
+   "url": "https://www.valleynewslive.com/2027/01/01/hearing-set-proposed-matbus-route-4-changes/",
+   "published": "2027-01-01T12:51:28.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6311426-donald-trump-new-years-eve-message/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump in New Year’s Eve message: 'We are just getting started'",
+   "url": "https://thehill.com/homenews/administration/6311426-donald-trump-new-years-eve-message/",
+   "published": "2027-01-01T12:50:33.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2027/01/01/chahinkapa-zoo-director-kathy-diekman-retiring-after-35-years-celebration-planned/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Chahinkapa Zoo director Kathy Diekman retiring after 35 years; celebration planned",
+   "url": "https://www.valleynewslive.com/2027/01/01/chahinkapa-zoo-director-kathy-diekman-retiring-after-35-years-celebration-planned/",
+   "published": "2027-01-01T12:42:14.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2027/01/01/minnesotans-forced-make-last-minute-travel-arrangements-with-rose-parade-rescheduled/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Minnesotans forced to make last minute travel arrangements with Rose Parade rescheduled",
+   "url": "https://www.valleynewslive.com/2027/01/01/minnesotans-forced-make-last-minute-travel-arrangements-with-rose-parade-rescheduled/",
+   "published": "2027-01-01T12:31:30.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2027/01/01/gavin-newsoms-legacy-lots-of-talk-not-much-action/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Gavin Newsom's Legacy: Lots of Talk, Not Much Action",
+   "url": "https://reason.com/2027/01/01/gavin-newsoms-legacy-lots-of-talk-not-much-action/",
+   "published": "2027-01-01T12:30:10.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "motherjones|https://www.motherjones.com/media/2027/01/hero-of-2026-rasputin-dance-every-day-athena-davis/",
+   "source": "Mother Jones",
+   "sourceId": "motherjones",
+   "group": "Left-leaning",
+   "title": "Hero of 2026: Rasputin Dance Every Day",
+   "url": "https://www.motherjones.com/media/2027/01/hero-of-2026-rasputin-dance-every-day-athena-davis/",
+   "published": "2027-01-01T12:30:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "axios|https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+   "source": "Axios",
+   "sourceId": "axios",
+   "group": "Center / mixed",
+   "title": "Sick people face stress test from Medicaid work rules",
+   "url": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+   "published": "2027-01-01T12:20:07.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/premium/4847004/california-democrat-crime-reforms-keep-helping-convicted-rapists/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "California Democrat crime reforms keep helping convicted rapists",
+   "url": "https://www.washingtonexaminer.com/premium/4847004/california-democrat-crime-reforms-keep-helping-convicted-rapists/",
+   "published": "2027-01-01T12:16:56.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2027/01/01/our-copyright-laws-are-too-complex-just-ask-dick-tracy/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Our Copyright Laws Are Too Complex. Just Ask Dick Tracy.",
+   "url": "https://reason.com/2027/01/01/our-copyright-laws-are-too-complex-just-ask-dick-tracy/",
+   "published": "2027-01-01T12:00:49.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/volokh/2027/01/01/today-in-supreme-court-history-january-1-1863-9/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Today in Supreme Court History: January 1, 1863",
+   "url": "https://reason.com/volokh/2027/01/01/today-in-supreme-court-history-january-1-1863-9/",
+   "published": "2027-01-01T12:00:30.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/opinion/healthcare/6296165-accuracy-beats-moral-failure/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Why your New Year’s resolutions won’t stick, and how to fix them",
+   "url": "https://thehill.com/opinion/healthcare/6296165-accuracy-beats-moral-failure/",
+   "published": "2027-01-01T12:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/campaigns/congressional/4831816/2027-elections-to-watch/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "The top 2027 electoral races to watch",
+   "url": "https://www.washingtonexaminer.com/news/campaigns/congressional/4831816/2027-elections-to-watch/",
+   "published": "2027-01-01T12:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/news/campaigns/presidential/4848912/john-mcentee-2028-republican-primary-maga/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "John McEntee’s 2028 buzz tests power — and limits — of online Right",
+   "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4848912/john-mcentee-2028-republican-primary-maga/",
+   "published": "2027-01-01T12:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2027/01/01/hiker-who-left-trail-sunset-photo-feared-she-wouldnt-be-found-after-fall/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "Hiker who left trail for sunset photo feared she wouldn’t be found after fall",
+   "url": "https://www.kfyrtv.com/2027/01/01/hiker-who-left-trail-sunset-photo-feared-she-wouldnt-be-found-after-fall/",
+   "published": "2027-01-01T11:44:30.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2027/01/01/hiker-who-left-trail-sunset-photo-feared-she-wouldnt-be-found-after-fall/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "Hiker who left trail for sunset photo feared she wouldn’t be found after fall",
+   "url": "https://www.valleynewslive.com/2027/01/01/hiker-who-left-trail-sunset-photo-feared-she-wouldnt-be-found-after-fall/",
+   "published": "2027-01-01T11:44:30.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Congress' Chip Crackdown Is Just Getting Started",
+   "url": "https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/",
+   "published": "2027-01-01T11:30:52.000Z",
+   "topics": [],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "examiner|https://www.washingtonexaminer.com/premium/4845791/democrat-aligned-electoral-college-plan-within-striking-distance-of-2028/",
+   "source": "Washington Examiner",
+   "sourceId": "examiner",
+   "group": "Right-leaning",
+   "title": "Democrat-aligned Electoral College plan within striking distance of 2028",
+   "url": "https://www.washingtonexaminer.com/premium/4845791/democrat-aligned-electoral-college-plan-within-striking-distance-of-2028/",
+   "published": "2027-01-01T11:20:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2027/01/01/monsters-of-god/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Review: The Government's War on Exotic Reptiles",
+   "url": "https://reason.com/2027/01/01/monsters-of-god/",
+   "published": "2027-01-01T11:00:55.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "ndmonitor|https://northdakotamonitor.com/2027/01/01/married-with-constituents-couple-to-serve-in-legislature-believed-to-be-a-first-for-north-dakota/",
+   "source": "North Dakota Monitor",
+   "sourceId": "ndmonitor",
+   "group": "Local ND",
+   "title": "Married, with constituents: Couple to serve in Legislature believed to be a first for North Dakota",
+   "url": "https://northdakotamonitor.com/2027/01/01/married-with-constituents-couple-to-serve-in-legislature-believed-to-be-a-first-for-north-dakota/",
+   "published": "2027-01-01T11:00:41.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/ohio-clears-way-ten-commandments-classrooms-charlie-kirk-legacy-enters-new-chapter",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
+   "url": "https://www.foxnews.com/politics/ohio-clears-way-ten-commandments-classrooms-charlie-kirk-legacy-enters-new-chapter",
+   "published": "2027-01-01T11:00:26.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/6300558-trump-lame-duck-presidency-challenges/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Trump faces lame-duck reality while eyeing bipartisan opportunities",
+   "url": "https://thehill.com/homenews/6300558-trump-lame-duck-presidency-challenges/",
+   "published": "2027-01-01T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/house/6310861-gen-z-is-skeptical-trumps-wars-cuba-maxwell-frost/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "Gen Z is skeptical of Trump’s wars. Cuba is no exception",
+   "url": "https://thehill.com/homenews/house/6310861-gen-z-is-skeptical-trumps-wars-cuba-maxwell-frost/",
+   "published": "2027-01-01T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/policy/technology/6309650-ai-moments-defined-2026/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "5 moments that defined Washington's relationship with AI in 2026",
+   "url": "https://thehill.com/policy/technology/6309650-ai-moments-defined-2026/",
+   "published": "2027-01-01T11:00:00.000Z",
+   "topics": [
+    "Misinformation & AI"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "hill|https://thehill.com/homenews/administration/6311140-ncpc-trump-allies-power-proposal/",
+   "source": "The Hill",
+   "sourceId": "hill",
+   "group": "Center / mixed",
+   "title": "How a Trump appointee is trying to keep power over DC projects",
+   "url": "https://thehill.com/homenews/administration/6311140-ncpc-trump-allies-power-proposal/",
+   "published": "2027-01-01T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/california-promotes-a-failing-school-district",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "California Promotes a Failing School District",
+   "url": "https://www.nationalreview.com/article/california-promotes-a-failing-school-district",
+   "published": "2027-01-01T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/forrest-mcdonald-and-the-sixth-street-redemption",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "Forrest McDonald and the Sixth Street Redemption",
+   "url": "https://www.nationalreview.com/article/forrest-mcdonald-and-the-sixth-street-redemption",
+   "published": "2027-01-01T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "natreview|https://www.nationalreview.com/article/club-kid-a-broken-family-movie",
+   "source": "National Review",
+   "sourceId": "natreview",
+   "group": "Right-leaning",
+   "title": "<i>Club Kid</i>: A Broken-Family Movie",
+   "url": "https://www.nationalreview.com/article/club-kid-a-broken-family-movie",
+   "published": "2027-01-01T11:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "bbc|https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "sourceId": "bbc",
+   "group": "Wire & public media",
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "published": "2027-01-01T10:41:37.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
   {
    "id": "nyt|https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
    "source": "New York Times Politics",
@@ -8,9 +746,111 @@
    "group": "Left-leaning",
    "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
    "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-   "published": "2027-01-01T06:08:43.000Z",
+   "published": "2027-01-01T10:07:39.000Z",
    "topics": [],
    "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/firebrands-newcomers-dark-horses-political-rising-stars-both-parties-watch-heading-2027",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Firebrands, newcomers and dark horses: Political rising stars in both parties to watch heading into 2027",
+   "url": "https://www.foxnews.com/politics/firebrands-newcomers-dark-horses-political-rising-stars-both-parties-watch-heading-2027",
+   "published": "2027-01-01T10:00:44.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "politico|https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920",
+   "source": "Politico",
+   "sourceId": "politico",
+   "group": "Center / mixed",
+   "title": "The nation’s cartoonists on the week in politics",
+   "url": "https://www.politico.com/gallery/2027/01/01/the-nations-cartoonists-on-the-week-in-politics-01231920",
+   "published": "2027-01-01T10:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "npr|https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+   "source": "NPR Politics",
+   "sourceId": "npr",
+   "group": "Wire & public media",
+   "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+   "published": "2027-01-01T09:16:06.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/2027/01/01/brickbat-high-price-of-glamour/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Brickbat: High Price of Glamour",
+   "url": "https://reason.com/2027/01/01/brickbat-high-price-of-glamour/",
+   "published": "2027-01-01T09:00:39.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "kfyr|https://www.kfyrtv.com/2027/01/01/t-mobile-employee-restrained-armed-robbery-suspect-until-deputies-arrived-sheriff-says/",
+   "source": "KFYR-TV (Bismarck)",
+   "sourceId": "kfyr",
+   "group": "Local ND",
+   "title": "T-Mobile employee restrained armed robbery suspect until deputies arrived, sheriff says",
+   "url": "https://www.kfyrtv.com/2027/01/01/t-mobile-employee-restrained-armed-robbery-suspect-until-deputies-arrived-sheriff-says/",
+   "published": "2027-01-01T08:48:35.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "vnl|https://www.valleynewslive.com/2027/01/01/t-mobile-employee-restrained-armed-robbery-suspect-until-deputies-arrived-sheriff-says/",
+   "source": "Valley News Live (Fargo)",
+   "sourceId": "vnl",
+   "group": "Local ND",
+   "title": "T-Mobile employee restrained armed robbery suspect until deputies arrived, sheriff says",
+   "url": "https://www.valleynewslive.com/2027/01/01/t-mobile-employee-restrained-armed-robbery-suspect-until-deputies-arrived-sheriff-says/",
+   "published": "2027-01-01T08:48:35.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
+   "id": "reason|https://reason.com/volokh/2027/01/01/open-thread-436/",
+   "source": "Reason (libertarian)",
+   "sourceId": "reason",
+   "group": "Center / mixed",
+   "title": "Open Thread",
+   "url": "https://reason.com/volokh/2027/01/01/open-thread-436/",
+   "published": "2027-01-01T08:00:00.000Z",
+   "topics": [],
+   "election": false,
+   "section": "politics"
+  },
+  {
+   "id": "fox|https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+   "source": "Fox News Politics",
+   "sourceId": "fox",
+   "group": "Right-leaning",
+   "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+   "url": "https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+   "published": "2027-01-01T07:00:15.000Z",
+   "topics": [
+    "Recounts & courts"
+   ],
+   "election": true,
    "section": "politics"
   },
   {
@@ -55,20 +895,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "California Supreme Court rejects Newsom bid to commute hundreds of death sentences",
-   "url": "https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/",
-   "published": "2027-01-01T04:27:03.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "fox|https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
    "source": "Fox News Politics",
    "sourceId": "fox",
@@ -105,30 +931,6 @@
    "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
    "url": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
    "published": "2027-01-01T03:51:20.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
-   "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
-   "published": "2027-01-01T03:48:24.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/education/4849531/newsom-california-trump-education-tax-program/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Newsom opts California into Trump’s education tax program",
-   "url": "https://www.washingtonexaminer.com/policy/education/4849531/newsom-california-trump-education-tax-program/",
-   "published": "2027-01-01T03:47:25.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -214,18 +1016,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4849504/federal-planning-commission-approves-trump-dc-golf-course/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Federal planning commission approves Trump’s DC golf course overhaul",
-   "url": "https://www.washingtonexaminer.com/news/white-house/4849504/federal-planning-commission-approves-trump-dc-golf-course/",
-   "published": "2027-01-01T02:35:53.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/31/us/politics/nancy-mace-ethics-report-housing-reimbursement.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -302,54 +1092,6 @@
    "section": "politics"
   },
   {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
-   "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-   "published": "2027-01-01T01:46:16.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Carlson's claim Trump watches 'graphic war pornography' draws president's ire",
-   "url": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
-   "published": "2027-01-01T01:35:29.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Cuban drones could reach Mar-a-Lago, Trump says",
-   "url": "https://thehill.com/newsletters/defense-national-security/6311228-trump-briefed-cuban-drone-threat/",
-   "published": "2027-01-01T01:09:13.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4849478/trump-doj-cuba-tied-groups-communist-control-act/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Trump orders DOJ to target Cuba-tied groups using Communist Control Act",
-   "url": "https://www.washingtonexaminer.com/news/white-house/4849478/trump-doj-cuba-tied-groups-communist-control-act/",
-   "published": "2027-01-01T01:07:01.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kxnet|https://www.kxnet.com/north-dakota-news/hunger-free-nd-provides-about-214000-pounds-of-produce-to-nd-food-pantries/",
    "source": "KX News (Bismarck)",
    "sourceId": "kxnet",
@@ -361,30 +1103,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
-   "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
-   "published": "2027-01-01T00:33:32.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "DC planning commission advances Trump's plans for East Potomac Park golf course, Lincoln Memorial",
-   "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
-   "published": "2027-01-01T00:31:16.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -422,20 +1140,6 @@
    "url": "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee",
    "published": "2027-01-01T00:22:20.000Z",
    "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "FAA says it landed ownership stake with AI startup Air Space Intelligence",
-   "url": "https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/",
-   "published": "2027-01-01T00:20:15.000Z",
-   "topics": [
-    "Misinformation & AI"
-   ],
    "election": true,
    "section": "politics"
   },
@@ -482,30 +1186,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/homenews/house/6311109-derrick-van-orden-blue-wave-election-defends-trump/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Van Orden: Blue wave wouldn't have happened if people paid attention",
-   "url": "https://thehill.com/homenews/house/6311109-derrick-van-orden-blue-wave-election-defends-trump/",
-   "published": "2026-12-31T23:47:05.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Trump hikes tariffs on Canadian vehicles and auto parts to 35%",
-   "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/",
-   "published": "2026-12-31T23:45:41.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "axios|https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
    "source": "Axios",
    "sourceId": "axios",
@@ -529,18 +1209,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/6311025-sierra-club-dc-stadium-lawsuit/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Sierra Club sues over RFK Stadium green rules exemptions",
-   "url": "https://thehill.com/homenews/6311025-sierra-club-dc-stadium-lawsuit/",
-   "published": "2026-12-31T23:32:55.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -586,18 +1254,6 @@
    "section": "politics"
   },
   {
-   "id": "examiner|https://www.washingtonexaminer.com/news/justice/4849359/trump-doj-fraud-crackdown-8-billion-780-defendants/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Trump’s new fraud division closes 2026 with more than $8 billion in alleged fraud cases",
-   "url": "https://www.washingtonexaminer.com/news/justice/4849359/trump-doj-fraud-crackdown-8-billion-780-defendants/",
-   "published": "2026-12-31T23:25:04.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "fox|https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures",
    "source": "Fox News Politics",
    "sourceId": "fox",
@@ -617,18 +1273,6 @@
    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
    "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
    "published": "2026-12-31T23:16:36.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/immigration/4848043/ice-unprecedented-year-illegal-immigrant-arrests-detainee-deaths-records/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "ICE’s unprecedented year: Illegal immigrant arrests and detainee deaths reach new highs",
-   "url": "https://www.washingtonexaminer.com/policy/immigration/4848043/ice-unprecedented-year-illegal-immigrant-arrests-detainee-deaths-records/",
-   "published": "2026-12-31T23:15:41.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -672,56 +1316,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Chief justice urges mutual respect among branches heading into 2027",
-   "url": "https://thehill.com/regulation/court-battles/6310444-john-roberts-supreme-court-2026-report/",
-   "published": "2026-12-31T23:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/house/6311006-bacon-criticizes-trump-cuba-strikes/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Bacon: 'I think the president lives in a bubble'",
-   "url": "https://thehill.com/homenews/house/6311006-bacon-criticizes-trump-cuba-strikes/",
-   "published": "2026-12-31T22:58:07.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/policy/national-security/4849397/trump-israel-intelligence-cuban-drones-mar-a-lago/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Trump confirms he received Israeli intelligence that Cuban drones could hit Mar-a-Lago",
-   "url": "https://www.washingtonexaminer.com/policy/national-security/4849397/trump-israel-intelligence-cuban-drones-mar-a-lago/",
-   "published": "2026-12-31T22:57:34.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/state-watch/6310974-tim-walz-harvard-teaching-fellowship/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Walz trading in governor’s mansion for Harvard classroom",
-   "url": "https://thehill.com/homenews/state-watch/6310974-tim-walz-harvard-teaching-fellowship/",
-   "published": "2026-12-31T22:57:15.000Z",
-   "topics": [
-    "Governors"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/31/north-dakota-lawmakers-propose-harsher-penalties-fleeing-police/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -733,18 +1327,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/justice/4849277/ninth-circuit-california-school-gender-policy/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "Ninth Circuit hands parents win in fight over California schools’ secret gender-transition policy",
-   "url": "https://www.washingtonexaminer.com/news/justice/4849277/ninth-circuit-california-school-gender-policy/",
-   "published": "2026-12-31T22:54:28.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -774,18 +1356,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/newsletters/business-economy/6311030-mortgage-rates-rise-to-close-out-2026/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Mortgage rates rise to close out 2026",
-   "url": "https://thehill.com/newsletters/business-economy/6311030-mortgage-rates-rise-to-close-out-2026/",
-   "published": "2026-12-31T22:48:38.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vnl|https://www.valleynewslive.com/2026/12/31/new-minnesota-laws-bring-changes-wages-hoas-cannabis/",
    "source": "Valley News Live (Fargo)",
    "sourceId": "vnl",
@@ -811,42 +1381,6 @@
     "Recounts & courts",
     "North Dakota"
    ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "examiner|https://www.washingtonexaminer.com/news/white-house/4849337/state-department-fires-associate-john-mcentee-tpusa/",
-   "source": "Washington Examiner",
-   "sourceId": "examiner",
-   "group": "Right-leaning",
-   "title": "State Department fires associate of right-wing influencer John McEntee after TPUSA appearance",
-   "url": "https://www.washingtonexaminer.com/news/white-house/4849337/state-department-fires-associate-john-mcentee-tpusa/",
-   "published": "2026-12-31T22:31:20.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/newsletters/healthcare/6310997-democrats-hold-medicaid-vote-monday/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Democrats to hold Medicaid vote Monday",
-   "url": "https://thehill.com/newsletters/healthcare/6310997-democrats-hold-medicaid-vote-monday/",
-   "published": "2026-12-31T22:30:46.000Z",
-   "topics": [],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "hill|https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "White House lowers Canadian auto tariffs, backing off 50 percent threat",
-   "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/",
-   "published": "2026-12-31T22:29:12.000Z",
-   "topics": [],
    "election": true,
    "section": "politics"
   },
@@ -919,18 +1453,6 @@
    "section": "politics"
   },
   {
-   "id": "hill|https://thehill.com/policy/sports-gaming/6310864-rep-elect-mark-teixeira-mlb-lockout/",
-   "source": "The Hill",
-   "sourceId": "hill",
-   "group": "Center / mixed",
-   "title": "Rep.-elect Mark Teixeira 'not picking sides' in MLB lockout",
-   "url": "https://thehill.com/policy/sports-gaming/6310864-rep-elect-mark-teixeira-mlb-lockout/",
-   "published": "2026-12-31T22:12:12.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "kfyr|https://www.kfyrtv.com/2026/12/31/look-back-top-good-news-stories-2026/",
    "source": "KFYR-TV (Bismarck)",
    "sourceId": "kfyr",
@@ -956,18 +1478,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T21:46:27.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -1223,18 +1733,6 @@
    "section": "politics"
   },
   {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Trump says US working to get stranded Americans out of Cuba",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-   "published": "2026-12-31T20:27:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -1273,34 +1771,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/university-florida-removes-hispanic-black-asian-lgbtq-alumni-organizations-heres-why/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "University of Florida removes Hispanic, Black, Asian, LGBTQ+ alumni organizations. Here’s why",
-   "url": "https://www.kfyrtv.com/2026/12/31/university-florida-removes-hispanic-black-asian-lgbtq-alumni-organizations-heres-why/",
-   "published": "2026-12-31T20:00:53.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/31/university-florida-removes-hispanic-black-asian-lgbtq-alumni-organizations-heres-why/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "University of Florida removes Hispanic, Black, Asian, LGBTQ+ alumni organizations. Here’s why",
-   "url": "https://www.valleynewslive.com/2026/12/31/university-florida-removes-hispanic-black-asian-lgbtq-alumni-organizations-heres-why/",
-   "published": "2026-12-31T20:00:53.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "kxnet|https://www.kxnet.com/sports/college-sports/ndsu-bison-preparing-for-bowl-game-proceeds-set-to-go-to-charity/",
    "source": "KX News (Bismarck)",
    "sourceId": "kxnet",
@@ -1327,20 +1797,6 @@
    "section": "politics"
   },
   {
-   "id": "kfyr|https://www.kfyrtv.com/2026/12/31/suspect-charged-connection-with-november-new-town-shooting/",
-   "source": "KFYR-TV (Bismarck)",
-   "sourceId": "kfyr",
-   "group": "Local ND",
-   "title": "Suspect charged in connection with November New Town shooting",
-   "url": "https://www.kfyrtv.com/2026/12/31/suspect-charged-connection-with-november-new-town-shooting/",
-   "published": "2026-12-31T19:40:44.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "reason|https://reason.com/2026/12/31/rfk-jr-s-hhs-is-easing-peptide-restrictions-many-users-are-still-stuck-in-the-gray-market/",
    "source": "Reason (libertarian)",
    "sourceId": "reason",
@@ -1353,34 +1809,6 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/31/vikings-waive-quarterback-carson-wentz/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Vikings waive quarterback Carson Wentz",
-   "url": "https://www.valleynewslive.com/2026/12/31/vikings-waive-quarterback-carson-wentz/",
-   "published": "2026-12-31T19:39:23.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/31/christmas-miracle-man-with-stage-3-colon-cancer-has-95000-medical-bill-forgiven-after-months-long-battle/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "‘Christmas miracle’: Man with stage 3 colon cancer has $95,000 medical bill forgiven after months-long battle",
-   "url": "https://www.valleynewslive.com/2026/12/31/christmas-miracle-man-with-stage-3-colon-cancer-has-95000-medical-bill-forgiven-after-months-long-battle/",
-   "published": "2026-12-31T19:30:31.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -1390,20 +1818,6 @@
    "published": "2026-12-31T19:11:20.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/31/freezing-fog-continues-our-next-weather-maker-sweeps-this-weekend/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Freezing fog continues as our next weather maker sweeps in this weekend",
-   "url": "https://www.valleynewslive.com/2026/12/31/freezing-fog-continues-our-next-weather-maker-sweeps-this-weekend/",
-   "published": "2026-12-31T19:03:13.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1473,32 +1887,6 @@
    "section": "politics"
   },
   {
-   "id": "guardian|https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-   "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-   "published": "2026-12-31T18:24:38.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/31/lidgerwood-man-killed-head-on-crash-highway-11/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Lidgerwood man killed in head-on crash on Highway 11",
-   "url": "https://www.valleynewslive.com/2026/12/31/lidgerwood-man-killed-head-on-crash-highway-11/",
-   "published": "2026-12-31T18:13:01.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "fox|https://www.foxnews.com/politics/treasury-touts-trump-accounts-groundbreaking-success-15b-contributed-us-children",
    "source": "Fox News Politics",
    "sourceId": "fox",
@@ -1532,20 +1920,6 @@
    "published": "2026-12-31T17:59:49.000Z",
    "topics": [],
    "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/31/uber-driver-accused-charging-90-year-old-woman-more-than-26k-ride-home-hair-salon/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Uber driver accused of charging 90-year-old woman more than $26K for ride home from hair salon",
-   "url": "https://www.valleynewslive.com/2026/12/31/uber-driver-accused-charging-90-year-old-woman-more-than-26k-ride-home-hair-salon/",
-   "published": "2026-12-31T17:55:56.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
    "section": "politics"
   },
   {
@@ -1585,34 +1959,6 @@
    "section": "politics"
   },
   {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/31/woman-27-dies-after-airborne-tire-hits-smashes-through-her-windshield-interstate/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Woman, 27, dies after airborne tire smashes through her windshield on interstate",
-   "url": "https://www.valleynewslive.com/2026/12/31/woman-27-dies-after-airborne-tire-hits-smashes-through-her-windshield-interstate/",
-   "published": "2026-12-31T17:43:33.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "vnl|https://www.valleynewslive.com/2026/12/31/costco-recalls-meatballs-sold-multiple-states/",
-   "source": "Valley News Live (Fargo)",
-   "sourceId": "vnl",
-   "group": "Local ND",
-   "title": "Costco recalls meatballs sold in multiple states",
-   "url": "https://www.valleynewslive.com/2026/12/31/costco-recalls-meatballs-sold-multiple-states/",
-   "published": "2026-12-31T17:33:25.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
    "id": "npr|https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
    "source": "NPR Politics",
    "sourceId": "npr",
@@ -1634,18 +1980,6 @@
    "title": "Dr Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
    "url": "https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud",
    "published": "2026-12-31T17:26:05.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
-   "published": "2026-12-31T17:24:38.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -1763,7 +2097,7 @@
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
    "group": "Wire & public media",
-   "title": "WATCH LIVE: Federal planning commission approves Trump's embattled D.C. golf course project",
+   "title": "WATCH: Federal planning commission approves Trump's embattled D.C. golf course project",
    "url": "https://www.pbs.org/newshour/politics/watch-live-federal-planning-commission-votes-on-trumps-embattled-d-c-construction-projects",
    "published": "2026-12-31T14:56:47.000Z",
    "topics": [],
@@ -1854,18 +2188,6 @@
     "Recounts & courts"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "Palestinian-American goes on hunger strike in Israeli detention",
-   "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-   "published": "2026-12-31T13:24:24.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -1979,18 +2301,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/2026/12/31/moon-trees-rediscovered/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "An Astronaut Took Tree Seeds to the Moon and Back. They Were Planted on Earth—and Then Forgotten About.",
-   "url": "https://reason.com/2026/12/31/moon-trees-rediscovered/",
-   "published": "2026-12-31T12:00:42.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -2016,18 +2326,6 @@
     "North Dakota"
    ],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/2026/12/31/the-government-finally-gave-me-its-files-on-me/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "The Government Finally Gave Me Its Files On Me",
-   "url": "https://reason.com/2026/12/31/the-government-finally-gave-me-its-files-on-me/",
-   "published": "2026-12-31T11:00:57.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -2193,30 +2491,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/2026/12/31/brickbat-in-the-general-vicinity/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Brickbat: In the General Vicinity",
-   "url": "https://reason.com/2026/12/31/brickbat-in-the-general-vicinity/",
-   "published": "2026-12-31T09:00:39.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/volokh/2026/12/31/open-thread-435/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Open Thread",
-   "url": "https://reason.com/volokh/2026/12/31/open-thread-435/",
-   "published": "2026-12-31T08:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "fox|https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect",
    "source": "Fox News Politics",
    "sourceId": "fox",
@@ -2224,18 +2498,6 @@
    "title": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
    "url": "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect",
    "published": "2026-12-31T07:54:49.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-31T07:20:23.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -2377,18 +2639,6 @@
    "section": "politics"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
-   "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
-   "published": "2026-12-31T00:11:42.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -2449,18 +2699,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Psilocybin Therapy Could Get FDA Approval in 2027. But Will You Be Able To Get It?",
-   "url": "https://reason.com/2026/12/30/psilocybin-therapy-could-get-fda-approval-in-2027-but-will-you-be-able-to-get-it/",
-   "published": "2026-12-30T21:30:04.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/videos/cmq880kd3g8go?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -2506,18 +2744,6 @@
    "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
    "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
    "published": "2026-12-30T20:58:41.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/2026/12/30/learning-from-the-limits-to-yimby-reforms-in-2026/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Learning From The Limits to YIMBY Reforms in 2026",
-   "url": "https://reason.com/2026/12/30/learning-from-the-limits-to-yimby-reforms-in-2026/",
-   "published": "2026-12-30T20:55:13.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -2583,18 +2809,6 @@
    "section": "politics"
   },
   {
-   "id": "reason|https://reason.com/volokh/2026/12/30/the-death-of-truth-in-the-modern-media-age/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "The Death of Truth in the Modern Media Age",
-   "url": "https://reason.com/volokh/2026/12/30/the-death-of-truth-in-the-modern-media-age/",
-   "published": "2026-12-30T19:54:31.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "politico|https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
    "source": "Politico",
    "sourceId": "politico",
@@ -2602,18 +2816,6 @@
    "title": "Ro Khanna and Andy Beshear plan to announce presidential runs in January",
    "url": "https://www.politico.com/news/2026/12/30/ro-khanna-andy-beshear-2028-january-launch-01231234",
    "published": "2026-12-30T19:54:16.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "reason|https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
-   "source": "Reason (libertarian)",
-   "sourceId": "reason",
-   "group": "Center / mixed",
-   "title": "Trump's Strikes Against Cuba Might Be Even Less Popular Than His War With Iran",
-   "url": "https://reason.com/2026/12/30/trumps-strikes-against-cuba-might-be-even-less-popular-than-his-war-with-iran/",
-   "published": "2026-12-30T19:20:19.000Z",
    "topics": [],
    "election": false,
    "section": "politics"
@@ -2628,32 +2830,6 @@
    "published": "2026-12-30T18:49:24.000Z",
    "topics": [],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "nyt|https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
-   "source": "New York Times Politics",
-   "sourceId": "nyt",
-   "group": "Left-leaning",
-   "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
-   "published": "2026-12-30T18:27:19.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
-   "url": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
-   "published": "2026-12-30T18:23:10.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -2705,6 +2881,20 @@
    "section": "politics"
   },
   {
+   "id": "bismtrib|https://bismarcktribune.com/news/community/article_2b404c32-0e85-5827-b9eb-245cfb5fc048.html",
+   "source": "Bismarck Tribune",
+   "sourceId": "bismtrib",
+   "group": "Local ND",
+   "title": "The Original Sandwich King recalls sandwiches over allergens",
+   "url": "https://bismarcktribune.com/news/community/article_2b404c32-0e85-5827-b9eb-245cfb5fc048.html",
+   "published": "2026-12-30T17:39:56.000Z",
+   "topics": [
+    "North Dakota"
+   ],
+   "election": true,
+   "section": "politics"
+  },
+  {
    "id": "pbs|https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -2714,18 +2904,6 @@
    "published": "2026-12-30T17:32:52.000Z",
    "topics": [],
    "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
-   "url": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
-   "published": "2026-12-30T17:30:37.000Z",
-   "topics": [],
-   "election": false,
    "section": "politics"
   },
   {
@@ -2817,30 +2995,6 @@
    "section": "politics"
   },
   {
-   "id": "fox|https://www.foxnews.com/politics/flashback-inside-aocs-soros-backed-trip-latin-america-luxury-hotels-communist-meetings",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "FLASHBACK: Inside AOC's Soros-backed trip through Latin America — from luxury hotels to communist meetings",
-   "url": "https://www.foxnews.com/politics/flashback-inside-aocs-soros-backed-trip-latin-america-luxury-hotels-communist-meetings",
-   "published": "2026-12-30T16:00:58.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "fox|https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties",
-   "source": "Fox News Politics",
-   "sourceId": "fox",
-   "group": "Right-leaning",
-   "title": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
-   "url": "https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties",
-   "published": "2026-12-30T15:56:51.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "axios|https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire",
    "source": "Axios",
    "sourceId": "axios",
@@ -2891,18 +3045,6 @@
    "section": "politics"
   },
   {
-   "id": "guardian|https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "A year of turmoil has damaged trust, and viewership, at 60 Minutes | Margaret Sullivan",
-   "url": "https://www.theguardian.com/commentisfree/2026/dec/30/60-minutes-viewership-cbs",
-   "published": "2026-12-30T14:00:22.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "nyt|https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
    "source": "New York Times Politics",
    "sourceId": "nyt",
@@ -2939,18 +3081,6 @@
    ],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "motherjones|https://www.motherjones.com/politics/2026/12/she-led-the-fight-to-ban-discrimination-in-organ-transplants-and-finally-won/",
-   "source": "Mother Jones",
-   "sourceId": "motherjones",
-   "group": "Left-leaning",
-   "title": "She Led the Fight to Ban Discrimination in Organ Transplants—and Finally Won",
-   "url": "https://www.motherjones.com/politics/2026/12/she-led-the-fight-to-ban-discrimination-in-organ-transplants-and-finally-won/",
-   "published": "2026-12-30T12:30:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "npr|https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
@@ -3205,18 +3335,6 @@
    "section": "politics"
   },
   {
-   "id": "npr|https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-   "source": "NPR Politics",
-   "sourceId": "npr",
-   "group": "Wire & public media",
-   "title": "How the social safety net has shrunk under Trump",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-   "published": "2026-12-30T10:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "bbc|https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "sourceId": "bbc",
@@ -3339,18 +3457,6 @@
    "section": "politics"
   },
   {
-   "id": "natreview|https://www.nationalreview.com/article/twas-not-the-season-for-wind-power",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "‘Twas Not the Season for Wind Power",
-   "url": "https://www.nationalreview.com/article/twas-not-the-season-for-wind-power",
-   "published": "2026-12-29T19:00:38.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "pbs|https://www.pbs.org/newshour/politics/drones-and-monroe-doctrine-among-reasons-trump-and-officials-give-to-justify-cuban-airstrikes",
    "source": "PBS NewsHour Politics",
    "sourceId": "pbs",
@@ -3377,56 +3483,6 @@
    "section": "politics"
   },
   {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
-   "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T15:03:20.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "How the rivalry between the US and Cuba began",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T15:02:48.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/2026/dec/29/identical-twins-senate-2027",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "‘It teaches you patience’: the identical twins taking over the US Senate in 2027",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/identical-twins-senate-2027",
-   "published": "2026-12-29T15:00:02.000Z",
-   "topics": [
-    "Senate"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
-   "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
-   "published": "2026-12-29T14:00:54.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "vergeai|https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
    "source": "The Verge: AI",
    "sourceId": "vergeai",
@@ -3439,18 +3495,6 @@
    ],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "bbc|https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "sourceId": "bbc",
-   "group": "Wire & public media",
-   "title": "US strike on Havana in maps and images",
-   "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-   "published": "2026-12-29T13:34:52.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "vergeai|https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
@@ -3481,58 +3525,6 @@
    "section": "ai"
   },
   {
-   "id": "vergeai|https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "source": "The Verge: AI",
-   "sourceId": "vergeai",
-   "group": "Tech press",
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "published": "2026-12-29T11:11:29.000Z",
-   "topics": [
-    "Models & products"
-   ],
-   "election": false,
-   "section": "ai"
-  },
-  {
-   "id": "ndmonitor|https://northdakotamonitor.com/2026/12/29/repub/nearly-every-state-saw-naturalized-citizenship-numbers-fall-this-year/",
-   "source": "North Dakota Monitor",
-   "sourceId": "ndmonitor",
-   "group": "Local ND",
-   "title": "Nearly every state saw naturalized citizenship numbers fall this year",
-   "url": "https://northdakotamonitor.com/2026/12/29/repub/nearly-every-state-saw-naturalized-citizenship-numbers-fall-this-year/",
-   "published": "2026-12-29T11:00:40.000Z",
-   "topics": [
-    "North Dakota"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/trump-xi-and-the-perils-of-head-of-state-diplomacy",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "Trump, Xi, and the Perils of ‘Head-of-State Diplomacy’",
-   "url": "https://www.nationalreview.com/article/trump-xi-and-the-perils-of-head-of-state-diplomacy",
-   "published": "2026-12-29T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "natreview|https://www.nationalreview.com/article/market-exchange-helps-to-civilize-the-individual",
-   "source": "National Review",
-   "sourceId": "natreview",
-   "group": "Right-leaning",
-   "title": "Market Exchange Helps to Civilize the Individual",
-   "url": "https://www.nationalreview.com/article/market-exchange-helps-to-civilize-the-individual",
-   "published": "2026-12-29T11:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
    "id": "wiredai|https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
    "source": "WIRED: AI",
    "sourceId": "wiredai",
@@ -3543,56 +3535,6 @@
    "topics": [],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "politico|https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
-   "source": "Politico",
-   "sourceId": "politico",
-   "group": "Center / mixed",
-   "title": "What’s next after the Cuba strikes",
-   "url": "https://www.politico.com/video/2026/12/29/whats-next-after-the-cuba-strikes-2262478",
-   "published": "2026-12-29T10:45:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Democrats' Supreme Court reform push gains midterm momentum",
-   "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
-   "published": "2026-12-29T10:40:06.000Z",
-   "topics": [
-    "Recounts & courts"
-   ],
-   "election": true,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
-   "url": "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change",
-   "published": "2026-12-29T10:30:07.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
-  },
-  {
-   "id": "axios|https://www.axios.com/2026/12/29/josh-shapiro-minimum-wage-2028-pennsylvania",
-   "source": "Axios",
-   "sourceId": "axios",
-   "group": "Center / mixed",
-   "title": "Shapiro faces the left in first big 2028 test",
-   "url": "https://www.axios.com/2026/12/29/josh-shapiro-minimum-wage-2028-pennsylvania",
-   "published": "2026-12-29T10:20:08.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "wiredai|https://www.wired.com/story/the-worst-hacks-of-2026/",
@@ -3607,18 +3549,6 @@
    ],
    "election": false,
    "section": "ai"
-  },
-  {
-   "id": "guardian|https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video",
-   "source": "The Guardian US Politics",
-   "sourceId": "guardian",
-   "group": "Left-leaning",
-   "title": "CCTV captures moment of US strikes on Cuban shipyard – video",
-   "url": "https://www.theguardian.com/world/video/2026/dec/29/cctv-captures-moment-of-us-strike-on-cuban-shipyard-video",
-   "published": "2026-12-29T09:29:57.000Z",
-   "topics": [],
-   "election": false,
-   "section": "politics"
   },
   {
    "id": "insidehighered|https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now",
@@ -4142,98 +4072,6 @@
    ],
    "election": false,
    "section": "highered"
-  },
-  {
-   "id": "openai|https://openai.com/index/human-oversight-of-ai-research",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "group": "Company announcements",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "published": "2026-12-18T11:30:00.000Z",
-   "topics": [
-    "Models & products"
-   ],
-   "election": false,
-   "section": "ai"
-  },
-  {
-   "id": "insidehighered|https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
-   "source": "Inside Higher Ed",
-   "sourceId": "insidehighered",
-   "group": "Higher ed trade press",
-   "title": "An AI Agent Passed Her Class. This Adjunct Remains Focused on Education Access.",
-   "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
-   "published": "2026-12-18T08:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "highered"
-  },
-  {
-   "id": "insidehighered|https://www.insidehighered.com/news/government/student-aid-policy/2026/12/18/congress-opens-gi-bill-online-profit-trade-programs",
-   "source": "Inside Higher Ed",
-   "sourceId": "insidehighered",
-   "group": "Higher ed trade press",
-   "title": "Congress Opens Up GI Bill to Online, For-Profit Technical Programs",
-   "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/18/congress-opens-gi-bill-online-profit-trade-programs",
-   "published": "2026-12-18T08:00:00.000Z",
-   "topics": [
-    "Policy & funding"
-   ],
-   "election": false,
-   "section": "highered"
-  },
-  {
-   "id": "insidehighered|https://www.insidehighered.com/news/quick-takes/2026/12/18/florida-colleges-must-be-neutral-politics-social-issues",
-   "source": "Inside Higher Ed",
-   "sourceId": "insidehighered",
-   "group": "Higher ed trade press",
-   "title": "State Says Florida Colleges Must Remain Neutral on Politics, Social Issues",
-   "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/florida-colleges-must-be-neutral-politics-social-issues",
-   "published": "2026-12-18T08:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "highered"
-  },
-  {
-   "id": "insidehighered|https://www.insidehighered.com/news/quick-takes/2026/12/18/how-loan-limits-are-affecting-graduate-student-borrowing",
-   "source": "Inside Higher Ed",
-   "sourceId": "insidehighered",
-   "group": "Higher ed trade press",
-   "title": "Graduate Student Borrowing Drops After Loan Caps Take Effect",
-   "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/how-loan-limits-are-affecting-graduate-student-borrowing",
-   "published": "2026-12-18T08:00:00.000Z",
-   "topics": [],
-   "election": false,
-   "section": "highered"
-  },
-  {
-   "id": "openai|https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "group": "Company announcements",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "published": "2026-12-18T08:00:00.000Z",
-   "topics": [
-    "Models & products"
-   ],
-   "election": false,
-   "section": "ai"
-  },
-  {
-   "id": "openai|https://openai.com/index/introducing-gpt-live-1-2",
-   "source": "OpenAI News",
-   "sourceId": "openai",
-   "group": "Company announcements",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "published": "2026-12-18T08:00:00.000Z",
-   "topics": [
-    "Models & products"
-   ],
-   "election": false,
-   "section": "ai"
   }
  ]
 }
